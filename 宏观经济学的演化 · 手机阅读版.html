@@ -1,0 +1,2176 @@
+<!DOCTYPE html>
+<!-- saved from url=(0131)file:///C:/Users/HUAWEI/Downloads/%E5%AE%8F%E8%A7%82%E7%BB%8F%E6%B5%8E%E5%AD%A6%E6%89%8B%E6%9C%BA%E9%98%85%E8%AF%BB%E7%89%88_1.html -->
+<html lang="zh-CN"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0B6E62">
+<meta property="og:type" content="article">
+<meta property="og:title" content="宏观经济学的演化 · 从亚当·斯密到 HANK">
+<meta property="og:description" content="编年体交互教材：理论演化 + 真实数据 + 交互演示 + 诺奖论文 + 中文视频，从 GDP 到 DSGE/HANK 一站学通。">
+<title>宏观经济学的演化 · 手机阅读版</title>
+<style>
+  :root{
+    --paper:#F3F0E9; --card:#FFFFFF; --soft:#FAF8F3; --rail:#EFEBE2;
+    --ink:#211C16; --ink2:#4A4138; --ink3:#7A6F62; --faint:#A89C8B;
+    --line:#D9D0C2; --line2:#EAE3D6; --grid:#ECE6DA;
+    --teal:#0B6E62; --teal-bg:#DCEEEA;
+    --clay:#A63E22; --clay-bg:#F4E4DC;
+    --gold:#9A6A12; --gold-bg:#F3E9D4;
+    --indigo:#36508C; --indigo-bg:#E3E8F2;
+    --plot:#FCFAF5;
+    --r:13px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+       background:var(--paper);color:var(--ink);line-height:1.68;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:920px;margin:0 auto;padding:0 18px}
+  .serif{font-family:"Source Han Serif SC","Noto Serif SC","Songti SC",Georgia,serif}
+  .mono{font-family:"SF Mono",Menlo,Consolas,monospace}
+  .hero{padding:46px 0 22px;text-align:center;border-bottom:1px solid var(--line)}
+  .hero .kicker{font-family:"SF Mono",monospace;font-size:11.5px;letter-spacing:.34em;color:var(--clay);font-weight:600;margin-bottom:14px}
+  .hero h1{font-family:"Source Han Serif SC","Noto Serif SC",serif;font-size:clamp(28px,5.6vw,46px);font-weight:800;line-height:1.16;letter-spacing:-.01em}
+  .hero .sub{font-size:15px;color:var(--ink2);margin:14px auto 0;max-width:660px}
+  .hero .ref{font-family:"SF Mono",monospace;font-size:11.5px;color:var(--faint);margin-top:14px;letter-spacing:.04em}
+  .lineage{margin:28px auto 0;max-width:880px;overflow-x:auto;padding-bottom:8px}
+  .lineage-inner{display:flex;align-items:stretch;gap:0;min-width:760px}
+  .ln-school{flex:1;min-width:96px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 9px;text-align:center;position:relative;display:flex;flex-direction:column;justify-content:center;cursor:pointer;transition:all .15s}
+  .ln-school:hover{border-color:var(--teal);background:var(--teal-bg)}
+  .ln-school .yr{font-family:"SF Mono",monospace;font-size:9.5px;color:var(--faint);letter-spacing:.05em}
+  .ln-school .nm{font-size:12px;font-weight:700;color:var(--ink);margin-top:2px;line-height:1.3}
+  .ln-arrow{flex:none;width:54px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+  .ln-arrow .crisis{font-size:9px;color:var(--clay);font-weight:700;text-align:center;line-height:1.15;font-family:"SF Mono",monospace}
+  .ln-arrow .ar{color:var(--clay);font-size:15px;line-height:1}
+  .eranav{position:sticky;top:0;z-index:40;background:rgba(243,240,233,.93);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);margin-top:8px}
+  .eranav-in{max-width:920px;margin:0 auto;display:flex;gap:5px;overflow-x:auto;padding:10px 18px;scrollbar-width:thin}
+  .etab{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink2);border-radius:9px;padding:7px 12px;font-size:12.5px;cursor:pointer;white-space:nowrap;transition:all .15s;font-weight:600}
+  .etab .en{font-family:"SF Mono",monospace;font-size:9.5px;color:var(--faint);margin-right:5px}
+  .etab:hover{border-color:var(--teal)}
+  .etab.on{background:var(--ink);border-color:var(--ink);color:#fff}
+  .etab.on .en{color:#C9BBA6}
+  .etab:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+  .era{display:none;padding:30px 0 10px}
+  .era.show{display:block;animation:fade .4s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .era-banner{border-left:4px solid var(--clay);padding-left:16px;margin-bottom:22px}
+  .era-banner .etag{font-family:"SF Mono",monospace;font-size:11px;letter-spacing:.12em;color:var(--clay);font-weight:600}
+  .era-banner h2{font-family:"Source Han Serif SC","Noto Serif SC",serif;font-size:26px;font-weight:800;margin-top:4px;line-height:1.2}
+  .era-banner .yrs{font-family:"SF Mono",monospace;font-size:12px;color:var(--ink3);margin-top:3px}
+  .era-banner .drive{font-size:14.5px;color:var(--ink2);margin-top:8px;font-style:italic}
+  .era-banner .drive b{font-style:normal;color:var(--ink)}
+  .prose{font-size:15px;color:var(--ink2);margin:14px 0}
+  .prose p{margin:10px 0}.prose b{color:var(--ink)}.prose .lead{font-size:15.5px}
+  .figures{display:flex;gap:14px;flex-wrap:wrap;margin:18px 0}
+  .portrait{flex:1;min-width:150px;max-width:210px;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+  .portrait img{width:100%;height:190px;object-fit:cover;object-position:center top;display:block;background:var(--rail)}
+  .portrait .mono-fb{display:none;height:190px;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--teal-bg),var(--gold-bg));font-family:"Source Han Serif SC",serif;font-size:46px;font-weight:800;color:var(--teal)}
+  .portrait.failed img{display:none}.portrait.failed .mono-fb{display:flex}
+  .portrait figcaption{padding:9px 12px}
+  .portrait .pn{font-weight:700;font-size:13.5px;line-height:1.25}
+  .portrait .pd{font-family:"SF Mono",monospace;font-size:10px;color:var(--ink3);margin-top:2px}
+  .portrait .pc{font-size:11.5px;color:var(--ink2);margin-top:5px;line-height:1.4}
+  .portrait .credit{font-size:8.5px;color:var(--faint);margin-top:6px;font-family:"SF Mono",monospace}
+  .histfig{margin:18px 0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
+  .histfig img{width:100%;max-height:320px;object-fit:cover;display:block;background:var(--rail)}
+  .histfig .mono-fb{display:none;height:200px;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--clay-bg),var(--gold-bg));font-size:14px;color:var(--clay);font-weight:600;text-align:center;padding:20px}
+  .histfig.failed img{display:none}.histfig.failed .mono-fb{display:flex}
+  .histfig figcaption{padding:10px 14px;font-size:12.5px;color:var(--ink2);border-top:1px solid var(--line2)}
+  .histfig figcaption b{color:var(--ink)}
+  .histfig .credit{font-size:8.5px;color:var(--faint);font-family:"SF Mono",monospace;display:block;margin-top:3px}
+  .formula{background:linear-gradient(180deg,#1A2A28,#13201E);border-radius:12px;padding:18px 22px;margin:18px 0;text-align:center;color:#EAF0EE}
+  .formula .big{font-family:"SF Mono",monospace;font-size:clamp(18px,3.4vw,24px);font-weight:700;letter-spacing:.01em}
+  .formula .cap{font-size:12px;color:#9FB3AE;margin-top:7px}
+  .h3{font-family:"Source Han Serif SC",serif;font-size:18px;font-weight:700;margin:24px 0 6px;display:flex;align-items:center;gap:9px}
+  .h3::before{content:"";width:8px;height:8px;background:var(--teal);border-radius:2px;transform:rotate(45deg)}
+  .demo-wrap{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;margin:8px 0 4px}
+  .board{background:linear-gradient(180deg,#0F1A2E,#0B1424);border-radius:11px;padding:13px 18px;color:#E8EDF7;margin-bottom:14px}
+  .board .abs{font-family:"SF Mono",monospace;font-size:17px;font-weight:600;color:#AEB9D0;margin-bottom:6px}
+  .board .live{font-family:"SF Mono",monospace;font-size:19px;font-weight:700;display:flex;align-items:center;gap:5px;flex-wrap:wrap;line-height:1.5}
+  .board .op{color:#5C6B8C;font-weight:400}
+  .bm{color:#4FD8CC}.bv{color:#9BB0FF}.bp{color:#FFC960}.by{color:#5EE3A6}.bi{color:#8FA8F0}.bw{color:#FF7B7B}.bn{color:#E8EDF7}
+  .vt-title{font-family:"SF Mono",monospace;font-size:10.5px;letter-spacing:.1em;color:var(--ink3);font-weight:600;margin:14px 0 7px}
+  table{width:100%;border-collapse:collapse;font-size:12.5px}
+  th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line2);vertical-align:top}
+  th{background:var(--soft);font-size:10.5px;color:var(--ink3);font-weight:600}
+  td .vsym{font-family:Georgia,serif;font-style:italic;font-weight:700;font-size:14px;padding:0 5px;border-radius:4px}
+  .s-teal{color:var(--teal);background:var(--teal-bg)}.s-clay{color:var(--clay);background:var(--clay-bg)}
+  .s-gold{color:var(--gold);background:var(--gold-bg)}.s-indigo{color:var(--indigo);background:var(--indigo-bg)}
+  td .vnow{font-family:"SF Mono",monospace;font-weight:700;color:var(--ink)}
+  canvas{width:100%;height:auto;display:block;border-radius:9px;border:1px solid var(--line2);touch-action:none}
+  .cap{font-size:11px;color:var(--ink3);text-align:center;margin-top:6px}
+  .knobs{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px 18px;margin-top:13px}
+  .knob .kh{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:4px}
+  .kn{font-size:12px;font-weight:600;color:var(--ink2)}.kn .kx{font-family:Georgia,serif;font-style:italic}
+  .kval{font-family:"SF Mono",monospace;font-size:12.5px;font-weight:700;padding:1px 8px;border-radius:6px;min-width:54px;text-align:center}
+  input[type=range]{width:100%;appearance:none;height:5px;border-radius:3px;cursor:pointer;background:linear-gradient(to right,var(--kc,var(--teal)) var(--f,40%),#DDD4C6 var(--f,40%))}
+  input[type=range]::-webkit-slider-thumb{appearance:none;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--kc,var(--teal));box-shadow:0 1px 3px rgba(0,0,0,.2)}
+  input[type=range]:focus-visible{outline:2px solid var(--kc,var(--teal));outline-offset:3px}
+  .khint{font-size:10.5px;color:var(--ink3);margin-top:3px}
+  .btn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:7px 12px;font-size:12px;font-weight:600;cursor:pointer;transition:all .15s}
+  .btn:hover{border-color:var(--teal);background:var(--teal-bg)}.btn.solid{background:var(--teal);color:#fff;border-color:var(--teal)}
+  .btn:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+  .btnrow{display:flex;gap:7px;flex-wrap:wrap;margin-top:11px}
+  .cases-title{font-family:"SF Mono",monospace;font-size:10.5px;letter-spacing:.1em;color:var(--clay);font-weight:600;margin:15px 0 8px;padding-top:13px;border-top:1px solid var(--line2)}
+  .case-btns{display:flex;gap:7px;flex-wrap:wrap}
+  .casebtn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:8px 11px;font-size:12px;cursor:pointer;transition:all .15s;text-align:left}
+  .casebtn:hover{border-color:var(--clay);background:var(--clay-bg)}
+  .casebtn.on{border-color:var(--clay);background:var(--clay-bg);box-shadow:inset 0 0 0 1px var(--clay)}
+  .casebtn:focus-visible{outline:2px solid var(--clay);outline-offset:2px}
+  .casebtn .cby{font-family:"SF Mono",monospace;font-size:9px;color:var(--clay);display:block;font-weight:600}
+  .case-explain{margin-top:12px;background:var(--clay-bg);border-left:4px solid var(--clay);border-radius:0 8px 8px 0;padding:11px 14px;font-size:12.5px;color:var(--ink2)}
+  .case-explain b{color:var(--clay)}.case-explain .hl{color:var(--ink);font-weight:600}
+  .badge{display:inline-flex;align-items:center;gap:5px;font-family:"SF Mono",monospace;font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:16px}
+  .b-ok{color:var(--teal);background:var(--teal-bg);border:1px solid #9BCFC6}
+  .b-warn{color:var(--clay);background:var(--clay-bg);border:1px solid #E0A98F}
+  .casestudy{background:var(--soft);border:1px solid var(--line);border-left:4px solid var(--indigo);border-radius:0 12px 12px 0;padding:16px 18px;margin:20px 0}
+  .casestudy .cstag{font-family:"SF Mono",monospace;font-size:10.5px;letter-spacing:.12em;color:var(--indigo);font-weight:700;margin-bottom:4px}
+  .casestudy h4{font-family:"Source Han Serif SC",serif;font-size:16.5px;font-weight:700;margin-bottom:10px}
+  .casestudy .csbody{font-size:13px;color:var(--ink2);margin-top:10px}
+  .casestudy .csbody b{color:var(--ink)}
+  .bridge{background:linear-gradient(180deg,var(--clay-bg),var(--card));border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:22px 0 4px}
+  .bridge .bt{font-family:"SF Mono",monospace;font-size:10.5px;letter-spacing:.1em;color:var(--clay);font-weight:700;margin-bottom:6px}
+  .bridge h4{font-family:"Source Han Serif SC",serif;font-size:16px;font-weight:700;margin-bottom:7px}
+  .bridge p{font-size:13.5px;color:var(--ink2)}.bridge p b{color:var(--clay)}
+  .bridge .next{display:inline-block;margin-top:10px;font-size:12.5px;font-weight:600;color:var(--teal);cursor:pointer;border:1px solid var(--teal);border-radius:8px;padding:6px 13px;background:var(--teal-bg)}
+  .bridge .next:hover{background:var(--teal);color:#fff}
+  footer{text-align:center;margin:34px auto;font-size:12px;color:var(--faint);font-family:"SF Mono",monospace;letter-spacing:.04em;padding:0 18px}
+  .deep-note{background:var(--soft);border:1px solid var(--line2);border-radius:10px;padding:13px 16px;margin:14px 0;font-size:13.5px;color:var(--ink2)}
+  .deep-note .dh{font-weight:700;color:var(--ink);font-family:"Source Han Serif SC",serif;margin-bottom:5px}
+  .formula-detail{font-family:"SF Mono",monospace;font-size:12.5px;background:#0d1424;color:#cdd6e6;border-radius:8px;padding:11px 15px;margin:11px 0;overflow-x:auto;line-height:1.7}
+  .formula-detail .c{color:#FF8A6B}.formula-detail .v{color:#5EE3A6}.formula-detail .g{color:#9FB3AE}
+  .glossary-title,.videos-title{font-family:"SF Mono",monospace;font-size:11px;letter-spacing:.12em;font-weight:700;margin:24px 0 9px;display:flex;align-items:center;gap:8px}
+  .glossary-title{color:var(--teal)}
+  .glossary{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media(max-width:600px){.glossary{grid-template-columns:1fr}}
+  .term{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--teal);border-radius:0 9px 9px 0;padding:10px 13px}
+  .term .th{font-weight:700;font-size:13.5px;color:var(--ink)}
+  .term .te{font-family:"SF Mono",monospace;font-size:9.5px;color:var(--teal);font-weight:600;margin-left:5px}
+  .term .td{font-size:12.5px;color:var(--ink2);margin-top:5px;line-height:1.55}
+  .term .td b{color:var(--ink)}.term .td code{font-family:"SF Mono",monospace;background:var(--rail);padding:1px 4px;border-radius:3px;font-size:11.5px}
+  .nobel{background:linear-gradient(180deg,var(--gold-bg),var(--card));border:1px solid #D9B96A;border-radius:12px;padding:15px 17px;margin:18px 0}
+  .nobel .nh{display:flex;align-items:center;gap:9px;margin-bottom:7px}
+  .nobel .medal{width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#F4D77A,#C99B2E);display:flex;align-items:center;justify-content:center;font-size:15px;flex:none;box-shadow:0 1px 4px rgba(154,106,18,.4)}
+  .nobel .nname{font-weight:800;font-size:15px;font-family:"Source Han Serif SC",serif;line-height:1.2}
+  .nobel .nyr{font-family:"SF Mono",monospace;font-size:11px;color:var(--gold);font-weight:600;margin-top:1px}
+  .nobel .ncite{font-size:12.5px;color:var(--ink2);font-style:italic;margin:7px 0;padding-left:11px;border-left:2px solid #D9B96A}
+  .nobel .nbody{font-size:13px;color:var(--ink2)}.nobel .nbody b{color:var(--gold)}
+  .videos-title{color:var(--clay)}
+  .videos{display:flex;flex-direction:column;gap:9px}
+  .video{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px 13px;text-decoration:none;transition:all .15s;color:inherit}
+  .video:hover{border-color:var(--clay);background:var(--clay-bg);transform:translateX(2px)}
+  .video .play{width:42px;height:42px;border-radius:9px;background:var(--clay);color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px;flex:none}
+  .video .vmeta{flex:1;min-width:0}
+  .video .vt{font-weight:700;font-size:13.5px;color:var(--ink);line-height:1.3}
+  .video .vs{font-family:"SF Mono",monospace;font-size:10px;color:var(--clay);font-weight:600;margin-top:2px}
+  .video .vd{font-size:11.5px;color:var(--ink2);margin-top:3px;line-height:1.4}
+  .video-embed{position:relative;width:100%;aspect-ratio:16/9;border-radius:11px;overflow:hidden;border:1px solid var(--line);margin:10px 0;background:#000}
+  .video-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .vfallback{font-size:11.5px;color:var(--ink3);margin-top:4px}.vfallback a{color:var(--clay)}
+  .myths-title,.refs-title,.worked-title{font-family:"SF Mono",monospace;font-size:11px;letter-spacing:.12em;font-weight:700;margin:22px 0 9px;display:flex;align-items:center;gap:8px}
+  .myths-title{color:var(--clay)}.myths-title::before{content:"⚠"}
+  .myths{display:flex;flex-direction:column;gap:9px}
+  .myth{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px 14px}
+  .myth .mx{font-size:13px;color:var(--clay);font-weight:700;display:flex;gap:7px;align-items:flex-start}
+  .myth .mx::before{content:"✗";font-weight:800;flex:none}
+  .myth .mo{font-size:12.5px;color:var(--ink2);margin-top:6px;display:flex;gap:7px;line-height:1.55;align-items:flex-start}
+  .myth .mo::before{content:"✓";color:var(--teal);font-weight:800;flex:none}
+  .myth .mo b{color:var(--ink)}.myth code{font-family:"SF Mono",monospace;background:var(--rail);padding:1px 4px;border-radius:3px;font-size:11.5px}
+  .worked-title{color:var(--teal)}.worked-title::before{content:"🔢"}
+  .worked{background:#0d1424;color:#cdd6e6;border-radius:11px;padding:14px 17px;margin:14px 0;font-size:13px;line-height:1.7}
+  .worked .wt{font-family:"SF Mono",monospace;font-size:10.5px;letter-spacing:.1em;color:#5EE3A6;font-weight:700;margin-bottom:9px}
+  .worked b{color:#FFCE5C}.worked .eq{font-family:"SF Mono",monospace;color:#9BB0FF}
+  .worked .step{margin:6px 0;padding-left:13px;border-left:2px solid #2a3550}
+  .refs-title{color:var(--indigo)}.refs-title::before{content:"📚"}
+  .refs{background:var(--soft);border:1px solid var(--line);border-left:4px solid var(--indigo);border-radius:0 11px 11px 0;padding:6px 16px 8px;margin:14px 0}
+  .refs ul{list-style:none}
+  .refs li{padding:6px 0;border-bottom:1px dotted var(--line2);line-height:1.5;font-size:12.5px;color:var(--ink2)}
+  .refs li:last-child{border-bottom:none}.refs li b{color:var(--ink)}
+  .refs li .yr{font-family:"SF Mono",monospace;color:var(--indigo);font-weight:600;font-size:11px}
+  .deriv{background:linear-gradient(180deg,#10182a,#0b1220);border:1px solid #243049;border-radius:12px;padding:15px 18px;margin:16px 0;color:#d4dcec}
+  .deriv .dvt{font-family:"SF Mono",monospace;font-size:10.5px;letter-spacing:.12em;color:#7da3ff;font-weight:700;margin-bottom:11px;display:flex;align-items:center;gap:7px}
+  .deriv .dvt::before{content:"∑"}
+  .deriv .dstep{display:flex;gap:11px;margin:9px 0;font-size:13px;line-height:1.6}
+  .deriv .dnum{flex:none;width:22px;height:22px;border-radius:6px;background:#1e2b47;color:#7da3ff;font-family:"SF Mono",monospace;font-weight:700;font-size:11px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+  .deriv .dtext{flex:1}
+  .deriv .eq{font-family:"SF Mono",monospace;color:#9BB0FF;display:block;margin:5px 0;font-size:13.5px}
+  .deriv .note{color:#8fa0bd;font-size:11.5px}
+  .deriv b{color:#FFCE5C}
+  .china{background:linear-gradient(180deg,#FBEAE6,var(--card));border:1px solid #E0A98F;border-left:4px solid var(--clay);border-radius:0 12px 12px 0;padding:14px 17px;margin:16px 0}
+  .china .cnt{font-family:"SF Mono",monospace;font-size:10.5px;letter-spacing:.1em;color:var(--clay);font-weight:700;margin-bottom:7px;display:flex;align-items:center;gap:7px}
+  .china .cnt::before{content:"🇨🇳"}
+  .china h5{font-family:"Source Han Serif SC",serif;font-size:15px;font-weight:700;margin-bottom:6px;color:var(--ink)}
+  .china p{font-size:13px;color:var(--ink2);margin:7px 0;line-height:1.65}
+  .china p b{color:var(--clay)}
+  .quiz{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px 17px;margin:16px 0}
+  .quiz .qzt{font-family:"SF Mono",monospace;font-size:10.5px;letter-spacing:.1em;color:var(--teal);font-weight:700;margin-bottom:6px;display:flex;align-items:center;gap:7px}
+  .quiz .qzt::before{content:"✎"}
+  .quiz details{border-bottom:1px solid var(--line2);padding:10px 0}
+  .quiz details:last-child{border-bottom:none}
+  .quiz summary{font-size:13.5px;font-weight:600;color:var(--ink);cursor:pointer;list-style:none;display:flex;gap:8px;align-items:flex-start}
+  .quiz summary::-webkit-details-marker{display:none}
+  .quiz summary::before{content:"Q";flex:none;width:20px;height:20px;border-radius:5px;background:var(--teal-bg);color:var(--teal);font-family:"SF Mono",monospace;font-weight:700;font-size:11px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+  .quiz details[open] summary{margin-bottom:8px}
+  .quiz .ans{font-size:12.5px;color:var(--ink2);line-height:1.6;padding-left:28px}
+  .quiz .ans b{color:var(--ink)}.quiz .ans .eq{font-family:"SF Mono",monospace;color:var(--indigo)}
+  .basics{margin:20px 0 6px}
+  .basics details{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .basics summary.basics-sum{font-family:"Source Han Serif SC","Noto Serif SC",serif;font-weight:700;font-size:14.5px;color:var(--ink);padding:14px 18px;cursor:pointer;background:linear-gradient(180deg,var(--teal-bg),var(--card));list-style:none;display:flex;align-items:center;gap:9px}
+  .basics summary.basics-sum::-webkit-details-marker{display:none}
+  .basics summary.basics-sum::after{content:"▾ 点击展开";margin-left:auto;color:var(--teal);font-size:11px;font-family:"SF Mono",monospace;font-weight:600}
+  .basics details[open] summary.basics-sum::after{content:"▴ 收起"}
+  .basics summary.basics-sum:focus-visible{outline:2px solid var(--teal);outline-offset:-2px}
+  .basics-body{padding:4px 18px 18px}
+  .basics-intro{font-size:12.5px;color:var(--ink3);margin:10px 0 4px;line-height:1.55}
+  .basics-group{font-family:"SF Mono",monospace;font-size:11px;letter-spacing:.1em;color:var(--clay);font-weight:700;margin:18px 0 8px;padding-bottom:5px;border-bottom:1px solid var(--line2)}
+  .npaper{margin-top:9px;padding:9px 12px;background:rgba(154,106,18,.09);border:1px dashed #D9B96A;border-radius:8px;font-size:12px;color:var(--ink2);line-height:1.55}
+  .npaper .npl{font-family:"SF Mono",monospace;font-size:9.5px;font-weight:700;color:var(--gold);letter-spacing:.06em;display:block;margin-bottom:3px}
+  .npaper b{color:var(--ink)}.npaper i{color:var(--ink);font-style:italic}
+  .paperdeep{border:1px solid #D9B96A;border-radius:14px;overflow:hidden;margin:20px 0}
+  .paperdeep .pdh{background:linear-gradient(135deg,#F1E4C6,#FBF6EC);padding:15px 18px;border-bottom:1px solid #E5CF94}
+  .paperdeep .pdh .pdtag{font-family:"SF Mono",monospace;font-size:10px;letter-spacing:.12em;color:var(--gold);font-weight:700}
+  .paperdeep .pdh h4{font-family:"Source Han Serif SC",serif;font-size:17px;font-weight:800;margin:6px 0 4px;line-height:1.32;color:var(--ink)}
+  .paperdeep .pdh .pdmeta{font-family:"SF Mono",monospace;font-size:11px;color:var(--ink3);line-height:1.5}
+  .paperdeep .pdbody{padding:8px 18px 18px;background:var(--card)}
+  .paperdeep .pdsec{margin-top:15px}
+  .paperdeep .pdsec .pdt{font-family:"Source Han Serif SC",serif;font-size:14.5px;font-weight:700;color:var(--ink);margin-bottom:6px;display:flex;align-items:center;gap:9px}
+  .paperdeep .pdsec .pdn{flex:none;width:22px;height:22px;border-radius:6px;background:var(--gold);color:#fff;font-family:"SF Mono",monospace;font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center}
+  .paperdeep .pdsec p{font-size:13px;color:var(--ink2);line-height:1.68;margin:5px 0}
+  .paperdeep .pdsec p b{color:var(--ink)}.paperdeep .pdsec code{font-family:"SF Mono",monospace;background:var(--rail);padding:1px 5px;border-radius:4px;font-size:12px}
+  .paperdeep .pdformula{font-family:"SF Mono",monospace;font-size:13px;background:#0d1424;color:#9BB0FF;border-radius:9px;padding:12px 15px;margin:9px 0;line-height:1.85;overflow-x:auto}
+  .paperdeep .pdformula .c{color:#FF8A6B}.paperdeep .pdformula .g{color:#8fa0bd}
+  .pdbar{margin:12px 0}
+  .pdbar-row{display:flex;align-items:center;gap:10px;margin:7px 0}
+  .pdbar-lbl{flex:none;width:104px;font-size:12px;font-weight:600;color:var(--ink2);text-align:right}
+  .pdbar-track{flex:1;height:26px;background:var(--rail);border-radius:7px;overflow:hidden}
+  .pdbar-fill{height:100%;display:flex;align-items:center;justify-content:flex-end;padding-right:9px;color:#fff;font-family:"SF Mono",monospace;font-weight:700;font-size:12px;border-radius:7px;min-width:42px}
+  .paperdeep .keyfind{background:linear-gradient(180deg,var(--gold-bg),var(--card));border-left:4px solid var(--gold);border-radius:0 9px 9px 0;padding:11px 14px;margin:11px 0;font-size:13px;color:var(--ink2);line-height:1.6}
+  .paperdeep .keyfind b{color:var(--gold)}
+  .cnvideos{margin:18px 0;border:1px solid var(--clay);border-radius:14px;background:linear-gradient(180deg,var(--clay-bg),var(--card));padding:15px 18px}
+  .cnv-head{font-family:"Source Han Serif SC","Noto Serif SC",serif;font-weight:800;font-size:15.5px;color:var(--ink);margin-bottom:6px;display:flex;align-items:center;gap:8px}
+  .cnv-intro{font-size:12.5px;color:var(--ink2);line-height:1.62;margin-bottom:11px}
+  .cnv-intro b{color:var(--clay)}
+  .cnv-tabletitle{font-family:"SF Mono",monospace;font-size:11px;letter-spacing:.1em;color:var(--clay);font-weight:700;margin:18px 0 8px;display:flex;align-items:center;gap:7px}
+  .cnindex{background:var(--card);border-radius:10px;overflow:hidden;font-size:12px}
+  .cnindex th{font-size:10.5px;background:var(--soft);line-height:1.35}
+  .cnindex td{vertical-align:top}
+  .cnindex td:first-child{font-weight:600;color:var(--ink)}
+  .cnindex .lec{color:var(--clay);font-weight:600}
+  .cnindex a{color:var(--clay);font-weight:600}
+  @media (prefers-reduced-motion:reduce){.era.show{animation:none}}
+  @media(max-width:560px){.portrait img,.portrait .mono-fb{height:160px}}
+
+  /* ============ 手机竖屏阅读优化版（覆盖层）============ */
+  /* 单列 · 舒适字号 · 宽留白 · 触控友好 */
+  html{-webkit-text-size-adjust:100%}
+  body{font-size:16px;line-height:1.82}
+  .wrap{max-width:500px;padding:0 16px}
+  .eranav-in{max-width:500px}
+  /* 标题层级 */
+  .hero{padding:32px 0 16px}
+  .hero .kicker{font-size:11px;letter-spacing:.26em}
+  .hero h1{font-size:28px;line-height:1.2}
+  .hero .sub{font-size:14.5px;line-height:1.72}
+  .hero .ref{font-size:10.5px}
+  .era-banner{padding-left:14px}
+  .era-banner h2{font-size:22px;line-height:1.26}
+  .era-banner .drive{font-size:14px}
+  .h3{font-size:18px;margin:26px 0 8px}
+  /* 正文：放大、加行距 */
+  .prose{font-size:16px;line-height:1.86;margin:15px 0}
+  .prose p{margin:13px 0}
+  .prose .lead{font-size:16.5px}
+  /* 顶部脉络时间线：压缩、可横向滑动 */
+  .lineage{margin-top:20px}
+  .lineage-inner{min-width:640px}
+  .ln-school{min-width:78px;padding:9px 7px}
+  .ln-school .nm{font-size:11.5px}
+  .ln-arrow{width:44px}
+  /* 时代导航：更大更易点 */
+  .eranav-in{padding:11px 16px;gap:6px}
+  .etab{padding:10px 15px;font-size:13px}
+  /* 人物卡 */
+  .figures{gap:12px}
+  .portrait{min-width:138px;max-width:none;flex:1 1 138px}
+  .portrait img,.portrait .mono-fb{height:168px}
+  /* 公式块：防溢出、可滑动 */
+  .formula{padding:16px 15px}
+  .formula .big{font-size:18px}
+  .formula-detail,.pdformula{font-size:12.5px;line-height:1.75;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  /* 术语 / 对照：单列、放大 */
+  .glossary{grid-template-columns:1fr;gap:11px}
+  .term{padding:12px 15px}
+  .term .th{font-size:15px}
+  .term .te{font-size:10px}
+  .term .td{font-size:13.5px;line-height:1.62}
+  /* 内容卡：内边距、可读性、留白 */
+  .nobel,.china,.quiz,.casestudy,.bridge,.deep-note,.worked,.refs,.deriv,.cnvideos{padding:15px 16px;margin:16px 0}
+  .nobel .nname{font-size:15px}.nobel .ncite{font-size:13px}.nobel .nbody{font-size:13.5px;line-height:1.7}
+  .npaper{font-size:12.5px;padding:10px 13px}
+  .china h5{font-size:15px}.china p{font-size:13.5px;line-height:1.7}
+  .casestudy h4{font-size:16px}.casestudy .csbody{font-size:13px}
+  .bridge h4{font-size:16px}.bridge p{font-size:14px}
+  .bridge .next{padding:10px 16px;font-size:13.5px;margin-top:12px}
+  /* 小标题标签 */
+  .glossary-title,.videos-title,.myths-title,.refs-title,.worked-title,.cnv-tabletitle{font-size:11.5px;margin:22px 0 9px}
+  /* 误区卡 */
+  .myth{padding:12px 15px}.myth .mx{font-size:13.5px}.myth .mo{font-size:13px;line-height:1.6}
+  /* 算例 / 推导 */
+  .worked{font-size:13px;line-height:1.75}.worked .eq{font-size:13px}
+  .deriv{padding:15px 16px}.deriv .dstep{font-size:13px}.deriv .eq{font-size:13px}.deriv .dnum{width:24px;height:24px}
+  /* 文献 */
+  .refs li{font-size:12.5px;padding:7px 0}
+  /* 视频卡：更大触控区 */
+  .videos{gap:10px}
+  .video{padding:13px 14px;gap:13px}
+  .video .play{width:46px;height:46px;font-size:18px;border-radius:10px}
+  .video .vt{font-size:14.5px}.video .vs{font-size:10px}.video .vd{font-size:12.5px;line-height:1.5}
+  .video-embed{border-radius:10px;margin:11px 0}
+  /* 对照表 */
+  .cnindex{font-size:12px}.cnindex th{font-size:10.5px;padding:8px 7px}.cnindex td{padding:8px 7px}
+  /* 论文深度卡 */
+  .paperdeep{margin:18px 0}
+  .paperdeep .pdh{padding:14px 15px}.paperdeep .pdh h4{font-size:16px}
+  .paperdeep .pdbody{padding:6px 15px 16px}
+  .paperdeep .pdsec .pdt{font-size:14.5px}.paperdeep .pdsec p{font-size:13.5px;line-height:1.7}
+  .pdbar-lbl{width:84px;font-size:11.5px}.pdformula{font-size:12.5px}
+  /* 自测题：更大可点 */
+  .quiz summary{font-size:14.5px}.quiz summary::before{width:22px;height:22px}
+  .quiz .ans{font-size:13px;line-height:1.65;padding-left:30px}
+  /* 基础名词折叠区 */
+  .basics summary.basics-sum{font-size:15px;padding:15px 16px}
+  .basics-body{padding:4px 16px 18px}.basics-group{font-size:11px}
+  /* ===== 交互演示：触控优化 ===== */
+  .demo-wrap{padding:15px 15px}
+  .board{padding:13px 15px}.board .abs{font-size:14.5px}.board .live{font-size:15.5px;line-height:1.65}
+  .vt-title{font-size:10.5px}
+  .demo-wrap table{font-size:11.5px}
+  .demo-wrap th,.demo-wrap td{padding:6px 6px}
+  .demo-wrap td .vsym{font-size:13px;padding:0 4px}
+  .knobs{grid-template-columns:1fr;gap:14px}
+  .kn{font-size:13px}.kval{font-size:13px}.khint{font-size:11px}
+  input[type=range]{height:8px}
+  input[type=range]::-webkit-slider-thumb{width:26px;height:26px;border-width:4px}
+  .btn,.casebtn{padding:10px 14px;font-size:12.5px}
+  .case-btns,.btnrow{gap:8px}.casebtn .cby{font-size:9px}
+  .case-explain{font-size:12.5px;padding:12px 14px}
+  .cap{font-size:11px}
+  /* 页脚 */
+  footer{font-size:11.5px;margin:30px auto;padding:0 16px}
+</style>
+</head>
+<body>
+<div class="hero">
+  <div class="wrap">
+    <div class="kicker">A HISTORY OF MACROECONOMIC THOUGHT</div>
+    <h1 class="serif">宏观经济学的演化</h1>
+    <p class="sub">从亚当·斯密到 HANK 前沿——沿着曼昆《宏观经济学》的叙事，看每个学派如何回答时代的难题、又如何在下一场危机面前露出破绽，从而催生下一次思想革命。理论不是孤立的公式，而是<b>一条被危机推动的链条</b>。</p>
+    <div class="ref">参照 N. Gregory Mankiw《Macroeconomics》· 真实数据 + 真实人物 + 交互演示</div>
+    <div class="lineage"><div class="lineage-inner">
+      <div class="ln-school" data-go="classical"><div class="yr">1776</div><div class="nm">古典学派</div></div>
+      <div class="ln-arrow"><div class="crisis">大萧条</div><div class="ar">→</div></div>
+      <div class="ln-school" data-go="keynes"><div class="yr">1936</div><div class="nm">凯恩斯革命</div></div>
+      <div class="ln-arrow"><div class="crisis">增长之问</div><div class="ar">→</div></div>
+      <div class="ln-school" data-go="solow"><div class="yr">1956</div><div class="nm">索洛增长</div></div>
+      <div class="ln-arrow"><div class="crisis">滞胀</div><div class="ar">→</div></div>
+      <div class="ln-school" data-go="monetarism"><div class="yr">1968</div><div class="nm">货币主义<br>理性预期</div></div>
+      <div class="ln-arrow"><div class="crisis">求微观<br>基础</div><div class="ar">→</div></div>
+      <div class="ln-school" data-go="dsge"><div class="yr">1982</div><div class="nm">现代动态<br>宏观</div></div>
+      <div class="ln-arrow"><div class="crisis">价格粘性</div><div class="ar">→</div></div>
+      <div class="ln-school" data-go="nk"><div class="yr">1993</div><div class="nm">新凯恩斯<br>综合</div></div>
+      <div class="ln-arrow"><div class="crisis">2008<br>危机</div><div class="ar">→</div></div>
+      <div class="ln-school" data-go="hank"><div class="yr">2018</div><div class="nm">HANK<br>异质性</div></div>
+    </div></div>
+  </div>
+</div>
+<div class="eranav"><div class="eranav-in" id="eranav"><button class="etab on" tabindex="0"><span class="en">01</span>古典学派</button><button class="etab" tabindex="0"><span class="en">02</span>凯恩斯革命</button><button class="etab" tabindex="0"><span class="en">03</span>索洛增长</button><button class="etab" tabindex="0"><span class="en">04</span>货币主义·理性预期</button><button class="etab" tabindex="0"><span class="en">05</span>现代动态宏观</button><button class="etab" tabindex="0"><span class="en">06</span>新凯恩斯综合</button><button class="etab" tabindex="0"><span class="en">07</span>HANK 前沿</button></div></div>
+<div class="wrap">
+<section class="basics">
+  <details>
+    <summary class="basics-sum">📖 宏观经济学基础名词速查　·　看不懂 GDP、CPI、失业率、AD-AS？点此展开</summary>
+    <div class="basics-body">
+      <div class="basics-intro">下面是贯穿全篇的核心词汇。读到不熟悉的术语时回到这里查一查；理解了这些"地基"，后面的理论就顺了。</div>
+
+      <div class="basics-group">一 · 产出与收入</div>
+      <div class="glossary">
+        <div class="term"><div class="th">GDP 国内生产总值<span class="te">GROSS DOMESTIC PRODUCT</span></div><div class="td">一国在一定时期内、<b>境内</b>生产的全部<b>最终</b>商品与服务的市场价值总和，是衡量经济规模与景气最核心的指标。三种等价算法：生产法、支出法（<code>C+I+G+NX</code>）、收入法。</div></div>
+        <div class="term"><div class="th">名义 GDP vs 真实 GDP<span class="te">NOMINAL / REAL</span></div><div class="td"><b>名义</b>按当年价格计算（含物价变动）；<b>真实</b>按某基年不变价格计算、剔除通胀，才反映产量的真实变化。比较增长必须看真实 GDP。</div></div>
+        <div class="term"><div class="th">潜在 GDP 与产出缺口<span class="te">POTENTIAL / OUTPUT GAP</span></div><div class="td"><b>潜在 GDP</b>＝充分就业、资源正常利用下能达到的产出；实际与潜在之差＝<b>产出缺口</b>。缺口为负＝衰退闲置，为正＝过热。是货币政策的关键标尺。</div></div>
+        <div class="term"><div class="th">GNP / GNI 国民生产/收入<span class="te">GROSS NATIONAL</span></div><div class="td">GDP 按"<b>地域</b>"统计；GNP/GNI 按"<b>国民</b>"统计（本国国民在全球的产出/收入）。两者之差是来自国外的净要素收入。</div></div>
+        <div class="term"><div class="th">人均 GDP<span class="te">GDP PER CAPITA</span></div><div class="td">GDP ÷ 人口，衡量平均生活水平与发展阶段，是跨国、跨地区比较最常用的口径。</div></div>
+      </div>
+
+      <div class="basics-group">二 · 物价与通胀</div>
+      <div class="glossary">
+        <div class="term"><div class="th">CPI 消费者物价指数<span class="te">CONSUMER PRICE INDEX</span></div><div class="td">跟踪一篮子典型消费品价格随时间的变化，是衡量<b>通货膨胀</b>最常用的指标。其同比变化率即 CPI 通胀率。</div></div>
+        <div class="term"><div class="th">通货膨胀 / 通货紧缩<span class="te">INFLATION / DEFLATION</span></div><div class="td">物价总水平<b>持续上升</b>＝通胀，<b>持续下降</b>＝通缩。温和通胀（约 2%）被视为健康，通缩则可能引发"需求萎缩—物价再降"的螺旋。</div></div>
+        <div class="term"><div class="th">GDP 平减指数<span class="te">GDP DEFLATOR</span></div><div class="td"><code>名义GDP / 真实GDP × 100</code>。覆盖<b>全部</b>产出（而非仅消费篮子）的物价指标，比 CPI 更全面。</div></div>
+        <div class="term"><div class="th">PPI 生产者物价指数<span class="te">PRODUCER PRICE INDEX</span></div><div class="td">衡量生产环节（出厂）价格，常<b>领先</b>于 CPI，反映上游成本压力。PPI 与 CPI 的剪刀差是常见的景气信号。</div></div>
+      </div>
+
+      <div class="basics-group">三 · 就业</div>
+      <div class="glossary">
+        <div class="term"><div class="th">失业率<span class="te">UNEMPLOYMENT RATE</span></div><div class="td">失业人口 ÷ 劳动力（就业者＋正在找工作的失业者）。注意：<b>放弃找工作者不计入劳动力</b>，故失业率可能低估真实困境。</div></div>
+        <div class="term"><div class="th">劳动参与率<span class="te">PARTICIPATION RATE</span></div><div class="td">劳动力 ÷ 适龄人口，反映愿意工作的人口比例。它下降会使失业率"虚低"。</div></div>
+        <div class="term"><div class="th">充分就业<span class="te">FULL EMPLOYMENT</span></div><div class="td">并非零失业，而是只剩<b>摩擦性</b>与<b>结构性</b>失业、通胀稳定时的状态，对应"自然失业率"。</div></div>
+      </div>
+
+      <div class="basics-group">四 · 增长与周期</div>
+      <div class="glossary">
+        <div class="term"><div class="th">经济增长率<span class="te">GROWTH RATE</span></div><div class="td"><b>真实</b> GDP 的同比变化率，衡量经济扩张速度。长期增长由技术进步决定（见索洛一站）。</div></div>
+        <div class="term"><div class="th">经济周期<span class="te">BUSINESS CYCLE</span></div><div class="td">经济围绕长期趋势的扩张—收缩波动，依次经历<b>繁荣 → 衰退 → 萧条 → 复苏</b>。宏观短期分析的主要对象。</div></div>
+        <div class="term"><div class="th">衰退 / 萧条<span class="te">RECESSION / DEPRESSION</span></div><div class="td"><b>衰退</b>通常指真实 GDP 连续两季下降或经济活动广泛收缩；<b>萧条</b>是极严重、持久的衰退（如 1930 年代大萧条）。</div></div>
+      </div>
+
+      <div class="basics-group">五 · 两大政策</div>
+      <div class="glossary">
+        <div class="term"><div class="th">财政政策<span class="te">FISCAL POLICY</span></div><div class="td">政府通过<b>支出与税收</b>调节总需求。衰退时增支/减税（扩张），过热时减支/增税（紧缩）。工具是凯恩斯一站的乘数。</div></div>
+        <div class="term"><div class="th">货币政策<span class="te">MONETARY POLICY</span></div><div class="td">中央银行通过<b>利率与货币供给</b>调节经济。降息/放水＝宽松，加息/收紧＝紧缩。新凯恩斯一站的泰勒规则刻画其操作。</div></div>
+        <div class="term"><div class="th">中央银行<span class="te">CENTRAL BANK</span></div><div class="td">发行货币、制定货币政策、监管金融、维持物价与金融稳定的机构，如美联储（Fed）、中国人民银行（PBoC）。</div></div>
+      </div>
+
+      <div class="basics-group">六 · 货币与利率</div>
+      <div class="glossary">
+        <div class="term"><div class="th">货币供给 M0 / M1 / M2<span class="te">MONEY SUPPLY</span></div><div class="td">按流动性分层：<b>M0</b>＝流通中现金；<b>M1</b>＝M0＋活期存款；<b>M2</b>＝M1＋定期存款等。M2 最常用作"广义货币"。</div></div>
+        <div class="term"><div class="th">利率：名义 vs 真实<span class="te">NOMINAL / REAL RATE</span></div><div class="td"><code>真实利率 ≈ 名义利率 − 预期通胀</code>（费雪方程式）。真正影响储蓄与投资决策的是<b>真实</b>利率。</div></div>
+        <div class="term"><div class="th">基准 / 政策利率<span class="te">POLICY RATE</span></div><div class="td">央行设定、用以引导市场利率的核心利率，如美联储联邦基金利率、中国的 LPR / MLF。</div></div>
+      </div>
+
+      <div class="basics-group">七 · 总量分析框架</div>
+      <div class="glossary">
+        <div class="term"><div class="th">总需求 AD<span class="te">AGGREGATE DEMAND</span></div><div class="td">在各物价水平下，经济体愿意购买的商品与服务总量，<code>AD = C + I + G + NX</code>。下倾。</div></div>
+        <div class="term"><div class="th">总供给 AS<span class="te">AGGREGATE SUPPLY</span></div><div class="td">在各物价水平下企业愿意生产的总量。<b>短期</b>向上倾斜（价格粘性），<b>长期</b>垂直于潜在产出（货币中性）。</div></div>
+      </div>
+
+      <div class="basics-group">八 · 开放经济</div>
+      <div class="glossary">
+        <div class="term"><div class="th">汇率<span class="te">EXCHANGE RATE</span></div><div class="td">两种货币的兑换比率。本币<b>贬值</b>利出口、抑进口；升值反之。</div></div>
+        <div class="term"><div class="th">国际收支 / 贸易差额<span class="te">BALANCE OF PAYMENTS</span></div><div class="td">一国与世界全部交易的记录；其中<b>出口 − 进口</b>＝贸易差额（顺差/逆差），即 GDP 支出法中的 NX。</div></div>
+      </div>
+    
+      <div class="basics-group">▶ 入门视频 · 英文原版（MRU；如需中文，见页首"🎬 中文视频讲解"专区）</div>
+      <div class="videos">
+        <a class="video" href="https://mru.org/courses/principles-economics-macroeconomics/gross-domestic-product-definition-what-is-gdp" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">什么是 GDP？</div><div class="vs">MRU · What Is GDP?</div><div class="vd">把经济想成一个大超市，收银台加总的就是 GDP——什么算"最终商品"、为何法国红酒算法国 GDP。</div></div></a>
+        <a class="video" href="https://mru.org/courses/principles-economics-macroeconomics/real-versus-nominal-gdp" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">名义 GDP vs 真实 GDP</div><div class="vs">MRU · Nominal vs. Real GDP</div><div class="vd">1950 年 GDP 仅 3200 亿、2015 年超 17 万亿——为何这个"55 倍"是物价制造的幻觉。</div></div></a>
+        <a class="video" href="https://mru.org/courses/principles-economics-macroeconomics/gdp-per-capita-standard-of-living" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">人均真实 GDP 与生活水平</div><div class="vs">MRU · Real GDP per Capita</div><div class="vd">为何人均真实 GDP 还与寿命、教育、穷人收入相关——它衡量的不只是钱。</div></div></a>
+        <a class="video" href="https://mru.org/courses/principles-economics-macroeconomics/united-states-measure-inflation" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">如何衡量通胀（CPI）</div><div class="vs">MRU · Measuring Inflation</div><div class="vd">用 CPI（一篮子物价的加权平均）算通胀率；并用 FRED 看过去物价如何翻倍。</div></div></a>
+        <a class="video" href="https://mru.org/courses/principles-economics-macroeconomics/labor-force-unemployment-rate" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">失业率是怎么定义的</div><div class="vs">MRU · Defining the Unemployment Rate</div><div class="vd">失业率 = 失业人口 / 劳动力；为何放弃找工作者不计入——以及 1982、2009 的高点。</div></div></a>
+        <a class="video" href="https://mru.org/courses/principles-economics-macroeconomics/labor-force-participation-rate-formula" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">劳动参与率</div><div class="vs">MRU · Labor Force Participation</div><div class="vd">参与率 = 劳动力 / 适龄人口；女性入职与婴儿潮退休如何改变它。</div></div></a>
+      </div>
+</div>
+  </details>
+</section>
+
+<section class="cnvideos">
+  <div class="cnv-head">🎬 中文视频讲解 · 免费系统课程（哔哩哔哩）</div>
+  <div class="cnv-intro">本页其余视频卡多为<b>英文原版</b>（MRU，画面直观、配套练习好）。如果你更想要<b>中文讲解</b>，下面这几门 B 站免费课程从"什么是 GDP"一直讲到 DSGE，覆盖全篇、循序渐进，是系统学习的首选：</div>
+  <div class="video-embed" style="margin:12px 0 6px"><iframe src="./宏观经济学的演化 · 手机阅读版_files/player.html" scrolling="no" frameborder="no" framespacing="0" allowfullscreen="true" loading="lazy"></iframe></div>
+  <div class="vfallback" style="margin-bottom:6px">▲ 西南财大《宏观经济学》公开课 · 可直接播放（建议从这门系统入门）。若未显示，<a href="https://www.bilibili.com/video/BV1k64y127zS/" target="_blank" rel="noopener">点此在 B 站打开</a>。</div>
+  <div class="videos">
+    <a class="video" href="https://www.bilibili.com/video/BV1k64y127zS/" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">西南财经大学《宏观经济学》公开课 · 83 讲</div><div class="vs">哔哩哔哩 · 大学公开课（马工程/高鸿业版）</div><div class="vd">含"如何理解 GDP"、失业、通胀、货币财政、经济周期与增长——系统入门首选，对应本篇全部基础名词。</div></div></a>
+    <a class="video" href="https://www.bilibili.com/video/av14177954/" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">浙江大学 叶航《宏观经济学》· 84 讲</div><div class="vs">哔哩哔哩 · 大学公开课</div><div class="vd">深入浅出、口碑极佳的中文宏观全程课，适合从零打基础。</div></div></a>
+    <a class="video" href="https://www.bilibili.com/video/BV1DV41167ye/" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">徐高《宏观经济学二十五讲：中国视角》· 模型还原</div><div class="vs">哔哩哔哩 · 北大国发院 · 中国视角</div><div class="vd">含<b>索洛模型实证演示</b>、用中国宏观数据讲增长与周期——中文讲解，最贴合你的区域经济研究。</div></div></a>
+    <a class="video" href="https://space.bilibili.com/88461692" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">3Blue1Brown 官方 ·《微积分/线性代数的本质》</div><div class="vs">哔哩哔哩 · 官方中文频道</div><div class="vd">打通本篇各推导（欧拉方程、最优化、增长核算）背后的数学直觉，动画讲解、中文字幕。</div></div></a>
+  </div>
+  <div class="cnv-tabletitle">📑 主题 → 中文课程对照表（精确到讲，点表头可搜课程）</div>
+  <table class="cnindex">
+    <thead><tr><th>本篇主题</th><th>标准教材章节<br>（西南财大公开课可查）</th><th>徐高《二十五讲：中国视角》<br>（<a href="https://www.bilibili.com/video/BV1gx4y1F7jT/" target="_blank" rel="noopener">B 站直链 · 北大国发院 29 讲</a>）</th></tr></thead>
+    <tbody>
+      <tr><td>基础名词（GDP / CPI / 失业）</td><td>国民收入核算；失业与通货膨胀</td><td><span class="lec">第 2 讲</span>《通过 GDP 认识中国经济》</td></tr>
+      <tr><td>古典 · 货币数量论</td><td>货币理论与货币政策</td><td><span class="lec">第 13 讲</span>《灵活价格下的货币经济》</td></tr>
+      <tr><td>凯恩斯 · 乘数 / IS-LM</td><td>简单国民收入决定；IS-LM</td><td><span class="lec">第 12 讲</span>《财政政策：凯恩斯 vs. 李嘉图》</td></tr>
+      <tr><td>索洛 · 增长 / 报酬递减</td><td>经济增长</td><td><span class="lec">第 3 讲</span>《增长的供给面分析》＋<span class="lec">第 4 讲</span></td></tr>
+      <tr><td>货币主义 · 菲利普斯 / 理性预期</td><td>失业与通货膨胀</td><td><span class="lec">第 5 讲</span>《均衡宏观方法论(上)》（菲利普斯 · 理性预期）</td></tr>
+      <tr><td>现代动态宏观 · 欧拉 / 拉姆齐 / DSGE</td><td>（中级 / 高级宏观）</td><td><span class="lec">第 6 讲</span>（一般均衡）＋<span class="lec">第 7–8 讲</span>《消费与储蓄的决定》（拉姆齐）</td></tr>
+      <tr><td>新凯恩斯 · 价格粘性 / 货币政策</td><td>总需求-总供给；货币政策</td><td><span class="lec">第 14 讲</span>《黏性价格下的货币经济与货币政策》</td></tr>
+      <tr><td>HANK · 异质性 / 消费不足</td><td>（前沿，本科少涉及）</td><td><span class="lec">第 9 讲</span>《中国的消费不足》</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ===== 古典 ===== -->
+<section class="era show" data-id="classical">
+  <div class="era-banner">
+    <div class="etag">第一站 · CLASSICAL ECONOMICS</div>
+    <h2 class="serif">古典学派：看不见的手与货币的面纱</h2>
+    <div class="yrs">1776 — 1936 · 亚当·斯密 / 萨伊 / 费雪</div>
+    <div class="drive">驱动问题：<b>市场会自我纠正吗？货币除了改变物价，还能改变什么吗？</b></div>
+  </div>
+  <div class="figures">
+    <figure class="portrait">
+      <img src="./宏观经济学的演化 · 手机阅读版_files/AdamSmith.jpg" alt="亚当·斯密" loading="lazy" onerror="this.closest(&#39;.portrait&#39;).classList.add(&#39;failed&#39;)">
+      <div class="mono-fb">斯</div>
+      <figcaption><div class="pn">亚当·斯密</div><div class="pd">Adam Smith · 1723–1790</div><div class="pc">《国富论》(1776)。"看不见的手"——分散的自利通过市场达成秩序。</div><div class="credit">Wikimedia · PD-Art</div></figcaption>
+    </figure>
+    <figure class="portrait">
+      <div class="mono-fb" style="display:flex">费</div>
+      <figcaption><div class="pn">欧文·费雪</div><div class="pd">Irving Fisher · 1867–1947</div><div class="pc">交易方程 MV=PY 的集大成者，奠定货币数量论的现代形式。</div></figcaption>
+    </figure>
+  </div>
+  <div class="prose">
+    <p class="lead">古典经济学相信市场能自我出清：工资与价格灵活调整，失业只是暂时的；储蓄通过利率自动转化为投资（萨伊定律——"供给创造自己的需求"）。在这个世界里，<b>货币只是一层面纱</b>：它决定物价高低，却不影响真实产出与就业。</p>
+    <p>这条洞见的数学表达，就是费雪交易方程：经济中花出去的总货币（货币量×流通速度），必然等于买到东西的总价值（物价×真实产出）。当产出与流速短期稳定时，多印的钱无处可去，只能推高物价。</p>
+  </div>
+  <div class="formula"><div class="big"><span style="color:#46D6C6">M</span> × <span style="color:#9BB0FF">V</span> = <span style="color:#FFCE5C">P</span> × <span style="color:#FF8A6B">Y</span></div><div class="cap">费雪交易方程 · 货币数量论的核心</div></div>
+  <div class="h3">深入理解 · 货币中性与古典二分法</div>
+  <div class="prose">
+    <p>古典体系的精髓是"<b>古典二分法</b>"(classical dichotomy)：真实变量（产出、就业、相对价格）由真实因素（技术、偏好、要素禀赋）决定；名义变量（物价水平、名义工资）由货币量决定。两者互不干扰，货币像一层面纱盖在真实经济之上却不改变其形状——这就是<b>货币中性</b>。</p>
+    <p>关键要分清：费雪方程 MV=PY 本身是一个<b>恒等式</b>（因定义而永远成立的会计关系），不是理论。它要获得预测力，需要两个古典假设：(1) 流通速度 V 由制度与支付习惯决定、短期稳定；(2) 真实产出 Y 由充分就业决定、与货币无关。两个钉子钉死后，方程退化为 <code>P ∝ M</code>——物价与货币量成正比。这就是古典经济学家"通胀永远是货币现象"信念的来源。</p>
+  </div>
+  <div class="formula-detail">两边取增长率（小写=增长率）：　<span class="v">m + v = π + y</span>　<span class="g">// 货币增长 + 流速增长 = 通胀 + 真实增长</span><br>古典假设 <span class="c">v ≈ 0、y 由真实因素定</span> ⟹ 　<span class="v">π ≈ m − y</span>　<span class="g">// 货币增速超过产出增速的部分变成通胀</span></div>
+  <div class="glossary-title">专有名词解释</div>
+  <div class="glossary">
+    <div class="term"><div class="th">货币中性<span class="te">MONEY NEUTRALITY</span></div><div class="td">货币供给变化只改变名义变量（物价、名义工资），不改变真实变量（产出、就业、真实工资）。是古典与多数长期模型的核心结论。</div></div>
+    <div class="term"><div class="th">古典二分法<span class="te">CLASSICAL DICHOTOMY</span></div><div class="td">把经济分成可独立分析的"真实面"与"名义面"：真实量由真实因素决定，名义量由货币决定，互不影响。</div></div>
+    <div class="term"><div class="th">恒等式 vs 理论<span class="te">IDENTITY</span></div><div class="td"><b>恒等式</b>因定义而永远成立（如 MV≡PY）；要变成有预测力的<b>理论</b>，必须对变量行为加假设（如 V、Y 稳定）。这是读懂宏观模型的第一道关。</div></div>
+    <div class="term"><div class="th">萨伊定律<span class="te">SAY'S LAW</span></div><div class="td">"供给创造自己的需求"——生产本身产生等额购买力，故总体上不会出现普遍的需求不足。大萧条对它构成致命反例。</div></div>
+    <div class="term"><div class="th">名义 vs 真实<span class="te">NOMINAL / REAL</span></div><div class="td"><b>名义</b>变量以当期货币计量（含通胀）；<b>真实</b>变量剔除物价、反映实际购买力。混淆两者即"货币幻觉"。</div></div>
+    <div class="term"><div class="th">货币流通速度<span class="te">VELOCITY</span></div><div class="td"><code>V = PY/M</code>，每单位货币一年用于交易的平均次数，反映周转效率。恐慌时人们囤钱，V 骤降。</div></div>
+  </div>
+  <div class="nobel">
+    <div class="nh"><div class="medal">🏅</div><div><div class="nname">货币数量论的现代验证</div><div class="nyr">诺贝尔经济学奖始于 1969 年 · 古典奠基者均早于此</div></div></div>
+    <div class="nbody">斯密、萨伊、费雪都生活在诺奖设立之前。但他们的核心命题——<b>长期中货币是中性的、通胀是货币现象</b>——在 20 世纪由 <b>米尔顿·弗里德曼（1976 年诺奖）</b>用两个世纪的货币史数据严格验证（详见"货币主义"一站）。古典直觉，经现代计量重生。</div>
+    <div class="npaper"><span class="npl">📄 获奖代表论文</span>费雪 <i>The Purchasing Power of Money</i>（1911）系统化了 MV=PY，并提出"<b>真实利率 = 名义利率 − 预期通胀</b>"（费雪方程式）。弗里德曼-施瓦茨 <i>A Monetary History of the United States, 1867–1960</i>（1963）则以海量数据为数量论提供了现代实证支撑。</div>
+  </div>
+  <div class="videos-title"><div class="videos-title" style="color:var(--clay)">▶ 中文视频讲解（本节）</div>
+  <div class="videos">
+    <a class="video" href="https://www.bilibili.com/video/BV1k64y127zS/" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">西南财大《宏观经济学》· 货币理论与货币政策章</div><div class="vs">哔哩哔哩 · 大学公开课（83 讲）</div><div class="vd">货币、利率与货币中性 ｜ 进阶看徐高《二十五讲》<b>第 13 讲《灵活价格下的货币经济》</b>（中国视角）。</div></div></a>
+  </div>
+  ▶ 英文视频讲解（点击观看 · 含讲稿与练习题）</div>
+  <div class="videos">
+    <a class="video" href="https://mru.org/courses/principles-economics-macroeconomics/inflation-quantity-theory-of-money" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">货币数量论 MV=PY</div><div class="vs">MRU · Principles of Macroeconomics</div><div class="vd">用"一张美元一年的旅程"直观讲清流速 V 与恒等式的含义。</div></div></a>
+    <a class="video" href="https://mru.org/courses/principles-economics-macroeconomics/velocity-aggregate-demand" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">流速的变化：为何 2008 没引发通胀</div><div class="vs">MRU · Changes in Velocity</div><div class="vd">恰好解释本节案例——恐慌如何让 V 骤降、对冲货币扩张。</div></div></a>
+  </div>
+  <div class="h3">动手演示：货币如何决定物价</div>
+  <div class="demo-wrap">
+    <div class="board">
+      <div class="abs"><span class="bm">M</span> <span class="op">×</span> <span class="bv">V</span> <span class="op">=</span> <span class="bp">P</span> <span class="op">×</span> <span class="by">Y</span></div>
+      <div class="live"><span class="bm" id="fi-M">100</span><span class="op">×</span><span class="bv" id="fi-V">2.0</span><span class="op">=</span><span class="bp" id="fi-P">100.0</span><span class="op">×</span><span class="by" id="fi-Y">2.0</span><span class="op" style="margin-left:12px">通胀</span> <span class="bw" id="fi-infl">+0.0%</span></div>
+    </div>
+    <div class="vt-title">变量解释</div>
+    <table><thead><tr><th>符号</th><th>名称</th><th>含义</th><th>典型值</th><th>现值</th></tr></thead><tbody>
+      <tr><td><span class="vsym s-teal">M</span></td><td>货币供给</td><td>流通的货币总量（央行可控）</td><td>随政策</td><td class="vnow" id="fi-Mt">100</td></tr>
+      <tr><td><span class="vsym s-indigo">V</span></td><td>流通速度</td><td>每单位货币一年交易几次；信心崩溃时骤降</td><td>1–8</td><td class="vnow" id="fi-Vt">2.0</td></tr>
+      <tr><td><span class="vsym s-gold">P</span></td><td>物价水平</td><td>P=MV/Y（基准=100）</td><td>指数</td><td class="vnow" id="fi-Pt">100</td></tr>
+      <tr><td><span class="vsym s-clay">Y</span></td><td>真实产出</td><td>实际生产的商品量</td><td>随增长</td><td class="vnow" id="fi-Yt">2.0</td></tr>
+    </tbody></table>
+    <canvas id="cv-fi" width="880" height="300"></canvas>
+    <div class="cap">物价表 P=M·V/Y · 三个箭头显示各变量把物价往哪推</div>
+    <div class="knobs">
+      <div class="knob"><div class="kh"><span class="kn">货币 <span class="kx">M</span></span><span class="kval" id="fi-Mv" style="color:var(--teal)">100</span></div><input type="range" id="fi-Ms" min="40" max="400" step="5" value="100" style="--kc: var(--teal); --f: 16.666666666666664%;"></div>
+      <div class="knob"><div class="kh"><span class="kn">流速 <span class="kx">V</span></span><span class="kval" id="fi-Vv" style="color:var(--indigo)">2.0</span></div><input type="range" id="fi-Vs" min="0.5" max="8" step="0.1" value="2" style="--kc: var(--indigo); --f: 20%;"></div>
+      <div class="knob"><div class="kh"><span class="kn">产出 <span class="kx">Y</span></span><span class="kval" id="fi-Yv" style="color:var(--clay)">2.0</span></div><input type="range" id="fi-Ys" min="0.8" max="6" step="0.1" value="2" style="--kc: var(--clay); --f: 23.076923076923077%;"></div>
+    </div>
+    <div class="cases-title">真实案例 · 点击载入</div>
+    <div class="case-btns" id="fi-cases">
+      <button class="casebtn" data-c="normal"><span class="cby">基准</span>平稳经济</button>
+      <button class="casebtn" data-c="qe"><span class="cby">2008–2020</span>QE+流速崩溃</button>
+      <button class="casebtn" data-c="hyper"><span class="cby">魏玛/津巴布韦</span>恶性通胀</button>
+      <button class="casebtn" data-c="growth"><span class="cby">高增长期</span>产出扩张</button>
+    </div>
+    <div class="case-explain" id="fi-explain">点上方按钮载入真实场景。</div>
+  </div>
+  <div class="casestudy">
+    <div class="cstag">案例研究 · 真实数据</div>
+    <h4>为什么 2008 年后"大放水"却没有引发通胀？</h4>
+    <canvas id="cv-velocity" width="880" height="300"></canvas>
+    <div class="csbody"><p>古典数量论说"印钞必通胀"，但 2008 后美联储把货币基础扩张数倍，通胀却长期低迷。秘密在被数量论假定为常数的<b>流通速度 V</b>：金融危机后人们与银行囤积货币，美国 M2 流速从 1997 年的近 2.0 一路跌到 2020 年的约 1.1。<b>M 涨、V 跌，两者对冲，P 几乎不动。</b>这说明古典框架在恐慌期失灵——也为凯恩斯埋下伏笔。</p></div>
+  </div>
+  
+  <div class="h3">深入拓展 · 利率、货币需求与价格-铸币流动</div>
+  <div class="prose">
+    <p>古典体系里，<b>真实利率由储蓄与投资在"可贷资金市场"上决定</b>，与货币量无关——这与凯恩斯后来的"利率由货币市场决定"形成根本对立。货币需求则由<b>剑桥方程</b> M = k·P·Y 刻画，其中 k 是人们愿意以货币形式持有的名义收入比例，恰好是流速的倒数（k = 1/V）。它与费雪方程是同一枚硬币的两面：费雪强调"交易"，剑桥强调"持有"。</p>
+    <p>休谟早在 1752 年就用<b>价格-铸币流动机制</b>(price-specie-flow) 给出货币中性的国际版：一国货币（黄金）增多→物价上涨→出口变贵、进口变廉→贸易逆差→黄金外流，直到物价回落。货币量的变化最终被价格吸收，真实贸易格局回归。这是"长期货币中性"最早的动态论证之一。</p>
+  </div>
+  <div class="formula-detail">剑桥方程：　<span class="eq">M = k·P·Y</span>，　其中 <span class="eq">k = 1/V</span>　<span class="g">// 货币需求 = 想持有的名义收入比例</span><br>等价于费雪式：　<span class="eq">M·(1/k) = P·Y ⟺ M·V = P·Y</span>　<span class="g">// "交易观"与"持有观"殊途同归</span></div>
+  <div class="myths-title">常见误区</div>
+  <div class="myths">
+    <div class="myth"><div class="mx">印钞票总能刺激真实经济、创造就业。</div><div class="mo"><span><b>长期货币中性</b>：当价格、工资充分调整后，多印的钱只按比例推高物价（<code>P ∝ M</code>），真实产出回到由技术与要素决定的水平。短期或有效果，但不可持续。</span></div></div>
+    <div class="myth"><div class="mx">持续通胀是商家贪婪或成本上涨造成的。</div><div class="mo"><span>单次成本冲击只能造成<b>一次性</b>价格上升；<b>持续</b>的通胀几乎总伴随货币供给的持续扩张。弗里德曼名言："通胀在任何时候、任何地方都是一种货币现象。"</span></div></div>
+    <div class="myth"><div class="mx">MV=PY 本身就证明了"印钱必通胀"。</div><div class="mo"><span>MV≡PY 只是<b>恒等式</b>（永真）。要得出"M→P"的<b>因果</b>结论，必须额外假设 V 稳定、Y 由真实因素定。把恒等式误当理论，是宏观学习最常见的坑。</span></div></div>
+  </div>
+  <div class="worked-title">数值算例 · 货币翻倍与物价</div>
+  <div class="worked">
+    <div class="wt">QUANTITY THEORY · WORKED EXAMPLE</div>
+    <div class="step">设 <span class="eq">M=1000，V=4，Y=2000</span> ⟹ <span class="eq">P = MV/Y = 1000×4/2000 = <b>2.0</b></span></div>
+    <div class="step">央行把货币翻倍 <span class="eq">M=2000</span>（V、Y 不变）⟹ <span class="eq">P = 2000×4/2000 = <b>4.0</b></span> ⟹ 物价<b>翻倍</b>，真实产出 Y 不变。</div>
+    <div class="step">若同时真实增长 <span class="eq">Y=2200</span> ⟹ <span class="eq">P = 2000×4/2200 ≈ <b>3.64</b></span> ⟹ 增长吸收了部分货币，通胀被压低。</div>
+  </div>
+  <div class="refs-title">经典文献</div>
+  <div class="refs"><ul>
+    <li><b>Irving Fisher</b>, <i>The Purchasing Power of Money</i> <span class="yr">1911</span> — 交易方程 MV=PY 的现代奠基。</li>
+    <li><b>David Hume</b>, "Of Money" <span class="yr">1752</span> — 价格-铸币流动机制，货币中性的最早动态论证。</li>
+    <li><b>Milton Friedman</b>, "The Quantity Theory of Money: A Restatement" <span class="yr">1956</span> — 把数量论重述为货币需求理论。</li>
+  </ul></div>
+  
+  <div class="h3">专业深化 · 推导、中国实践与自测</div>
+  <div class="deriv">
+    <div class="dvt">完整推导 · 从恒等式到"通胀=货币增速−真实增速"</div>
+    <div class="dstep"><div class="dnum">1</div><div class="dtext">从交易恒等式出发：<span class="eq">M · V = P · Y</span></div></div>
+    <div class="dstep"><div class="dnum">2</div><div class="dtext">两边取自然对数（乘法变加法）：<span class="eq">ln M + ln V = ln P + ln Y</span></div></div>
+    <div class="dstep"><div class="dnum">3</div><div class="dtext">对时间求导，每一项变成增长率（记小写为增长率）：<span class="eq">m + v = π + y</span><span class="note">∵ d(ln X)/dt = Ẋ/X = X 的增长率</span></div></div>
+    <div class="dstep"><div class="dnum">4</div><div class="dtext">解出通胀：<span class="eq">π = m + v − y</span></div></div>
+    <div class="dstep"><div class="dnum">5</div><div class="dtext">代入古典假设 <b>v ≈ 0</b>（流速稳定）：<span class="eq">π ≈ m − y</span><span class="note">通胀 = 货币增速 − 真实增速。这就是数量论的可检验命题。</span></div></div>
+  </div>
+  <div class="china">
+    <div class="cnt">中国与区域经济视角</div>
+    <h5>为何中国 M2 常年两位数增长，CPI 却温和？</h5>
+    <p>2000—2015 年中国 M2 增速多在 <b>12%—16%</b>，但 CPI 多数年份仅 2%—4%。用 <span style="font-family:monospace">π ≈ m − y</span> 一眼看懂：同期真实 GDP 增速高达 <b>7%—10%</b>，巨大的 y 吸收了大量货币；加之经济"货币化"（市场化使货币需求上升、流速 v 下降），进一步对冲。<b>高 M2 ≠ 高通胀，前提是真实增长够快。</b></p>
+    <p>但要警惕数量论的盲区：被 CPI 漏掉的货币，很大一部分涌入了<b>资产价格</b>（尤其房地产）。所以"温和通胀"不等于"货币中性无代价"——这也是理解中国房价与区域信贷配置的一把钥匙。</p>
+  </div>
+  <div class="quiz">
+    <div class="qzt">思考与自测（点击展开答案）</div>
+    <details><summary>货币增长 10%、真实产出增长 3%、流速不变，通胀率约为多少？</summary><div class="ans">由 <span class="eq">π ≈ m − y = 10% − 3% = 7%</span>。多出来的 7% 货币增速无处可去，只能推高物价。</div></details>
+    <details><summary>为何 2008 年后美国大幅扩表却没引发高通胀？</summary><div class="ans">流速 V 骤降（恐慌与银行囤积货币），抵消了 M 的上升；叠加 Y 低迷。MV=PY 中 <b>M↑ 而 V↓</b>，两者对冲，P 几乎不动。</div></details>
+    <details><summary>"MV=PY 是恒等式"与"货币数量论是理论"有何不同？</summary><div class="ans">恒等式因定义而<b>永真</b>、不含因果；数量论是在恒等式上额外假设"V、Y 稳定"后得到的、有预测力的<b>因果</b>命题（M→P）。混淆两者是宏观入门最常见的错误。</div></details>
+  </div>
+  <div class="bridge">
+    <div class="bt">未解之谜 → 下一站</div>
+    <h4>古典学派碰上了大萧条</h4>
+    <p>1929 年起，美国失业率冲到 <b>25%</b> 并持续了整整十年。按古典理论，工资该下降、市场该自动恢复充分就业——但它没有。<b>"市场长期会自我纠正"成了空洞的安慰</b>，正如凯恩斯的名言："长期来看，我们都死了。"经济学需要一套能解释持续大规模失业的新理论。</p>
+    <span class="next" data-go="keynes">前往 · 凯恩斯革命 →</span>
+  </div>
+</section>
+
+<!-- ===== 凯恩斯 ===== -->
+<section class="era" data-id="keynes">
+  <div class="era-banner">
+    <div class="etag">第二站 · THE KEYNESIAN REVOLUTION</div>
+    <h2 class="serif">凯恩斯革命：需求决定一切</h2>
+    <div class="yrs">1936 — 1970 · 约翰·梅纳德·凯恩斯</div>
+    <div class="drive">驱动问题：<b>当市场陷入持续衰退、自己爬不出来，政府该做什么？</b></div>
+  </div>
+  <div class="figures">
+    <figure class="portrait">
+      <img src="./宏观经济学的演化 · 手机阅读版_files/John_Maynard_Keynes_1929.jpg" alt="凯恩斯" loading="lazy" onerror="this.closest(&#39;.portrait&#39;).classList.add(&#39;failed&#39;)">
+      <div class="mono-fb">凯</div>
+      <figcaption><div class="pn">约翰·梅纳德·凯恩斯</div><div class="pd">J. M. Keynes · 1883–1946</div><div class="pc">《就业、利息和货币通论》(1936)，宏观经济学的奠基之作。</div><div class="credit">Wikimedia · PD · 1929</div></figcaption>
+    </figure>
+  </div>
+  <div class="prose">
+    <p class="lead">凯恩斯的颠覆在于：<b>需求决定产出，而不是供给</b>。衰退中价格与工资是粘性的、不会迅速下降；储蓄不会自动变成投资，反而可能成为漏洞（节俭悖论）。结果经济可以长期卡在低产出、高失业的"坏均衡"里。</p>
+    <p>解药是有效需求。政府增加一笔支出，不止增加那一笔 GDP——拿到钱的人会再消费、形成连锁反应。这就是<b>乘数</b>：每多花 1 元，最终拉动的 GDP 是 1/(1−c) 元，c 是边际消费倾向。</p>
+  </div>
+  <div class="histfig">
+    <img src="./宏观经济学的演化 · 手机阅读版_files/Unemployed_men_queued_outside_a_depression_soup_kitchen_opened_in_Chicago_by_Al_Capone,_02-1931_-_NARA_-_541927_(cropped).jpg" alt="大萧条施粥所排队" loading="lazy" onerror="this.closest(&#39;.histfig&#39;).classList.add(&#39;failed&#39;)">
+    <div class="mono-fb">大萧条时期，失业者在施粥所外排起长队（芝加哥，1931）</div>
+    <figcaption><b>1931 年芝加哥，失业者在施粥所外排队。</b>大萧条期间四分之一的劳动力失业，古典经济学的"自我纠正"承诺彻底落空，凯恩斯主义应运而生。<span class="credit">U.S. National Archives (NARA 541927) · Public Domain</span></figcaption>
+  </div>
+  <div class="formula"><div class="big"><span style="color:#E8EDF7">ΔY</span> = <span style="color:#46D6C6">ΔG</span> / (1 − <span style="color:#FFCE5C">c</span>)</div><div class="cap">凯恩斯支出乘数</div></div>
+  <div class="h3">深入理解 · 有效需求与乘数的来历</div>
+  <div class="prose">
+    <p>凯恩斯推翻了萨伊定律的因果方向：不是供给创造需求，而是<b>有效需求</b>(effective demand) 决定了企业愿意生产多少、雇佣多少。如果全社会都想多储蓄、少消费，需求就会萎缩、产出下降、收入减少，最终连储蓄也存不成——这就是<b>节俭悖论</b>：个体理性（存钱）汇成集体非理性（衰退）。</p>
+    <p>乘数则是有效需求的放大器。它的数学其实是一条<b>无穷几何级数</b>：政府花 100 亿，第一手收入者按倾向 c 消费掉 100c，下一手再消费 100c²……层层递减但永不为零，全部加起来就是 100/(1−c)。c 是<b>边际消费倾向</b>，1−c 是每轮"漏出"到储蓄的比例——漏得越少，链条越长，乘数越大。</p>
+  </div>
+  <div class="formula-detail">ΔY = 100 + 100c + 100c² + 100c³ + …　<span class="g">// 每轮收入按 c 再消费</span><br>= 100 × (1 + c + c² + …) = 100 × <span class="v">1/(1−c)</span>　<span class="g">// 几何级数求和，|c|&lt;1</span><br><span class="c">现实修正：</span>进口漏出、税收漏出、利率上升的"挤出效应"都会压低真实乘数。</div>
+  <div class="glossary-title">专有名词解释</div>
+  <div class="glossary">
+    <div class="term"><div class="th">有效需求<span class="te">EFFECTIVE DEMAND</span></div><div class="td">由实际支付能力支撑的总需求。凯恩斯认为它（而非供给）决定短期产出与就业水平。</div></div>
+    <div class="term"><div class="th">边际消费倾向<span class="te">MPC</span></div><div class="td">每多得 1 元收入中用于消费的比例 c。其余 1−c 为边际储蓄倾向。它直接决定乘数大小。</div></div>
+    <div class="term"><div class="th">节俭悖论<span class="te">PARADOX OF THRIFT</span></div><div class="td">人人想多储蓄反而压低总需求、降低收入，最终社会储蓄不增反减。个体理性 ≠ 集体理性。</div></div>
+    <div class="term"><div class="th">流动性陷阱<span class="te">LIQUIDITY TRAP</span></div><div class="td">利率已低到接近零，货币政策失灵（再放水也无人借），此时财政政策最有效、乘数最大。2009、2020 即是。</div></div>
+    <div class="term"><div class="th">挤出效应<span class="te">CROWDING OUT</span></div><div class="td">政府借债支出推高利率，抑制私人投资与消费，部分抵消财政刺激。零利率时挤出消失。</div></div>
+    <div class="term"><div class="th">自动稳定器<span class="te">AUTO STABILIZERS</span></div><div class="td">无需立法即随经济自动反向调节的财政机制（累进税、失业救济）。衰退时自动减税增支，平滑波动。</div></div>
+  </div>
+  <div class="nobel">
+    <div class="nh"><div class="medal">🏅</div><div><div class="nname">保罗·萨缪尔森 Paul Samuelson</div><div class="nyr">1970 年诺贝尔经济学奖（首位美国得主）</div></div></div>
+    <div class="ncite">"提升了经济学的整体分析与方法论水平。"</div>
+    <div class="nbody">萨缪尔森把凯恩斯思想数学化、系统化，奠定了"新古典综合"——微观用古典、宏观用凯恩斯。他的教科书定义了战后几代人的经济学训练。</div>
+    <div class="npaper"><span class="npl">📄 获奖代表论文</span><i>Foundations of Economic Analysis</i>（1947）——用<b>约束最优化与比较静态</b>把零散的经济学统一为一套数学语言，并提出"<b>显示偏好</b>"，从可观察的选择反推偏好。</div>
+  </div>
+  <div class="nobel">
+    <div class="nh"><div class="medal">🏅</div><div><div class="nname">约翰·希克斯 John Hicks</div><div class="nyr">1972 年诺贝尔经济学奖</div></div></div>
+    <div class="nbody">希克斯用 <b>IS-LM 模型</b>把《通论》浓缩成一张图：商品市场(IS)与货币市场(LM)的交点同时定下利率与产出，让凯恩斯理论变得可操作、可教学。</div>
+    <div class="npaper"><span class="npl">📄 获奖代表论文</span>"<i>Mr. Keynes and the Classics: A Suggested Interpretation</i>"（Econometrica, 1937）——用 <b>IS-LM 两条曲线</b>把《通论》形式化，使"凯恩斯 vs 古典"之争可在同一张图上比较。</div>
+  </div>
+  <div class="videos-title"><div class="videos-title" style="color:var(--clay)">▶ 中文视频讲解（本节）</div>
+  <div class="videos">
+    <a class="video" href="https://www.bilibili.com/video/BV1k64y127zS/" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">西南财大《宏观经济学》· 国民收入决定 / IS-LM 章</div><div class="vs">哔哩哔哩 · 大学公开课（83 讲）</div><div class="vd">凯恩斯乘数与 IS-LM 模型 ｜ 进阶看徐高《二十五讲》<b>第 12 讲《财政政策：凯恩斯 vs. 李嘉图》</b>。</div></div></a>
+  </div>
+  ▶ 英文视频讲解（点击观看 · 含讲稿与练习题）</div>
+  <div class="videos">
+    <a class="video" href="https://mru.org/courses/principles-economics-macroeconomics/introduction-business-cycle-fluctuations" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">业务波动导论：衰退是怎么回事</div><div class="vs">MRU · Intro to Business Fluctuations</div><div class="vd">从真实 GDP 围绕趋势的起伏讲起，引出总需求-总供给框架。</div></div></a>
+    <a class="video" href="https://mru.org/courses/principles-economics-macroeconomics/business-fluctuations-aggregate-demand-curve" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">总需求曲线 AD</div><div class="vs">MRU · The Aggregate Demand Curve</div><div class="vd">用动态数量论 M+v=π+y 推出 AD，理解支出冲击如何传导。</div></div></a>
+  </div>
+  <div class="h3">动手演示：财政支出如何被放大</div>
+  <div class="demo-wrap">
+    <div class="board">
+      <div class="abs"><span class="bn">ΔY</span> <span class="op">=</span> <span class="bm">ΔG</span> <span class="op">/</span> (1 <span class="op">−</span> <span class="bp">c</span>)</div>
+      <div class="live"><span class="bm">100</span><span class="op">/</span>(1<span class="op">−</span><span class="bp" id="mu-c">0.80</span>)<span class="op">=</span><span class="by" id="mu-Y">500.0</span><span class="op" style="margin-left:10px">乘数</span> <span class="bp" id="mu-m">×5.00</span></div>
+    </div>
+    <div class="vt-title">变量解释</div>
+    <table><thead><tr><th>符号</th><th>名称</th><th>含义</th><th>典型值</th><th>现值</th></tr></thead><tbody>
+      <tr><td><span class="vsym s-teal">ΔG</span></td><td>政府支出增量</td><td>财政注入的初始金额</td><td>政策定</td><td class="vnow">100 亿</td></tr>
+      <tr><td><span class="vsym s-gold">c</span></td><td>边际消费倾向</td><td>每多赚 1 元花掉的比例</td><td>0.5–0.9</td><td class="vnow" id="mu-ct">0.80</td></tr>
+      <tr><td><span class="vsym s-clay">1/(1−c)</span></td><td>乘数</td><td>初始支出被放大的倍数</td><td>2–5</td><td class="vnow" id="mu-mt">×5.00</td></tr>
+      <tr><td><span class="vsym s-indigo">ΔY</span></td><td>产出总增量</td><td>财政最终拉动的 GDP</td><td>—</td><td class="vnow" id="mu-Yt">500</td></tr>
+    </tbody></table>
+    <canvas id="cv-mu" width="880" height="320"></canvas>
+    <div class="cap">每轮消费精确值 100·cⁿ（柱）· 累计 GDP（折线）逼近乘数极限（虚线）</div>
+    <div class="knobs">
+      <div class="knob"><div class="kh"><span class="kn">边际消费倾向 <span class="kx">c</span></span><span class="kval" id="mu-cv" style="color:var(--gold)">0.80</span></div><input type="range" id="mu-cs" min="0.4" max="0.92" step="0.01" value="0.8" style="--kc: var(--gold); --f: 76.92307692307693%;"><div class="khint">越大，链条越长、乘数越大</div></div>
+    </div>
+    <div class="cases-title">真实案例 · 点击载入</div>
+    <div class="case-btns" id="mu-cases">
+      <button class="casebtn" data-c="war"><span class="cby">二战军费 1940s</span>大规模财政</button>
+      <button class="casebtn" data-c="arra"><span class="cby">2009 复苏法案</span>衰退期刺激</button>
+      <button class="casebtn" data-c="taxrich"><span class="cby">富人减税</span>多存少花</button>
+      <button class="casebtn" data-c="trap"><span class="cby">流动性陷阱</span>零利率无挤出</button>
+    </div>
+    <div class="case-explain" id="mu-explain">点上方按钮载入真实场景。</div>
+  </div>
+  <div class="casestudy">
+    <div class="cstag">案例研究 · 真实数据</div>
+    <h4>二战：史上最大的财政乘数实验</h4>
+    <canvas id="cv-wwii" width="880" height="300"></canvas>
+    <div class="csbody"><p>新政的温和支出未能终结萧条，但二战的天量军费做到了。美国失业率从 1933 年的近 <b>25%</b>，在战时军费拉动下骤降到 1944 年的 <b>1.2%</b>。这是凯恩斯主义最有力的实证——尽管代价是一场战争。它也巩固了战后"政府应主动管理总需求"的共识。</p></div>
+  </div>
+  
+  <div class="h3">深入拓展 · 流动性偏好、IS-LM 与含税乘数</div>
+  <div class="prose">
+    <p>凯恩斯把利率的决定权从"储蓄-投资"夺到了货币市场，这就是<b>流动性偏好</b>理论：人们持币有三大动机——交易、预防、投机。当利率极低时，投机需求变得无限弹性（人人预期利率将回升、宁可持币），货币需求曲线在低位变平，这就是<b>流动性陷阱</b>：再多放水也被无差别地吸收，利率降不下去、货币政策失灵，此时<b>财政政策的乘数最大、挤出最小</b>。</p>
+    <p>希克斯的 IS-LM 把这一切收进一张图：IS 曲线代表商品市场均衡（利率↑→投资↓→产出↓，向下倾斜），LM 曲线代表货币市场均衡（产出↑→交易需求↑→利率↑，向上倾斜），两线交点同时定下利率与产出。财政扩张右移 IS、货币扩张右移 LM——一图看尽两大政策的传导与相互掣肘。</p>
+  </div>
+  <div class="formula-detail">含所得税的乘数（漏出更多）：　<span class="eq">1 / (1 − c(1−t))</span>　<span class="g">// c=边际消费倾向, t=税率</span><br>平衡预算乘数 = <span class="eq">1</span>　<span class="g">// 等额增税增支，产出净增等于支出额（凯恩斯-哈维尔莫定理）</span></div>
+  <div class="myths-title">常见误区</div>
+  <div class="myths">
+    <div class="myth"><div class="mx">政府每多支出 1 元，就 100% 挤出 1 元私人投资。</div><div class="mo"><span>挤出大小取决于<b>利率对支出的反应</b>。在流动性陷阱/零利率下，扩张不推高利率，<b>几乎无挤出</b>，乘数接近理论上限——这正是 2009、2020 的情形。</span></div></div>
+    <div class="myth"><div class="mx">减税和政府直接支出的刺激效果一样大。</div><div class="mo"><span><b>减税乘数 &lt; 支出乘数</b>：减税的钱有一部分被储蓄（漏出），未全部转化为需求。把钱给<b>高 MPC 群体</b>（低收入者）乘数更大——这一点在 HANK 一站会被精确证明。</span></div></div>
+    <div class="myth"><div class="mx">凯恩斯主张政府永远扩张、不断举债。</div><div class="mo"><span>凯恩斯主张<b>反周期</b>：衰退时扩张、繁荣时紧缩并偿债。"繁荣而非衰退，才是财政紧缩的正确时机。"持续赤字是对其思想的误用。</span></div></div>
+  </div>
+  <div class="worked-title">数值算例 · 含税乘数</div>
+  <div class="worked">
+    <div class="wt">KEYNESIAN MULTIPLIER · WORKED EXAMPLE</div>
+    <div class="step">设边际消费倾向 <span class="eq">c=0.8</span>，所得税率 <span class="eq">t=0.25</span></div>
+    <div class="step">乘数 = <span class="eq">1/(1 − 0.8×(1−0.25)) = 1/(1 − 0.6) = <b>2.5</b></span>　<span class="g">// 税收漏出把"无税乘数"5 拉低到 2.5</span></div>
+    <div class="step">政府支出 <span class="eq">ΔG=100 亿</span> ⟹ 产出增量 <span class="eq">ΔY = 2.5 × 100 = <b>250 亿</b></span>，与本节演示一致。</div>
+  </div>
+  <div class="refs-title">经典文献</div>
+  <div class="refs"><ul>
+    <li><b>J. M. Keynes</b>, <i>The General Theory of Employment, Interest and Money</i> <span class="yr">1936</span> — 宏观经济学的开山之作。</li>
+    <li><b>John Hicks</b>, "Mr. Keynes and the Classics" <span class="yr">1937</span> — 提出 IS-LM 模型（获 1972 诺奖）。</li>
+    <li><b>Paul Samuelson</b>, "Interactions between the Multiplier Analysis and the Principle of Acceleration" <span class="yr">1939</span> — 乘数-加速数模型。</li>
+  </ul></div>
+  
+  <div class="h3">专业深化 · 推导、中国实践与自测</div>
+  <div class="deriv">
+    <div class="dvt">完整推导 · 含税乘数 1/[1−c(1−t)]</div>
+    <div class="dstep"><div class="dnum">1</div><div class="dtext">均衡条件（产出=总支出）：<span class="eq">Y = C + I + G</span></div></div>
+    <div class="dstep"><div class="dnum">2</div><div class="dtext">消费函数（按可支配收入）：<span class="eq">C = a + c·(Y − T)</span>，a=自发消费</div></div>
+    <div class="dstep"><div class="dnum">3</div><div class="dtext">设比例所得税 <span class="eq">T = t·Y</span>，代入：<span class="eq">C = a + c(1−t)Y</span></div></div>
+    <div class="dstep"><div class="dnum">4</div><div class="dtext">回代均衡式：<span class="eq">Y = a + c(1−t)Y + I + G</span></div></div>
+    <div class="dstep"><div class="dnum">5</div><div class="dtext">移项合并 Y：<span class="eq">Y·[1 − c(1−t)] = a + I + G</span></div></div>
+    <div class="dstep"><div class="dnum">6</div><div class="dtext">解出并对 G 求导，得乘数：<span class="eq">dY/dG = 1 / [1 − c(1−t)]</span><span class="note">税率 t 越高，漏出越多，乘数越小。无税时退化为 1/(1−c)。</span></div></div>
+  </div>
+  <div class="china">
+    <div class="cnt">中国与区域经济视角</div>
+    <h5>"四万亿"：现代中国最大的凯恩斯实验</h5>
+    <p>2008 年底，面对全球金融危机，中国推出约 <b>4 万亿元</b>财政刺激＋天量银行信贷，重点投向基建。它有力托住了 2009 年的增长（GDP 仍约 9%），是教科书级的反周期需求管理。但也留下争议：地方融资平台债务、产能过剩，以及乘数究竟有多高、是否带来错配。</p>
+    <p><b>区域视角（与你的研究相关）</b>：一个开放的小地区，<b>漏出率</b>很高——财政投入会通过购买外地商品、人口与消费向核心都市圈外流而"漏走"，使<b>本地</b>乘数远低于全国。这正解释了一类常见现象：<b>财政通道被激活、投入巨大，本地增长转化却不明显</b>。要提高地区财政乘数，关键在降低漏出（培育本地产业链、留住人口与消费）。</p>
+  </div>
+  <div class="quiz">
+    <div class="qzt">思考与自测（点击展开答案）</div>
+    <details><summary>c=0.75、无税，支出乘数多少？政府支出增加 200，产出增加多少？</summary><div class="ans">乘数 = <span class="eq">1/(1−0.75) = 4</span>；产出增量 <span class="eq">ΔY = 4 × 200 = 800</span>。</div></details>
+    <details><summary>为什么同样一笔钱，给低收入者比给高收入者刺激更大？</summary><div class="ans">低收入者<b>边际消费倾向 c 更高</b>，更可能把钱花掉、漏到储蓄的更少，于是乘数更大。HANK 一站会把这一点精确化。</div></details>
+    <details><summary>区域财政转移为什么常"投入大、本地增长却不明显"？</summary><div class="ans">开放小区域的<b>漏出率高</b>：支出经由进口、向核心区的消费与人口外流漏出，<b>本地乘数被大幅压低</b>。这是区域财政评估的核心难点。</div></details>
+  </div>
+  <div class="bridge">
+    <div class="bt">未解之谜 → 下一站</div>
+    <h4>凯恩斯主义撞上了滞胀</h4>
+    <p>凯恩斯框架预测通胀与失业此消彼长（菲利普斯曲线），政策可以在两者间选点。但 1970 年代，美国同时出现<b>高通胀 + 高失业</b>——"滞胀"。原有的权衡菜单失效了。这把货币主义者和理性预期学派推上舞台。</p>
+    <span class="next" data-go="solow">先看一段插曲 · 增长理论 →</span>
+  </div>
+</section>
+<!-- ===== 索洛 ===== -->
+<section class="era" data-id="solow">
+  <div class="era-banner">
+    <div class="etag">插曲 · THE GROWTH QUESTION</div>
+    <h2 class="serif">索洛增长模型：长期繁荣从哪来</h2>
+    <div class="yrs">1956 · 罗伯特·索洛</div>
+    <div class="drive">驱动问题：<b>把钱拼命投进去，经济就能永远高速增长吗？</b></div>
+  </div>
+  <div class="figures">
+    <figure class="portrait"><div class="mono-fb" style="display:flex">索</div>
+      <figcaption><div class="pn">罗伯特·索洛</div><div class="pd">Robert Solow · 1924–2023</div><div class="pc">1987 诺奖。新古典增长模型，揭示长期增长的真正引擎是技术进步。</div></figcaption></figure>
+  </div>
+  <div class="prose">
+    <p class="lead">当业务周期的争论如火如荼时，索洛在问一个更长远的问题：国家的长期富裕由什么决定？他的模型给出一个深刻而朴素的答案——<b>资本积累有报酬递减</b>。</p>
+    <p>每多给一个工人配一台机器，产出增加；但配到第十台、第一百台时，增量越来越小。储蓄带来的新投资终会被折旧与新增人口"摊薄"殆尽，经济停在稳态。<b>提高储蓄率只能抬高稳态水位，不能永远提速</b>；长期人均增长，归根结底来自技术进步（TFP）。</p>
+  </div>
+  <div class="formula"><div class="big"><span style="color:#E8EDF7">k̇</span> = <span style="color:#46D6C6">s·f(k)</span> − <span style="color:#FF8A6B">(n+δ)k</span></div><div class="cap">索洛资本积累方程 · 储蓄 vs 折旧与摊薄的拉锯</div></div>
+  <div class="h3">深入理解 · 报酬递减为何注定让增长放缓</div>
+  <div class="prose">
+    <p>索洛模型的全部张力，都来自"<b>报酬递减</b>"这一条铁律。生产函数 <code>f(k)=kᵅ</code>（α≈1/3）的斜率随 k 上升而下降：第一台机器让赤手空拳的工人效率倍增，第一百台机器只能让产出微微抬头。数学上即 <code>f''(k)&lt;0</code>——资本的<b>边际产出</b> MPK 单调递减。</p>
+    <p>于是出现一场拉锯：储蓄 s·f(k) 带来新资本（青线，凹向下、越来越平），而折旧与人口摊薄 (n+δ)k 消耗资本（红线，一条直线）。当 k 还小，储蓄 &gt; 损耗，资本积累、经济增长；但随 k 变大，储蓄曲线被报酬递减压平，迟早与损耗直线相交——交点就是<b>稳态</b> k*。到了稳态，新增的投资刚好补上损耗，人均资本不再增长，<b>人均增长率归零</b>。</p>
+    <p>这导出三个深刻结论：① <b>提高储蓄率只抬高稳态水位</b>（k* 上移），却不能永久提速；② 离稳态越远的穷国增长越快，即<b>追赶/收敛</b>；③ 既然资本堆积终会停，长期人均增长只能来自让生产函数整体上移的<b>技术进步(TFP)</b>——索洛把这部分无法由要素解释的增长称为"<b>索洛余量</b>"，它占了发达国家长期增长的大头。</p>
+  </div>
+  <div class="formula-detail">稳态条件：投资 = 损耗 ⟹　<span class="v">s·k*ᵅ = (n+δ)·k*</span><br>解出：　<span class="v">k* = ( s / (n+δ) )<sup>1/(1−α)</sup></span>，　y* = k*ᵅ　<span class="g">// s↑→k*↑，但稳态增长率仍为 0</span><br>资本边际产出　<span class="v">MPK = α·k<sup>α−1</sup></span>　<span class="c">随 k↑ 递减 → 这就是报酬递减</span></div>
+  <div class="glossary-title">专有名词解释</div>
+  <div class="glossary">
+    <div class="term"><div class="th">报酬递减<span class="te">DIMINISHING RETURNS</span></div><div class="td">其他投入不变时，持续增加某一投入（如资本），其带来的<b>边际产出逐步下降</b>。数学上即生产函数二阶导为负 <code>f''(k)&lt;0</code>。它是索洛模型一切结论的根源。</div></div>
+    <div class="term"><div class="th">稳态<span class="te">STEADY STATE</span></div><div class="td">投资恰好等于折旧+人口摊薄、人均资本不再变化的长期均衡点 k*。经济无论从哪出发都会收敛于它。</div></div>
+    <div class="term"><div class="th">资本边际产出<span class="te">MPK</span></div><div class="td">每新增一单位资本带来的额外产出 <code>α·k^(α−1)</code>。报酬递减即指它随 k 上升而下降。</div></div>
+    <div class="term"><div class="th">全要素生产率<span class="te">TFP / 索洛余量</span></div><div class="td">产出增长中无法由资本和劳动投入解释的剩余部分，代表技术、效率与制度。是长期人均增长的真正引擎。</div></div>
+    <div class="term"><div class="th">条件收敛<span class="te">CONVERGENCE</span></div><div class="td">在相似制度与储蓄率下，穷国因离稳态远而增长更快，逐步追上富国。区域经济"追赶效应"的理论根据。</div></div>
+    <div class="term"><div class="th">黄金律储蓄率<span class="te">GOLDEN RULE</span></div><div class="td">使稳态<b>人均消费</b>（而非产出）最大化的储蓄率。储蓄过高会牺牲当下消费却换不来更高福利。</div></div>
+  </div>
+  <div class="nobel">
+    <div class="nh"><div class="medal">🏅</div><div><div class="nname">罗伯特·索洛 Robert Solow</div><div class="nyr">1987 年诺贝尔经济学奖</div></div></div>
+    <div class="ncite">"对经济增长理论的贡献。"</div>
+    <div class="nbody">索洛证明：长期人均增长<b>不可能靠资本堆积维持</b>，必然来自技术进步。他对美国数据的核算更发现，<b>约七至八成的人均增长来自 TFP（索洛余量），而非资本与劳动的增加</b>——这一发现重塑了增长经济学，也指引了后来的内生增长理论（罗默 2018 诺奖）。</div>
+    <div class="npaper"><span class="npl">📄 获奖代表论文</span>"<i>Technical Change and the Aggregate Production Function</i>"（1957）——对美国 1909–1949 年数据做增长核算，发现人均产出增长中约 <b>七分之八（约 87.5%）来自技术进步</b>、仅约八分之一来自资本积累，震撼性地确立了 TFP 的主导地位。</div>
+  </div>
+  <div class="videos-title" style="color:var(--clay)">▶ 中文视频讲解（本节）</div>
+  <div class="videos">
+    <a class="video" href="https://www.bilibili.com/video/BV1DV41167ye/" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">徐高《二十五讲》· 索洛模型实证演示</div><div class="vs">哔哩哔哩 · 北大国发院 中国视角</div><div class="vd">用中国宏观数据演示索洛模型与增长核算，中文讲解，正好对应本节"报酬递减"与上方论文深度卡。</div></div></a>
+  </div>
+  <div class="videos-title">▶ 英文视频讲解（本节重点 · 含内嵌视频）</div>
+  <div class="video-embed"><iframe src="./宏观经济学的演化 · 手机阅读版_files/player(1).html" scrolling="no" frameborder="no" framespacing="0" allowfullscreen="true" loading="lazy"></iframe></div>
+  <div class="vfallback">▲ 徐高《二十五讲》· 索洛模型实证演示（B 站直接播放，国内可看）。若未显示，<a href="https://www.bilibili.com/video/BV1DV41167ye/" target="_blank" rel="noopener">点此在 B 站打开</a>。</div>
+  <div class="videos">
+    <a class="video" href="https://mru.org/courses/principles-economics-macroeconomics/solow-model-economic-growth" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">索洛模型导论：追赶增长 vs 前沿增长</div><div class="vs">MRU · Introduction to the Solow Model</div><div class="vd">用二战后的德国与日本提问，引出整个模型的"角色"。</div></div></a>
+    <a class="video" href="https://mru.org/courses/principles-economics-macroeconomics/solow-model-and-steady-state" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">索洛模型与稳态</div><div class="vs">MRU · The Solow Model and the Steady State</div><div class="vd">资本会"生锈"——折旧如何把经济拉向稳态，储蓄率改变水位。</div></div></a>
+  </div>
+  <div class="h3">论文深度导读 · 一篇改变增长经济学的实证论文</div>
+  <div class="paperdeep">
+    <div class="pdh">
+      <div class="pdtag">📄 NOBEL LANDMARK PAPER · 索洛 1987 诺奖代表作之一</div>
+      <h4>"Technical Change and the Aggregate Production Function"<br>（技术进步与总量生产函数）</h4>
+      <div class="pdmeta">Robert M. Solow · <i>Review of Economics and Statistics</i>, 39(3): 312–320 · 1957</div>
+    </div>
+    <div class="pdbody">
+      <div class="pdsec"><div class="pdt"><span class="pdn">1</span>它要回答的问题</div>
+        <p>20 世纪上半叶，人们普遍把经济增长主要归功于"资本越积越多"。索洛要把增长<b>一刀切成两半</b>：到底有多少来自<b>资本深化</b>（每个工人配的机器更多），有多少来自<b>技术进步</b>（同样的人和机器，产出更高）？这个分解，决定了一国该把希望寄托在"多投资"还是"促创新"上。</p>
+      </div>
+      <div class="pdsec"><div class="pdt"><span class="pdn">2</span>模型：带技术进步的总量生产函数</div>
+        <p>索洛设总产出 <code>Q = A(t)·f(K, L)</code>：K 是资本、L 是劳动，<b>A(t) 是技术水平</b>，随时间整体上移、且不偏向资本或劳动（"<b>希克斯中性</b>"）。关键的桥梁假设是<b>要素市场竞争</b>——每种要素的报酬等于它的边际产出，于是<b>要素的收入份额恰好等于它的产出弹性</b>：资本份额 = α，劳动份额 = 1−α。这一步让"看不见的弹性"可以直接用"看得见的收入份额"来测量。</p>
+      </div>
+      <div class="pdsec"><div class="pdt"><span class="pdn">3</span>关键推导：分离出"索洛余量"</div>
+        <p>对 <code>Q = A·f(K,L)</code> 取全微分、两边除以 Q，得到增长率的分解：</p>
+        <div class="pdformula">ΔQ/Q = <b style="color:#FFCE5C">ΔA/A</b> + α·(ΔK/K) + (1−α)·(ΔL/L)　<span class="g">// 产出增长 = 技术 + 资本贡献 + 劳动贡献</span></div>
+        <p>把无法直接观测的技术进步<b>当作残差</b>解出来（α 用资本收入份额从数据读出）：</p>
+        <div class="pdformula"><b style="color:#FFCE5C">ΔA/A</b> = ΔQ/Q − α·(ΔK/K) − (1−α)·(ΔL/L)　<span class="g">// 这就是"索洛余量"= 全要素生产率 TFP</span></div>
+        <p>它装着一切"<b>不是靠多投入要素</b>"得来的增长——技术、效率、组织、制度。</p>
+      </div>
+      <div class="pdsec"><div class="pdt"><span class="pdn">4</span>数据</div>
+        <p>样本是<b>美国 1909–1949 年的私人非农经济</b>，年度数据：<b>每工时产出</b>（output per man-hour）与<b>每工时资本</b>。资本收入份额 α 这 40 年平均约为 <code>1/3</code>，于是劳动份额约 2/3。索洛把每一年的余量逐年算出，再累积。</p>
+        <canvas id="cv-solow1957" width="880" height="330"></canvas>
+        <div class="cap">美国每工时产出 Q/L、技术水平 A(t)、每工时资本 K/L（1909=100 · 示意性重构，忠实于论文趋势）。注意 1929 年后资本几乎停滞，产出却随技术持续上升——这正是索洛把多数增长归于技术进步的直观证据。</div>
+      </div>
+      <div class="pdsec"><div class="pdt"><span class="pdn">5</span>核心发现</div>
+        <p>这 40 年间，美国<b>每工时总产出大约翻了一倍</b>。把它分解后，结果令人震惊：</p>
+        <div class="pdbar">
+          <div class="pdbar-row"><span class="pdbar-lbl">技术进步 (TFP)</span><div class="pdbar-track"><div class="pdbar-fill" style="width:87.5%;background:var(--teal)">≈ 87.5%</div></div></div>
+          <div class="pdbar-row"><span class="pdbar-lbl">资本深化</span><div class="pdbar-track"><div class="pdbar-fill" style="width:12.5%;background:var(--clay)">≈ 12.5%</div></div></div>
+        </div>
+        <div class="keyfind">每工时产出增长里，约 <b>七分之八（≈87.5%）来自技术进步</b>，仅约<b>八分之一（≈12.5%）来自每工时资本的增加</b>。换句话说：让美国工人更高产的，主要<b>不是"每人配的机器更多"，而是"知道怎么把同样的机器用得更好"</b>。</div>
+      </div>
+      <div class="pdsec"><div class="pdt"><span class="pdn">6</span>意义与深远影响</div>
+        <p>① 它<b>确立了 TFP 是长期增长的主导引擎</b>，与索洛同年的增长模型（稳态下人均增长全靠技术）互为表里；② 开创了"<b>增长核算</b>"方法，至今仍是国别与区域生产率分析的标准工具；③ 这个残差也被后人自嘲为"<b>我们无知的度量</b>"（a measure of our ignorance）——正因为它把技术、人力资本、制度一锅装下，才激发了后来把这些因素<b>内生化</b>的研究浪潮（罗默的内生增长、卢卡斯的人力资本，皆由此而来）。</p>
+      </div>
+      <div class="china" style="margin-top:15px">
+        <div class="cnt">与你的区域研究关联</div>
+        <p>把同一套增长核算搬到<b>省级或县级面板</b>，就能判断一个地区的高增长究竟靠"<b>投资堆砌</b>"还是"<b>效率提升（TFP）</b>"——这正是<b>区域增长"质量"评估的核心</b>。一个长期依赖投资、TFP 贡献持续偏低的地区，其增长往往不可持续；而 TFP 的地区差异，又与人力资本、产业结构、与核心都市圈的联系密切相关。索洛 1957 年的这把"残差尺子"，至今仍是区域发展研究最常用的工具之一。</p>
+      </div>
+    </div>
+  </div>
+  <div class="h3">动手演示：稳态与收敛</div>
+  <div class="demo-wrap">
+    <div class="board">
+      <div class="abs"><span class="bn">k̇</span><span class="op">=</span><span class="bm">s·kᵅ</span><span class="op">−</span><span class="bw">(n+δ)k</span><span class="op">⟹</span> k*=(s/(n+δ))<sup>1/(1−ᵅ)</sup></div>
+      <div class="live"><span class="op">稳态</span> <span class="bp" id="so-ks">8.42</span><span class="op">,</span> y*=<span class="by" id="so-ys">2.05</span><span class="op" style="margin-left:10px">长期增长</span> <span class="bw">0%</span></div>
+    </div>
+    <div class="vt-title">变量解释</div>
+    <table><thead><tr><th>符号</th><th>名称</th><th>含义</th><th>典型值</th><th>现值</th></tr></thead><tbody>
+      <tr><td><span class="vsym s-teal">s</span></td><td>储蓄率</td><td>产出中用于投资的比例</td><td>0.2–0.45</td><td class="vnow" id="so-st">0.25</td></tr>
+      <tr><td><span class="vsym s-clay">n</span></td><td>人口增长</td><td>人越多，人均资本摊薄越快</td><td>0–0.03</td><td class="vnow" id="so-nt">0.01</td></tr>
+      <tr><td><span class="vsym s-clay">δ</span></td><td>折旧率</td><td>资本每年损耗比例</td><td>0.05–0.10</td><td class="vnow" id="so-dt">0.05</td></tr>
+      <tr><td><span class="vsym s-gold">α</span></td><td>资本弹性</td><td>报酬递减的程度</td><td>≈1/3</td><td class="vnow" id="so-at">0.33</td></tr>
+    </tbody></table>
+    <canvas id="cv-so" width="880" height="340"></canvas>
+    <div class="cap">青线 s·f(k) 与红线 (n+δ)k 的交点=稳态 k* · 金点=当前经济 · 箭头=收敛方向</div>
+    <div class="knobs">
+      <div class="knob"><div class="kh"><span class="kn">储蓄率 <span class="kx">s</span></span><span class="kval" id="so-sv" style="color:var(--teal)">0.25</span></div><input type="range" id="so-ss" min="0.1" max="0.5" step="0.01" value="0.25" style="--kc: var(--teal); --f: 37.49999999999999%;"></div>
+      <div class="knob"><div class="kh"><span class="kn">人口增长 <span class="kx">n</span></span><span class="kval" id="so-nv" style="color:var(--clay)">0.010</span></div><input type="range" id="so-ns" min="0" max="0.03" step="0.001" value="0.01" style="--kc: var(--clay); --f: 33.333333333333336%;"></div>
+      <div class="knob"><div class="kh"><span class="kn">折旧 <span class="kx">δ</span></span><span class="kval" id="so-dv" style="color:var(--clay)">0.050</span></div><input type="range" id="so-ds" min="0.03" max="0.10" step="0.005" value="0.05" style="--kc: var(--clay); --f: 28.571428571428577%;"></div>
+      <div class="knob"><div class="kh"><span class="kn">当前资本 <span class="kx">k</span></span><span class="kval" id="so-kv" style="color:var(--gold)">3.0</span></div><input type="range" id="so-ks2" min="0.5" max="25" step="0.5" value="3" style="--kc: var(--gold); --f: 10.204081632653061%;"><div class="khint">拖动看经济被推回 k*</div></div>
+    </div>
+    <div class="cases-title">真实案例 · 点击载入</div>
+    <div class="case-btns" id="so-cases">
+      <button class="casebtn" data-c="china"><span class="cby">中国</span>高储蓄高投资</button>
+      <button class="casebtn" data-c="us"><span class="cby">美国</span>成熟经济</button>
+      <button class="casebtn" data-c="postwar"><span class="cby">战后日德</span>追赶反弹</button>
+    </div>
+    <div class="case-explain" id="so-explain">点上方按钮载入真实场景。</div>
+  </div>
+  <div class="casestudy">
+    <div class="cstag">案例研究 · 真实数据</div>
+    <h4>东亚奇迹：追赶效应的真实轨迹</h4>
+    <canvas id="cv-converge" width="880" height="300"></canvas>
+    <div class="csbody"><p>索洛模型预测：离稳态越远的落后经济，增长越快（β收敛/追赶效应）。战后日本、韩国、中国正是从极低的人均资本起步，以远超发达国家的速度逼近其生活水平（图为人均 GDP 占美国的比例）。这条逻辑也是<b>区域经济"追赶"研究的理论源头</b>——但收敛不是自动的，需要技术吸收与制度配合。</p></div>
+  </div>
+  
+  <div class="h3">深入拓展 · 黄金律、内生增长与增长核算</div>
+  <div class="prose">
+    <p>稳态不止一个——储蓄率每变一次，稳态就移一次。那么哪个储蓄率"最好"？答案是<b>黄金律储蓄率</b>：使稳态<b>人均消费</b>（而非产出）最大化的那个 s。求导可证，它满足"资本边际产出 = 人口增长 + 折旧"，即 <code>f'(k_gold)=n+δ</code>。储蓄超过黄金律就是<b>动态无效率</b>：你牺牲了当下消费，换来的却是更低的长期福利——多即是少。</p>
+    <p>索洛模型有个"尴尬"的结论：长期增长率为零，全靠外生的技术进步 A。这逼出了 1980 年代的<b>内生增长理论</b>（罗默，2018 诺奖）：把技术 A 内生化。关键洞见是<b>思想（ideas）具有非竞争性</b>——一个配方可被无限多人同时使用，不像资本那样报酬递减，因此可以支撑<b>持续</b>的人均增长。这把增长的引擎从"积累"换成了"创新"。</p>
+    <p>把索洛模型用于数据，就是<b>增长核算</b>：产出增长 = 资本贡献 + 劳动贡献 + TFP。TFP（索洛余量）是减完要素后剩下的部分。这套方法是区域经济增长来源分析的标准工具——可用来判断一个地区的高增长究竟靠投资堆砌，还是靠效率提升。</p>
+  </div>
+  <div class="formula-detail">黄金律条件：　<span class="eq">f'(k_gold) = n + δ</span>　<span class="g">// 资本边际产出 = 摊薄+折旧 ⟹ 人均消费最大</span><br>增长核算：　<span class="eq">g_Y = α·g_K + (1−α)·g_L + g_A</span>　<span class="g">// g_A = TFP 增速 = 余量</span></div>
+  <div class="myths-title">常见误区</div>
+  <div class="myths">
+    <div class="myth"><div class="mx">储蓄率越高，长期增长就越快。</div><div class="mo"><span>提高储蓄只<b>一次性</b>抬高稳态水位（k* 上移），在过渡期暂时加速；<b>稳态增长率仍为零</b>，长期人均增长由技术进步决定，而非储蓄。</span></div></div>
+    <div class="myth"><div class="mx">所有穷国都会自动追上富国（绝对收敛）。</div><div class="mo"><span>只有<b>条件收敛</b>：拥有相似储蓄率、人力资本与制度的经济才收敛到相近稳态。制度落后的经济会停在很低的稳态，差距不会自动消失。</span></div></div>
+    <div class="myth"><div class="mx">资本越多越好，多多益善。</div><div class="mo"><span>超过<b>黄金律</b>就是动态无效率：过度储蓄、资本过剩，牺牲了本可享受的消费却换不来更高福利。最优是适度，而非最大。</span></div></div>
+  </div>
+  <div class="worked-title">数值算例 · 增长核算（以高增长经济为例）</div>
+  <div class="worked">
+    <div class="wt">GROWTH ACCOUNTING · WORKED EXAMPLE</div>
+    <div class="step">某经济某期：产出增速 <span class="eq">g_Y=9%</span>，资本份额 <span class="eq">α=0.5</span>，资本增速 <span class="eq">g_K=12%</span>，劳动增速 <span class="eq">g_L=2%</span></div>
+    <div class="step">资本贡献 = <span class="eq">α·g_K = 0.5×12% = 6%</span>；劳动贡献 = <span class="eq">(1−α)·g_L = 0.5×2% = 1%</span></div>
+    <div class="step">TFP（索洛余量）= <span class="eq">g_A = 9% − 6% − 1% = <b>2%</b></span> ⟹ 该期约 <b>2/9</b> 的增长来自效率提升，其余靠要素堆砌——是否可持续，一目了然。</div>
+  </div>
+  <div class="refs-title">经典文献</div>
+  <div class="refs"><ul>
+    <li><b>Robert Solow</b>, "A Contribution to the Theory of Economic Growth" <i>QJE</i> <span class="yr">1956</span> — 模型本身。</li>
+    <li><b>Robert Solow</b>, "Technical Change and the Aggregate Production Function" <span class="yr">1957</span> — 增长核算与"索洛余量"。</li>
+    <li><b>Paul Romer</b>, "Endogenous Technological Change" <i>JPE</i> <span class="yr">1990</span> — 内生增长（获 2018 诺奖）。</li>
+    <li><b>Mankiw, Romer &amp; Weil</b>, "A Contribution to the Empirics of Economic Growth" <i>QJE</i> <span class="yr">1992</span> — 增广索洛与条件收敛检验。</li>
+  </ul></div>
+  
+  <div class="h3">专业深化 · 推导、中国实践与自测</div>
+  <div class="deriv">
+    <div class="dvt">完整推导 · 稳态 k* 及其全局稳定性</div>
+    <div class="dstep"><div class="dnum">1</div><div class="dtext">总量资本积累：<span class="eq">K̇ = s·Y − δK = s·F(K,L) − δK</span></div></div>
+    <div class="dstep"><div class="dnum">2</div><div class="dtext">人均化（k=K/L，劳动以 n 增长），展开 d(K/L)/dt：<span class="eq">k̇ = s·f(k) − (n+δ)k</span></div></div>
+    <div class="dstep"><div class="dnum">3</div><div class="dtext">稳态令 k̇=0：<span class="eq">s·f(k*) = (n+δ)·k*</span></div></div>
+    <div class="dstep"><div class="dnum">4</div><div class="dtext">取 <span class="eq">f(k)=kᵅ</span>：<span class="eq">s·k*ᵅ = (n+δ)k* ⟹ k*<sup>1−α</sup> = s/(n+δ)</span></div></div>
+    <div class="dstep"><div class="dnum">5</div><div class="dtext">解出稳态资本：<span class="eq">k* = [ s/(n+δ) ]<sup>1/(1−α)</sup></span></div></div>
+    <div class="dstep"><div class="dnum">6</div><div class="dtext"><b>稳定性</b>：当 k&lt;k* 时 s·f(k)&gt;(n+δ)k（k̇&gt;0，上升）；k&gt;k* 时反之（k̇&lt;0，下降）。<span class="note">报酬递减 f''(k)&lt;0 保证交点唯一、且经济从任意起点全局收敛到 k*。</span></div></div>
+  </div>
+  <div class="china">
+    <div class="cnt">中国与区域经济视角</div>
+    <h5>增长放缓的"索洛解释"，与省际收敛</h5>
+    <p>中国曾以接近 <b>43%</b> 的投资率疯狂积累资本，创造了高速增长；但<b>报酬递减</b>终会兑现——增速从两位数回落到约 5%，TFP 增速自 2008 年后明显放缓。从"投资驱动"转向"创新驱动 / 高质量发展"，本质就是承认<b>长期增长只能靠 TFP，而非继续堆资本</b>。</p>
+    <p><b>区域视角（与你的研究高度相关）</b>：索洛预测<b>条件收敛</b>——落后地区因离稳态远而增长更快。中国省际、县际确实存在追赶，但关键在"<b>条件</b>"二字：制度、人力资本、与核心都市圈的距离决定各自的稳态高低。距离核心区远、人口持续外流、人力资本流失的欠发达地区，会被"锁"在很低的稳态而难以收敛——这正是区域发展政策评估要回答的核心问题。</p>
+  </div>
+  <div class="quiz">
+    <div class="qzt">思考与自测（点击展开答案）</div>
+    <details><summary>提高储蓄率能让一国永久保持更高增长率吗？</summary><div class="ans">不能。只<b>一次性</b>抬高稳态水位、在过渡期暂时加速；<b>长期增长率为零</b>（人均），由技术进步决定。</div></details>
+    <details><summary>增长核算：g_Y=8%，αg_K=5%，(1−α)g_L=1%，TFP 增速？</summary><div class="ans"><span class="eq">g_A = 8% − 5% − 1% = 2%</span>。即约四分之一的增长来自效率提升，其余靠要素堆砌。</div></details>
+    <details><summary>为什么有些落后地区快速追赶，有些却长期"掉队"？</summary><div class="ans">收敛是<b>条件</b>的——只有制度、人力资本、与核心区联系等使稳态相近的地区才会收敛；否则被锁在很低的稳态。距离核心远、人口外流会压低稳态。</div></details>
+  </div>
+  <div class="bridge">
+    <div class="bt">回到主线 → 下一站</div>
+    <h4>增长解释了长期，回到周期与政策之争</h4>
+    <p>索洛回答了"长期繁荣从哪来"，但它讲的是趋势，不是波动。让我们回到被滞胀击碎的业务周期理论——<b>预期</b>，将成为新的主角。</p>
+    <span class="next" data-go="monetarism">前往 · 货币主义与理性预期 →</span>
+  </div>
+</section>
+
+<!-- ===== 货币主义/理性预期 ===== -->
+<section class="era" data-id="monetarism">
+  <div class="era-banner">
+    <div class="etag">第三站 · MONETARISM &amp; RATIONAL EXPECTATIONS</div>
+    <h2 class="serif">反革命：预期会反咬政策一口</h2>
+    <div class="yrs">1968 — 1985 · 弗里德曼 / 费尔普斯 / 卢卡斯</div>
+    <div class="drive">驱动问题：<b>政府能靠制造通胀长期换来低失业吗？</b></div>
+  </div>
+  <div class="figures">
+    <figure class="portrait">
+      <img src="./宏观经济学的演化 · 手机阅读版_files/Portrait_of_Milton_Friedman.jpg" alt="弗里德曼" loading="lazy" onerror="this.closest(&#39;.portrait&#39;).classList.add(&#39;failed&#39;)">
+      <div class="mono-fb">弗</div>
+      <figcaption><div class="pn">米尔顿·弗里德曼</div><div class="pd">Milton Friedman · 1912–2006</div><div class="pc">1976 诺奖。货币主义领袖，提出自然失业率，预言了滞胀。</div><div class="credit">Wikimedia · CC0</div></figcaption>
+    </figure>
+    <figure class="portrait"><div class="mono-fb" style="display:flex">卢</div>
+      <figcaption><div class="pn">罗伯特·卢卡斯</div><div class="pd">Robert Lucas · 1937–2023</div><div class="pc">1995 诺奖。理性预期革命与"卢卡斯批判"。</div></figcaption></figure>
+    <figure class="portrait"><div class="mono-fb" style="display:flex">费</div>
+      <figcaption><div class="pn">埃德蒙·费尔普斯</div><div class="pd">Edmund Phelps · 1933–</div><div class="pc">2006 诺奖。与弗里德曼各自提出预期增广的菲利普斯曲线。</div></figcaption></figure>
+  </div>
+  <div class="prose">
+    <p class="lead">弗里德曼与费尔普斯指出凯恩斯派菲利普斯曲线漏掉了关键一环：<b>预期</b>。政府制造意外通胀，短期能骗工人接受过低的实际工资、压低失业；但工人不傻，他们会把通胀写进对未来的预期、要求加薪，失业随即弹回"自然率"，只剩更高的通胀。</p>
+    <p>卢卡斯把这个洞见推到极致——<b>卢卡斯批判</b>：任何依赖于人们预期的统计关系，一旦政府试图系统性利用它，它本身就会改变、失效。这要求宏观模型必须建立在不受政策愚弄的"深层参数"（偏好、技术）之上，催生了整个现代宏观。</p>
+  </div>
+  <div class="formula"><div class="big"><span style="color:#FFCE5C">π</span> = <span style="color:#9BB0FF">πᵉ</span> − <span style="color:#E8EDF7">β</span>(<span style="color:#46D6C6">u</span> − <span style="color:#FF8A6B">uₙ</span>)</div><div class="cap">期望增广菲利普斯曲线 · 长期垂直</div></div>
+  <div class="h3">深入理解 · 预期如何让长期菲利普斯曲线"立起来"</div>
+  <div class="prose">
+    <p>原始菲利普斯曲线漏掉了预期项 πᵉ。一旦把它加回去，逻辑就变了：政府制造意外通胀时，<b>实际通胀 π 暂时超过预期 πᵉ</b>，工人误以为实际工资上升而多干活，失业短暂低于自然率。但工人会学习、更新预期。当 <code>πᵉ 追上 π</code> 后，失业必然回到<b>自然失业率</b> uₙ——此时无论通胀多高，失业都钉在 uₙ。把这些"长期均衡点"连起来，就是一条<b>垂直</b>的长期菲利普斯曲线：长期里通胀与失业没有任何权衡。</p>
+    <p>预期如何形成，是分水岭。弗里德曼用<b>适应性预期</b>（看过去、慢慢调），政策还能短期骗人；卢卡斯则提出<b>理性预期</b>——人们用一切可得信息、不会被系统性政策反复愚弄。由此引出震撼性的<b>卢卡斯批判</b>：任何依赖预期的统计关系（如旧菲利普斯曲线），一旦政府试图系统性利用，关系本身就会改变、失效。这等于宣告：宏观模型必须建立在不随政策改变的"<b>深层参数</b>"（偏好、技术）之上，否则一切政策模拟都不可靠。</p>
+  </div>
+  <div class="formula-detail">短期：　<span class="v">π = πᵉ − β(u − uₙ)</span>　<span class="g">// 意外通胀 π−πᵉ 才换得失业偏离</span><br>长期均衡 <span class="c">πᵉ = π</span> ⟹ 　<span class="v">0 = −β(u − uₙ) ⟹ u = uₙ</span>　<span class="g">// 与 π 无关 → 长期曲线垂直</span></div>
+  <div class="glossary-title">专有名词解释</div>
+  <div class="glossary">
+    <div class="term"><div class="th">自然失业率<span class="te">NATURAL RATE</span></div><div class="td">劳动市场出清、通胀预期被准确兑现时的失业率 uₙ，由摩擦性与结构性因素决定，货币政策无法长期改变它。</div></div>
+    <div class="term"><div class="th">适应性预期<span class="te">ADAPTIVE EXP.</span></div><div class="td">根据过去的实际值缓慢调整对未来的预期。会系统性犯错，故政策短期内仍可制造"意外"。</div></div>
+    <div class="term"><div class="th">理性预期<span class="te">RATIONAL EXP.</span></div><div class="td">人们利用一切可得信息形成预期，平均而言不犯系统性错误。卢卡斯-萨金特革命的核心假设。</div></div>
+    <div class="term"><div class="th">卢卡斯批判<span class="te">LUCAS CRITIQUE</span></div><div class="td">依赖预期的历史统计关系会随政策变化而改变，故不能用旧关系评估新政策。模型须建在<b>深层参数</b>上。</div></div>
+    <div class="term"><div class="th">牺牲率<span class="te">SACRIFICE RATIO</span></div><div class="td">每降低 1 个百分点通胀，需付出多少百分点·年的产出损失。可信、迅速的政策能降低牺牲率。</div></div>
+    <div class="term"><div class="th">货币主义 k% 规则<span class="te">MONETARISM</span></div><div class="td">弗里德曼主张央行按固定速率 k% 增发货币、不相机抉择，以避免人为制造波动。</div></div>
+  </div>
+  <div class="nobel">
+    <div class="nh"><div class="medal">🏅</div><div><div class="nname">米尔顿·弗里德曼 Milton Friedman</div><div class="nyr">1976 年诺贝尔经济学奖</div></div></div>
+    <div class="ncite">"对消费分析、货币史与理论，以及稳定政策复杂性的研究。"</div>
+    <div class="nbody">他与施瓦茨合著《美国货币史》，论证<b>大萧条是货币紧缩造成的政策失败</b>；并与费尔普斯各自提出自然失业率，<b>提前预言了 1970 年代滞胀</b>。</div>
+    <div class="npaper"><span class="npl">📄 获奖代表论文</span>"<i>The Role of Monetary Policy</i>"（AER, 1968，美国经济学会主席演讲）——提出<b>自然失业率</b>，论证不存在可长期利用的通胀-失业权衡：货币政策长期只能决定通胀，不能决定失业。</div>
+  </div>
+  <div class="nobel">
+    <div class="nh"><div class="medal">🏅</div><div><div class="nname">埃德蒙·费尔普斯 Edmund Phelps</div><div class="nyr">2006 年诺贝尔经济学奖</div></div></div>
+    <div class="nbody">因<b>跨期权衡中预期的作用</b>获奖。他独立揭示长期菲利普斯曲线垂直，把预期正式写进宏观分析。</div>
+    <div class="npaper"><span class="npl">📄 获奖代表论文</span>"<i>Phillips Curves, Expectations of Inflation and Optimal Unemployment over Time</i>"（1967/1968）——独立于弗里德曼，把<b>通胀预期</b>引入菲利普斯曲线，得到长期垂直、自然率的结论。</div>
+  </div>
+  <div class="nobel">
+    <div class="nh"><div class="medal">🏅</div><div><div class="nname">罗伯特·卢卡斯 Robert Lucas</div><div class="nyr">1995 年诺贝尔经济学奖</div></div></div>
+    <div class="nbody">因<b>发展并应用理性预期假说</b>获奖，"改变了宏观经济分析、深化了对经济政策的理解"。卢卡斯批判迫使整个学科转向微观基础。</div>
+    <div class="npaper"><span class="npl">📄 获奖代表论文</span>"<i>Expectations and the Neutrality of Money</i>"（JET, 1972）——在理性预期下证明<b>只有"未被预期"的货币才影响真实产出</b>。"<i>Econometric Policy Evaluation: A Critique</i>"（1976）提出卢卡斯批判。</div>
+  </div>
+  <div class="videos-title"><div class="videos-title" style="color:var(--clay)">▶ 中文视频讲解（本节）</div>
+  <div class="videos">
+    <a class="video" href="https://www.bilibili.com/video/BV1k64y127zS/" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">西南财大《宏观经济学》· 失业与通货膨胀章</div><div class="vs">哔哩哔哩 · 大学公开课（83 讲）</div><div class="vd">菲利普斯曲线、自然失业率 ｜ 进阶看徐高《二十五讲》<b>第 5 讲</b>（菲利普斯曲线的消失 · 理性预期革命）。</div></div></a>
+  </div>
+  ▶ 英文视频讲解（点击观看 · 含讲稿与练习题）</div>
+  <div class="videos">
+    <a class="video" href="https://mru.org/courses/principles-economics-macroeconomics/business-fluctuations-short-run-aggregate-supply-curve" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">短期总供给曲线：意外通胀的作用</div><div class="vs">MRU · Short-Run Aggregate Supply</div><div class="vd">为何价格意外上升时产出暂增、预期调整后回落——菲利普斯逻辑的现代版。</div></div></a>
+    <a class="video" href="https://mru.org/courses/principles-economics-macroeconomics/monetary-policy-federal-reserve-system" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">货币政策为何只在短期有效</div><div class="vs">MRU · Monetary Policy and the Fed</div><div class="vd">回到数量论，理解货币中性与"长期无权衡"。</div></div></a>
+  </div>
+  <div class="h3">论文深度导读 · 一篇改变宏观的经典论文</div>
+  <div class="paperdeep">
+    <div class="pdh">
+      <div class="pdtag">📄 NOBEL LANDMARK PAPER · 卢卡斯 1995 诺奖代表作</div>
+      <h4>"Expectations and the Neutrality of Money"<br>（预期与货币中性）</h4>
+      <div class="pdmeta">Robert E. Lucas Jr. · <i>Journal of Economic Theory</i>, 4(2): 103–124 · 1972</div>
+    </div>
+    <div class="pdbody">
+      <div class="pdsec"><div class="pdt"><span class="pdn">1</span>它要回答的问题</div>
+        <p>货币到底<b>何时、为何</b>能影响真实产出？更尖锐的是：政府能不能<b>系统性地</b>利用货币去操纵经济？此前的菲利普斯曲线只是经验关系，缺乏微观基础，也经不起预期的推敲。卢卡斯要在一个<b>人人理性、市场出清</b>的严格模型里，给"货币短期有效、长期中性"找到逻辑根基。</p>
+      </div>
+      <div class="pdsec"><div class="pdt"><span class="pdn">2</span>模型：信息不完全的"岛屿经济"</div>
+        <p>卢卡斯构造了一个叠代世代 + <b>信息孤岛</b>的一般均衡模型：经济由许多彼此<b>看不见对方价格</b>的"岛"组成。每个生产者只观察到<b>自己市场的价格</b>在涨，却无法当场分清——这是<b>相对价格</b>上升（我的东西更值钱了，该多生产），还是<b>全面通胀/货币超发</b>（什么都在涨，不该反应）。</p>
+      </div>
+      <div class="pdsec"><div class="pdt"><span class="pdn">3</span>关键机制：信号提取问题</div>
+        <p>理性生产者面对一个<b>信号提取</b>(signal extraction) 难题：观察到的价格 = 总体货币因素 + 本地相对因素。他用条件期望做最优分解，把观察到的涨价<b>按信噪比</b>拆成两部分，并对"疑似相对价格"的那部分作出供给反应。于是——<b>当货币冲击是意外时，它会被部分误读为相对价格信号，从而真的撬动产出</b>。</p>
+        <div class="pdformula">卢卡斯供给曲线：　y = yₙ + b·( P − E[P | 信息] )　<span class="g">// 只有"未被预期"的价格 P−E[P] 才影响真实产出 y</span></div>
+      </div>
+      <div class="pdsec"><div class="pdt"><span class="pdn">4</span>核心结果</div>
+        <div class="keyfind">这是第一个在<b>严格一般均衡 + 理性预期</b>下证明"货币短期非中性、长期中性"的模型：<b>只有未被预期的货币才有真实效果；可被预见的货币政策，会被理性预期完全抵消、对真实产出无效</b>。"用通胀换就业"之所以长期失败，正因为人们学会了预期。</div>
+      </div>
+      <div class="pdsec"><div class="pdt"><span class="pdn">5</span>深远影响</div>
+        <p>这篇论文点燃了<b>理性预期革命</b>，直接通向 1976 年的<b>卢卡斯批判</b>与整个<b>微观基础宏观（DSGE）</b>。"政策惊奇才有效、可预期的政策无效"成为现代货币理论的出发点，也迫使所有宏观模型重建在不受政策愚弄的深层参数之上。</p>
+      </div>
+      <div class="china" style="margin-top:15px">
+        <div class="cnt">与政策评估的关联</div>
+        <p>卢卡斯的洞见对<b>政策评估</b>是根本性的：当被评估对象会<b>预期到</b>政策、并据此改变行为时，用历史统计关系外推就会失效。无论是宏观政策还是<b>区域/产业政策评估</b>，都必须警惕"主体反应"——这也是现代政策评估强调识别外生冲击、而非简单回归历史相关的根源。</p>
+      </div>
+    </div>
+  </div>
+  <div class="h3">动手演示：用通胀换就业，为何长期失败</div>
+  <div class="demo-wrap">
+    <div class="board">
+      <div class="abs"><span class="bp">π</span> <span class="op">=</span> <span class="bv">πᵉ</span> <span class="op">−</span> <span class="bn">β</span>(<span class="bm">u</span> <span class="op">−</span> <span class="bw">uₙ</span>)</div>
+      <div class="live"><span class="op">当前</span> u=<span class="bm" id="ph-u">5.0%</span><span class="op">,</span> π=<span class="bp" id="ph-pi">2.0%</span><span class="op">,</span> πᵉ=<span class="bv" id="ph-pe">2.0%</span></div>
+    </div>
+    <div class="vt-title">变量解释</div>
+    <table><thead><tr><th>符号</th><th>名称</th><th>含义</th><th>现值</th></tr></thead><tbody>
+      <tr><td><span class="vsym s-gold">π</span></td><td>实际通胀</td><td>由预期与失业缺口共同决定</td><td class="vnow" id="ph-pit">2.0%</td></tr>
+      <tr><td><span class="vsym s-indigo">πᵉ</span></td><td>预期通胀</td><td>关键变量；工人据此谈工资，会自我修正</td><td class="vnow" id="ph-pet">2.0%</td></tr>
+      <tr><td><span class="vsym s-teal">u</span></td><td>失业率</td><td>政府想压低的目标</td><td class="vnow" id="ph-ut">5.0%</td></tr>
+      <tr><td><span class="vsym s-clay">uₙ</span></td><td>自然失业率</td><td>长期均衡失业率（长期曲线在此垂直）</td><td class="vnow">5.0%</td></tr>
+    </tbody></table>
+    <canvas id="cv-ph" width="880" height="360"></canvas>
+    <div class="cap">青线=短期曲线（随 πᵉ 移动）· 灰虚线=垂直长期曲线 · 红点=当前位置</div>
+    <div class="btnrow"><button class="btn solid" id="ph-go">▶ 政府刺激就业（走一轮）</button><button class="btn" id="ph-reset">↺ 重置</button></div>
+    <div class="cases-title">真实案例 · 点击载入</div>
+    <div class="case-btns" id="ph-cases">
+      <button class="casebtn" data-c="sixties"><span class="cby">1960s</span>稳定权衡幻觉</button>
+      <button class="casebtn" data-c="stagflation"><span class="cby">1970s 滞胀</span>棘轮上行</button>
+      <button class="casebtn" data-c="volcker"><span class="cby">沃尔克 1979–82</span>反通胀</button>
+    </div>
+    <div class="case-explain" id="ph-explain">点上方按钮载入真实场景。</div>
+  </div>
+  <div class="casestudy">
+    <div class="cstag">案例研究 · 真实数据</div>
+    <h4>菲利普斯曲线的破灭（美国，1961–2000）</h4>
+    <canvas id="cv-phillips-scatter" width="880" height="380"></canvas>
+    <div class="csbody"><p>把美国每年的失业率与通胀率画成散点：<b>1960 年代</b>（蓝点）确实排成一条漂亮的向下曲线，似乎存在稳定权衡；但进入 <b>1970 年代</b>（红点），点云飞向右上角——高通胀与高失业并存，曲线荡然无存。<b>1980 年代</b>（金点）沃尔克强力紧缩后通胀才被压回。这张"散开的点云"是宏观史上最著名的图之一，宣告了凯恩斯派权衡的终结。</p></div>
+  </div>
+  <div class="casestudy">
+    <div class="cstag">案例研究 · 真实数据</div>
+    <h4>沃尔克反通胀：用高利率与衰退换回物价稳定</h4>
+    <canvas id="cv-volcker" width="880" height="300"></canvas>
+    <div class="csbody"><p>1979 年保罗·沃尔克执掌美联储，把联邦基金利率一度推到近 <b>19%</b>，制造了严重衰退，但成功把通胀从 1980 年的 13.5% 压到 1983 年的 3.2%。这印证了：要真正压住通胀，必须可信地行动、付出失业代价——也为下一代"规则化货币政策"提供了样板。</p></div>
+  </div>
+  
+  <div class="h3">深入拓展 · 卢卡斯供给曲线与政策无效性命题</div>
+  <div class="prose">
+    <p>卢卡斯用一个"<b>信号提取</b>"问题给出了菲利普斯曲线的微观基础（岛屿模型）：每个生产者看到自家产品涨价时，无法立刻分清这是<b>相对价格</b>上升（该多生产）还是<b>全面通胀</b>（不该反应）。当通胀是意外时，他们误把一部分通胀当成相对价格信号而增产——于是产出短暂高于自然水平。一旦预期跟上，信号被识破，产出回落。这就是<b>卢卡斯供给曲线</b> <code>y = yₙ + b(π − πᵉ)</code>：只有<b>意外</b>通胀才影响真实产出。</p>
+    <p>由此推出震撼的<b>政策无效性命题</b>（Sargent-Wallace, 1975）：在理性预期下，<b>可被预见的</b>系统性货币政策对真实产出完全无效——因为人们会预期到、并把它计入 πᵉ，使 π−πᵉ=0。央行唯一能影响真实经济的，是<b>无法被预期</b>的部分，而靠制造意外来管理经济既不可持续、也不可取。这把"相机抉择 vs 规则"的天平彻底压向规则一侧。</p>
+    <p>因此弗里德曼-萨金特强调：治理顽固通胀，靠的不是某一次加息，而是可信地改变整个政策<b>体制（regime）</b>——让公众相信央行真的变了。沃尔克的成功，本质是一次成功的"体制转换"。</p>
+  </div>
+  <div class="formula-detail">卢卡斯供给曲线：　<span class="eq">y = yₙ + b(π − πᵉ)</span>　<span class="g">// 仅"意外通胀"撬动真实产出</span><br>政策无效性：可预期的 <span class="eq">π = πᵉ ⟹ y = yₙ</span>　<span class="g">// 系统性货币政策对真实产出无效</span></div>
+  <div class="myths-title">常见误区</div>
+  <div class="myths">
+    <div class="myth"><div class="mx">央行可以精细地把失业率长期压在自然率以下。</div><div class="mo"><span>不能。只能靠<b>意外</b>通胀短期偏离，且代价是预期上移、通胀棘轮上升。长期失业必回自然率——这是 70 年代滞胀的教训。</span></div></div>
+    <div class="myth"><div class="mx">"理性预期"意味着人们从不犯错、能预知未来。</div><div class="mo"><span>理性预期只是<b>不犯系统性错误</b>：预期等于真实值加一个均值为零的随机误差。人们仍会被真正的"意外"打到，只是不会被同一套路反复欺骗。</span></div></div>
+    <div class="myth"><div class="mx">滞胀证明凯恩斯需求管理完全错了。</div><div class="mo"><span>滞胀证伪的是<b>简单、稳定的</b>菲利普斯权衡，而非全部凯恩斯思想。在严重需求不足的深度衰退中（如 2008、2020），需求管理依然有效——现代共识是"两者各有其时"。</span></div></div>
+  </div>
+  <div class="worked-title">数值算例 · 牺牲率（沃尔克反通胀）</div>
+  <div class="worked">
+    <div class="wt">SACRIFICE RATIO · WORKED EXAMPLE</div>
+    <div class="step">通胀从 1980 年 <span class="eq">13.5%</span> 降到 1983 年 <span class="eq">3.2%</span>，即降低约 <span class="eq">Δπ ≈ 10.3 个百分点</span></div>
+    <div class="step">期间失业率从约 6% 升到 1982 年峰值 <span class="eq">10.8%</span>；粗略累计"超额失业"约 <span class="eq">10–12 百分点·年</span></div>
+    <div class="step">牺牲率 ≈ <span class="eq">累计超额失业 / Δπ ≈ <b>1.0–1.2</b></span>　<span class="g">// 每降 1pp 通胀，约付 1 个百分点·年的额外失业。可信度越高，牺牲率越低。</span></div>
+  </div>
+  <div class="refs-title">经典文献</div>
+  <div class="refs"><ul>
+    <li><b>Milton Friedman</b>, "The Role of Monetary Policy" <i>AER</i> <span class="yr">1968</span> — 自然失业率假说。</li>
+    <li><b>Robert Lucas</b>, "Expectations and the Neutrality of Money" <span class="yr">1972</span> — 卢卡斯供给曲线的微观基础。</li>
+    <li><b>Robert Lucas</b>, "Econometric Policy Evaluation: A Critique" <span class="yr">1976</span> — 卢卡斯批判。</li>
+    <li><b>Sargent &amp; Wallace</b>, "Rational Expectations and the Theory of Economic Policy" <span class="yr">1975</span> — 政策无效性命题。</li>
+  </ul></div>
+  
+  <div class="h3">专业深化 · 推导、中国实践与自测</div>
+  <div class="deriv">
+    <div class="dvt">完整推导 · 长期菲利普斯曲线为何垂直 + 加速论</div>
+    <div class="dstep"><div class="dnum">1</div><div class="dtext">短期（期望增广）：<span class="eq">π = πᵉ − β(u − uₙ)</span></div></div>
+    <div class="dstep"><div class="dnum">2</div><div class="dtext">长期均衡要求预期被准确兑现：<span class="eq">πᵉ = π</span></div></div>
+    <div class="dstep"><div class="dnum">3</div><div class="dtext">代入短期式：<span class="eq">π = π − β(u − uₙ)</span></div></div>
+    <div class="dstep"><div class="dnum">4</div><div class="dtext">化简：<span class="eq">0 = −β(u − uₙ) ⟹ u = uₙ</span><span class="note">与 π 无关 → 长期曲线在 uₙ 处垂直，长期无权衡。</span></div></div>
+    <div class="dstep"><div class="dnum">5</div><div class="dtext"><b>加速论推论</b>：在适应性预期 <span class="eq">πᵉ = π₋₁</span> 下，要永久维持 u&lt;uₙ，须 <span class="eq">π &gt; π₋₁</span> 持续成立 ⟹ <b>通胀必须不断加速</b>。这就是"用通胀换就业"代价越来越大的根源。</div></div>
+  </div>
+  <div class="china">
+    <div class="cnt">中国与区域经济视角</div>
+    <h5>中国的通胀周期与货币</h5>
+    <p>中国数次高通胀——1988（约 18%）、1993—94（峰值约 24%）、2007—08（约 8%）、2011（约 6%）——大多<b>跟随信贷与货币的快速扩张</b>，与货币主义"通胀终究是货币现象"的判断一致。人民银行长期以 M2 等数量目标管理货币，正体现了货币主义的影响。</p>
+    <p><b>区域/结构视角</b>：中国的"自然失业率"难以照搬——大规模城乡迁移、农民工与城镇化使劳动市场处于持续结构转型中，自然率本身在移动。理解中国的通胀-就业关系，必须把<b>迁移与结构变迁</b>纳入，而非套用静态自然率。</p>
+  </div>
+  <div class="quiz">
+    <div class="qzt">思考与自测（点击展开答案）</div>
+    <details><summary>长期菲利普斯曲线为什么垂直？</summary><div class="ans">长期预期被兑现（πᵉ=π），代入短期曲线得 <span class="eq">u=uₙ</span>，与通胀高低无关 → 在自然率处垂直。</div></details>
+    <details><summary>"理性预期"是否意味着人永不犯错？</summary><div class="ans">不是。指<b>不犯系统性错误</b>：预期 = 真值 + 零均值随机误差；人们仍会被真正的意外冲击，只是不会被同一套路反复欺骗。</div></details>
+    <details><summary>卢卡斯批判对政策评估意味着什么？</summary><div class="ans">依赖预期的历史统计关系会<b>随政策改变而失效</b>，故不能用旧关系评估新政策；模型必须建立在不随政策变的<b>深层参数</b>（偏好、技术）上。</div></details>
+  </div>
+  <div class="bridge">
+    <div class="bt">未解之谜 → 下一站</div>
+    <h4>批判容易，重建难：宏观需要微观基础</h4>
+    <p>卢卡斯批判摧毁了旧模型，但留下一个工程难题：<b>如何从"会优化的家庭与企业"出发，重新搭建整个宏观经济？</b>答案是把动态最优化放进核心——而它的数学心脏，是欧拉方程。</p>
+    <span class="next" data-go="dsge">前往 · 现代动态宏观 →</span>
+  </div>
+</section>
+<!-- ===== 现代动态宏观 ===== -->
+<section class="era" data-id="dsge">
+  <div class="era-banner">
+    <div class="etag">第四站 · MODERN DYNAMIC MACRO</div>
+    <h2 class="serif">现代动态宏观：从微观最优化重建一切</h2>
+    <div class="yrs">1982 — · 卢卡斯 / 普雷斯科特 / 拉姆齐</div>
+    <div class="drive">驱动问题：<b>一个会权衡"今天花还是明天花"的人，行为遵循什么铁律？</b></div>
+  </div>
+  <div class="figures">
+    <figure class="portrait"><div class="mono-fb" style="display:flex">拉</div>
+      <figcaption><div class="pn">弗兰克·拉姆齐</div><div class="pd">Frank Ramsey · 1903–1930</div><div class="pc">26 岁早逝的天才，最优储蓄理论奠基者，欧拉方程的源头。</div></figcaption></figure>
+    <figure class="portrait"><div class="mono-fb" style="display:flex">普</div>
+      <figcaption><div class="pn">爱德华·普雷斯科特</div><div class="pd">Edward Prescott · 1940–2022</div><div class="pc">2004 诺奖。真实业务周期(RBC)理论，把 DSGE 方法系统化。</div></figcaption></figure>
+  </div>
+  <div class="prose">
+    <p class="lead">为回应卢卡斯批判，宏观经济学被"重写"在微观基础之上：假设家庭在一生中最优化消费、企业最优化生产，所有宏观波动都是这些最优化对冲击的反应。这就是 <b>DSGE（动态随机一般均衡）</b>框架——今天所有主流央行模型的骨架。</p>
+    <p>它的数学心脏只有一条：<b>欧拉方程</b>。它刻画跨期最优的铁律——只有当"今天少吃一口的痛"恰好等于"明天多吃几口的甜（按利率和耐心折算）"时，消费路径才最优。利率高于不耐心，就该多存、消费随时间上升；反之则下降。</p>
+  </div>
+  <div class="formula"><div class="big"><span style="color:#E8EDF7">ċ/c</span> = (<span style="color:#46D6C6">r</span> − <span style="color:#FF8A6B">ρ</span>) / <span style="color:#9BB0FF">σ</span></div><div class="cap">欧拉方程 · 一切 DSGE 模型的心脏</div></div>
+  <div class="h3">深入理解 · 欧拉方程从哪来、为何是"铁律"</div>
+  <div class="prose">
+    <p>欧拉方程不是凭空假设，而是<b>跨期最优化的一阶条件</b>。设想你在"今天消费"与"明天消费"之间分配资源：今天少吃一口，损失的是今天那口的<b>边际效用</b>；把它存起来，明天能多吃 (1+r) 倍，但要按耐心 β 折现。最优时两者必须相等——多挪一分都不划算。这就是欧拉方程的来历：<b>今天消费的边际效用 = β(1+r) × 明天消费的边际效用</b>。</p>
+    <p>对常相对风险厌恶(CRRA)效用求解、再做对数线性化，就得到那条干净的增长率公式 <code>ċ/c=(r−ρ)/σ</code>：利率 r 是"等待的奖赏"，时间偏好 ρ 是"不耐心的成本"，两者之差经<b>跨期替代弹性</b>(1/σ) 放大，决定消费随时间是升是降。σ 越大，越不愿让消费在时间上起伏，路径越平——这正是<b>消费平滑</b>动机。新凯恩斯的"动态 IS 曲线"，就是这条方程在总量层面的对数线性化身。</p>
+    <p>普雷斯科特等人把这一最优化逻辑推广到整个经济，得到<b>真实业务周期(RBC)</b>：波动是理性家庭与企业对技术冲击的最优反应，而非市场失灵。RBC 后来被批评"太古典"（忽略货币与价格粘性），但它确立的<b>微观基础</b>方法，成了所有现代宏观（包括新凯恩斯）的共同骨架。</p>
+  </div>
+  <div class="formula-detail">最优条件：　<span class="v">u'(cₜ) = β(1+r)·u'(cₜ₊₁)</span>　<span class="g">// 今天的边际效用 = 折现后明天的边际效用</span><br>CRRA 效用 <span class="c">u'(c)=c<sup>−σ</sup></span> ⟹ 　<span class="v">cₜ₊₁/cₜ = [β(1+r)]<sup>1/σ</sup></span>　对数线性化 ⟹ 　<span class="v">ċ/c ≈ (r−ρ)/σ</span></div>
+  <div class="glossary-title">专有名词解释</div>
+  <div class="glossary">
+    <div class="term"><div class="th">跨期替代弹性<span class="te">EIS = 1/σ</span></div><div class="td">利率每变动 1%，消费增长率随之变动的幅度。σ 越大弹性越小，越倾向把消费在时间上抹平。</div></div>
+    <div class="term"><div class="th">欧拉方程<span class="te">EULER EQUATION</span></div><div class="td">跨期最优消费的一阶条件，刻画相邻两期边际效用的折现相等关系。现代宏观的"牛顿第二定律"。</div></div>
+    <div class="term"><div class="th">消费平滑<span class="te">CONSUMPTION SMOOTHING</span></div><div class="td">理性家庭偏好平稳的消费路径，会借贷或储蓄以熨平收入波动。σ 越大，平滑动机越强。</div></div>
+    <div class="term"><div class="th">微观基础<span class="te">MICROFOUNDATIONS</span></div><div class="td">把宏观关系建立在个体最优化行为之上，使模型参数不随政策改变——对卢卡斯批判的直接回应。</div></div>
+    <div class="term"><div class="th">真实业务周期<span class="te">RBC</span></div><div class="td">主张经济波动是理性主体对真实（技术）冲击的最优反应，价格灵活、货币中性。DSGE 的古典版。</div></div>
+    <div class="term"><div class="th">时间一致性<span class="te">TIME CONSISTENCY</span></div><div class="td">最优政策在事后是否仍最优。若央行有"事后变卦"的诱惑，理性公众会预见到，导致更差的均衡——故需规则与承诺。</div></div>
+  </div>
+  <div class="nobel">
+    <div class="nh"><div class="medal">🏅</div><div><div class="nname">基德兰德 与 普雷斯科特 Kydland &amp; Prescott</div><div class="nyr">2004 年诺贝尔经济学奖</div></div></div>
+    <div class="ncite">"对动态宏观经济学的贡献：经济政策的时间一致性，以及业务周期背后的驱动力。"</div>
+    <div class="nbody">他们证明：<b>相机抉择的政策因"时间不一致"而劣于规则承诺</b>（为何央行需要可信地绑住自己手脚）；并开创真实业务周期方法，把波动建模为对技术冲击的最优反应。这正是欧拉方程所代表的 DSGE 范式的奠基。</div>
+    <div class="npaper"><span class="npl">📄 获奖代表论文</span>"<i>Rules Rather than Discretion: The Inconsistency of Optimal Plans</i>"（JPE, 1977）——提出<b>时间不一致</b>，论证相机抉择劣于规则承诺。"<i>Time to Build and Aggregate Fluctuations</i>"（Econometrica, 1982）用技术冲击的 RBC 模型解释了大部分战后波动。</div>
+  </div>
+  <div class="videos-title"><div class="videos-title" style="color:var(--clay)">▶ 中文视频讲解（本节）</div>
+  <div class="videos">
+    <a class="video" href="https://www.bilibili.com/video/BV1gx4y1F7jT/" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">徐高《二十五讲》· 消费与储蓄的决定（拉姆齐 / 欧拉）</div><div class="vs">哔哩哔哩 · 北大国发院 完整课程</div><div class="vd">欧拉方程与拉姆齐(RCK)模型的中文讲解 ｜ <b>第 6 讲（一般均衡）＋第 7–8 讲《消费与储蓄的决定》</b>。</div></div></a>
+  </div>
+  ▶ 英文视频讲解（进阶主题 · 推荐资源）</div>
+  <div class="videos">
+    <a class="video" href="https://space.bilibili.com/88461692" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">微积分的本质（最优化背后的数学）</div><div class="vs">3Blue1Brown · 哔哩哔哩官方</div><div class="vd">欧拉方程是"导数=0"的最优化条件，先把微积分直觉打通最事半功倍。</div></div></a>
+    <a class="video" href="https://www.khanacademy.org/economics-finance-domain/macroeconomics" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">宏观经济学全套（含跨期选择与消费）</div><div class="vs">Khan Academy · Macroeconomics</div><div class="vd">系统的免费宏观课程，循序渐进补足消费-储蓄决策的基础。</div></div></a>
+  </div>
+  <div class="h3">论文深度导读 · 一篇改变宏观的经典论文</div>
+  <div class="paperdeep">
+    <div class="pdh">
+      <div class="pdtag">📄 NOBEL LANDMARK PAPER · 基德兰德与普雷斯科特 2004 诺奖代表作</div>
+      <h4>"Rules Rather than Discretion:<br>The Inconsistency of Optimal Plans"（规则胜于相机抉择）</h4>
+      <div class="pdmeta">Finn E. Kydland &amp; Edward C. Prescott · <i>Journal of Political Economy</i>, 85(3): 473–492 · 1977</div>
+    </div>
+    <div class="pdbody">
+      <div class="pdsec"><div class="pdt"><span class="pdn">1</span>它要回答的问题</div>
+        <p>一个看似最优的<b>相机抉择</b>（走一步看一步、每次都做当下最优）政策，为什么反而带来更糟的结果？政府到底该用<b>固定规则</b>，还是保留<b>相机抉择</b>的灵活性？</p>
+      </div>
+      <div class="pdsec"><div class="pdt"><span class="pdn">2</span>核心概念：时间不一致</div>
+        <p>论文提出了影响深远的<b>时间不一致</b>(time inconsistency)：一个在<b>事前</b>看最优的计划，到了<b>事后</b>政府往往有偏离它的诱惑；而<b>理性公众会预见到这种诱惑</b>，并提前调整行为，结果让原本的最优计划根本无法兑现。最优控制理论因此<b>不能</b>直接套用到有理性预期主体的经济上——因为主体会对政策本身做出反应。</p>
+      </div>
+      <div class="pdsec"><div class="pdt"><span class="pdn">3</span>经典例子：通胀偏误</div>
+        <p>设想央行的"低通胀承诺"：</p>
+        <div class="pdformula">事前：宣布"零通胀最优" → 公众形成低预期
+<span class="c">事后诱惑：</span>预期已定，制造点意外通胀可多换就业 → 央行想违约
+公众<b style="color:#FFCE5C">理性预见</b>到诱惑 → 预期通胀直接上移
+<span class="c">最终均衡：</span>高通胀，就业却没改善 → 只剩"通胀偏误"</div>
+        <p>没有承诺机制，"好心"的相机抉择把所有人推向了更差的结局。</p>
+      </div>
+      <div class="pdsec"><div class="pdt"><span class="pdn">4</span>核心结果</div>
+        <div class="keyfind"><b>规则（可信承诺）优于相机抉择。</b>央行需要某种机制"绑住自己的手脚"——这为<b>央行独立性</b>与<b>通胀目标制</b>提供了根本理论依据。可信，本身就是一种生产力。</div>
+      </div>
+      <div class="pdsec"><div class="pdt"><span class="pdn">5</span>深远影响</div>
+        <p>它与卢卡斯批判一道重塑了政策理论；更重要的是，两位作者在 <b>1982 年的 RBC 论文</b>中把这套<b>动态最优化 + 理性预期</b>方法推广到整个经济波动分析，开创了现代 <b>DSGE</b> 范式——这正是本站欧拉方程所代表的框架。</p>
+      </div>
+    </div>
+  </div>
+  <div class="h3">动手演示：一生的消费路径</div>
+  <div class="demo-wrap">
+    <div class="board">
+      <div class="abs"><span class="bn">ċ/c</span> <span class="op">=</span> (<span class="by">r</span> <span class="op">−</span> <span class="bw">ρ</span>) <span class="op">/</span> <span class="bv">σ</span></div>
+      <div class="live"><span class="op">=</span>(<span class="by" id="eu-r">0.050</span><span class="op">−</span><span class="bw" id="eu-p">0.030</span>)<span class="op">/</span><span class="bv" id="eu-s">2.0</span><span class="op">=</span><span class="bn" id="eu-g">+1.00%</span><span class="op">每期</span></div>
+    </div>
+    <div class="vt-title">变量解释</div>
+    <table><thead><tr><th>符号</th><th>名称</th><th>含义</th><th>现值</th></tr></thead><tbody>
+      <tr><td><span class="vsym s-teal">r</span></td><td>利率/回报</td><td>储蓄的净回报，拉向"未来多吃"</td><td class="vnow" id="eu-rt">0.050</td></tr>
+      <tr><td><span class="vsym s-clay">ρ</span></td><td>时间偏好</td><td>不耐心，拉向"现在就花"</td><td class="vnow" id="eu-pt">0.030</td></tr>
+      <tr><td><span class="vsym s-indigo">σ</span></td><td>风险厌恶</td><td>越大越想抹平消费</td><td class="vnow" id="eu-st">2.0</td></tr>
+      <tr><td><span class="vsym s-gold">ċ/c</span></td><td>消费增长率</td><td>消费沿时间升或降</td><td class="vnow" id="eu-gt">+1.00%</td></tr>
+    </tbody></table>
+    <canvas id="cv-eu" width="880" height="320"></canvas>
+    <div class="cap">一生消费路径 c(t)=c₀·e^(g·t)，g=(r−ρ)/σ 精确计算 · 绿=升 琥珀=平 红=降</div>
+    <div class="knobs">
+      <div class="knob"><div class="kh"><span class="kn">利率 <span class="kx">r</span></span><span class="kval" id="eu-rv" style="color:var(--teal)">0.050</span></div><input type="range" id="eu-rs" min="0.01" max="0.10" step="0.005" value="0.05" style="--kc: var(--teal); --f: 44.44444444444444%;"></div>
+      <div class="knob"><div class="kh"><span class="kn">不耐心 <span class="kx">ρ</span></span><span class="kval" id="eu-pv" style="color:var(--clay)">0.030</span></div><input type="range" id="eu-ps" min="0.01" max="0.10" step="0.005" value="0.03" style="--kc: var(--clay); --f: 22.222222222222214%;"></div>
+      <div class="knob"><div class="kh"><span class="kn">风险厌恶 <span class="kx">σ</span></span><span class="kval" id="eu-sv" style="color:var(--indigo)">2.0</span></div><input type="range" id="eu-ss" min="0.5" max="4" step="0.1" value="2" style="--kc: var(--indigo); --f: 42.857142857142854%;"></div>
+    </div>
+    <div class="cases-title">真实案例 · 点击载入</div>
+    <div class="case-btns" id="eu-cases">
+      <button class="casebtn" data-c="high"><span class="cby">1980s 高利率</span>值得多存</button>
+      <button class="casebtn" data-c="lowr"><span class="cby">长期停滞</span>低利率平路</button>
+      <button class="casebtn" data-c="impatient"><span class="cby">发展中/借未来</span>不耐心</button>
+    </div>
+    <div class="case-explain" id="eu-explain">点上方按钮载入真实场景。</div>
+  </div>
+  
+  <div class="h3">深入拓展 · 横截性、欧拉方程的实证与股权溢价之谜</div>
+  <div class="prose">
+    <p>欧拉方程只是最优的"<b>一阶条件</b>"，它本身不够——还需要一个<b>横截性条件</b>(transversality) 来排除荒谬路径：你不能借债借到死、也不能临死还攥着无穷财富不花。它要求 <code>lim βᵀ·u'(cₜ)·kₜ = 0</code>，即资产的折现价值在无穷远处趋零。欧拉方程（管相邻两期）+ 横截性条件（管无穷远的边界），才共同钉死唯一的最优消费路径。</p>
+    <p>欧拉方程可以被<b>实证检验</b>。汉森-辛格尔顿用广义矩估计(GMM)直接检验它，结果引出著名的"<b>股权溢价之谜</b>"(Mehra-Prescott, 1985)：历史上股票比无风险债券的年均回报高出约 6 个百分点，但要让标准欧拉方程解释这么大的溢价，需要风险厌恶系数 σ 高到不合常理（几十甚至上百）。这个"谜"说明：纯粹的代表性主体、可分效用模型还缺了点东西——后来催生了习惯形成、长期风险、异质性等大量修正，也间接通向了 HANK。</p>
+    <p>另一条线是<b>时间一致性</b>的具体化（基德兰德-普雷斯科特，1977）：央行事前承诺低通胀是最优的，但事后总有"再放一点水换点就业"的诱惑；理性公众预见到这种诱惑，预期就会上移，结果是<b>通胀偏误</b>——大家承受了更高的平均通胀，却换不来更低的失业。这正是央行需要<b>规则与独立性</b>来"绑住自己手脚"的根本原因。</p>
+  </div>
+  <div class="formula-detail">横截性条件：　<span class="eq">lim (T→∞) βᵀ·u'(cₜ)·kₜ = 0</span>　<span class="g">// 排除"借到死"与"攥着无穷财富"</span><br>股权溢价之谜：　历史溢价 ≈ <span class="eq">6%/年</span>，标准模型需 <span class="eq">σ ≫ 10</span> 才能解释 ⟹ <span class="c">模型缺失环节</span></div>
+  <div class="myths-title">常见误区</div>
+  <div class="myths">
+    <div class="myth"><div class="mx">欧拉方程要求人们会解微分方程、是经济学家的空想。</div><div class="mo"><span>它只是最优行为<b>隐含</b>的条件，无需主体意识到，就像台球手不懂物理也能打出符合力学的球。它刻画的是"如果你在最优，必然满足的关系"。</span></div></div>
+    <div class="myth"><div class="mx">RBC/DSGE 认为衰退是好事、不需要政策。</div><div class="mo"><span>RBC 说波动是对真实冲击的最优反应，但其<b>福利与政策含义有很大争议</b>；主流早已在 DSGE 中加入价格粘性与摩擦（即新凯恩斯），政策重新变得有效且必要。</span></div></div>
+    <div class="myth"><div class="mx">理性预期模型一定意味着政策毫无空间。</div><div class="mo"><span>那只在<b>价格灵活</b>的古典/RBC 世界成立。一旦加入<b>价格粘性</b>（下一站），即便理性预期，货币与财政政策也重新具有真实效果。</span></div></div>
+  </div>
+  <div class="worked-title">数值算例 · 欧拉方程与消费增长</div>
+  <div class="worked">
+    <div class="wt">EULER EQUATION · WORKED EXAMPLE</div>
+    <div class="step">设利率 <span class="eq">r=4%</span>，时间偏好 <span class="eq">ρ=2%</span>，风险厌恶 <span class="eq">σ=2</span></div>
+    <div class="step">消费增长率 = <span class="eq">(r−ρ)/σ = (4%−2%)/2 = <b>+1%/年</b></span> ⟹ 利率高于不耐心，值得多存，消费随年龄上升。</div>
+    <div class="step">若 <span class="eq">σ=1</span>（更愿替代）⟹ 增长 = <span class="eq">(4%−2%)/1 = <b>+2%</b></span>；若 <span class="eq">σ=4</span> ⟹ 仅 <span class="eq"><b>+0.5%</b></span>，消费路径更平。</div>
+  </div>
+  <div class="refs-title">经典文献</div>
+  <div class="refs"><ul>
+    <li><b>Frank Ramsey</b>, "A Mathematical Theory of Saving" <span class="yr">1928</span> — 最优储蓄与欧拉方程之源。</li>
+    <li><b>Kydland &amp; Prescott</b>, "Rules Rather than Discretion: The Inconsistency of Optimal Plans" <span class="yr">1977</span> — 时间一致性（获 2004 诺奖）。</li>
+    <li><b>Kydland &amp; Prescott</b>, "Time to Build and Aggregate Fluctuations" <i>Econometrica</i> <span class="yr">1982</span> — RBC 模型。</li>
+    <li><b>Mehra &amp; Prescott</b>, "The Equity Premium: A Puzzle" <span class="yr">1985</span> — 股权溢价之谜。</li>
+  </ul></div>
+  
+  <div class="h3">专业深化 · 推导、中国实践与自测</div>
+  <div class="deriv">
+    <div class="dvt">完整推导 · 用拉格朗日法从两期问题导出欧拉方程</div>
+    <div class="dstep"><div class="dnum">1</div><div class="dtext">家庭问题：<span class="eq">max u(c₁) + β·u(c₂)　s.t.　c₁ + c₂/(1+r) = W</span></div></div>
+    <div class="dstep"><div class="dnum">2</div><div class="dtext">构造拉格朗日：<span class="eq">L = u(c₁) + βu(c₂) + λ[ W − c₁ − c₂/(1+r) ]</span></div></div>
+    <div class="dstep"><div class="dnum">3</div><div class="dtext">一阶条件：<span class="eq">∂L/∂c₁: u'(c₁) = λ</span>　<span class="eq">∂L/∂c₂: β·u'(c₂) = λ/(1+r)</span></div></div>
+    <div class="dstep"><div class="dnum">4</div><div class="dtext">两式相除消去 λ，得<b>欧拉方程</b>：<span class="eq">u'(c₁) = β(1+r)·u'(c₂)</span></div></div>
+    <div class="dstep"><div class="dnum">5</div><div class="dtext">代入 CRRA 效用 <span class="eq">u'(c)=c<sup>−σ</sup></span>：<span class="eq">c₁<sup>−σ</sup> = β(1+r)c₂<sup>−σ</sup> ⟹ (c₂/c₁)<sup>σ</sup> = β(1+r)</span></div></div>
+    <div class="dstep"><div class="dnum">6</div><div class="dtext">取对数，用 <span class="eq">β≈1−ρ、ln(1+r)≈r</span>：<span class="eq">ln(c₂/c₁) ≈ (r−ρ)/σ ⟹ ċ/c ≈ (r−ρ)/σ</span></div></div>
+  </div>
+  <div class="china">
+    <div class="cnt">中国与区域经济视角</div>
+    <h5>中国"高储蓄之谜"，与 DSGE 在政策中的应用</h5>
+    <p>中国居民储蓄率长期高达可支配收入的 <b>30%+</b>，是标准跨期模型的一道难题。用欧拉方程的延伸来看：<b>预防性储蓄</b>（社会保障网不足、医疗教育养老的不确定性）、人口结构（独生子女政策下的养老自备）、以及较高的风险厌恶 σ（强消费平滑动机），共同推高了储蓄。这也直接通向 HANK 的"流动性约束"逻辑。</p>
+    <p>方法上，人民银行与国内学界已广泛使用 <b>DSGE 模型</b>做政策分析；<b>时间一致性</b>则提醒：央行的可信度与规则化框架，是稳定预期、避免"通胀偏误"的关键。</p>
+  </div>
+  <div class="quiz">
+    <div class="qzt">思考与自测（点击展开答案）</div>
+    <details><summary>欧拉方程中，若 r&gt;ρ，消费随时间上升还是下降？为什么？</summary><div class="ans"><b>上升</b>。回报 r 高于不耐心 ρ，值得推迟消费、多存，故 <span class="eq">ċ/c=(r−ρ)/σ &gt; 0</span>。</div></details>
+    <details><summary>σ（风险厌恶）变大，消费路径变陡还是变平？</summary><div class="ans"><b>变平</b>。σ 越大，跨期替代弹性 1/σ 越小，越想抹平消费，对 (r−ρ) 的反应越弱。</div></details>
+    <details><summary>为什么央行需要"规则"而非完全相机抉择？</summary><div class="ans"><b>时间一致性</b>问题：事后总有"放点水换就业"的诱惑，理性公众预见到 → 预期上移 → 通胀偏误；规则与承诺能避免这种次优结局。</div></details>
+  </div>
+  <div class="bridge">
+    <div class="bt">未解之谜 → 下一站</div>
+    <h4>纯 RBC 太"古典"了：它忘了价格是粘的</h4>
+    <p>早期 DSGE（真实业务周期）假设价格瞬时调整、货币中性，回到了古典世界，无法解释货币政策为何明明有效。解决之道：<b>把凯恩斯的价格粘性装回这个微观基础框架</b>——新凯恩斯综合由此诞生。</p>
+    <span class="next" data-go="nk">前往 · 新凯恩斯综合 →</span>
+  </div>
+</section>
+
+<!-- ===== 新凯恩斯 ===== -->
+<section class="era" data-id="nk">
+  <div class="era-banner">
+    <div class="etag">第五站 · THE NEW KEYNESIAN SYNTHESIS</div>
+    <h2 class="serif">新凯恩斯综合：现代央行的操作手册</h2>
+    <div class="yrs">1993 — 2008 · 泰勒 / 伍德福德 / 加利</div>
+    <div class="drive">驱动问题：<b>央行该按什么规则调利率，才能稳住通胀而不引发失稳？</b></div>
+  </div>
+  <div class="figures">
+    <figure class="portrait"><div class="mono-fb" style="display:flex">泰</div>
+      <figcaption><div class="pn">约翰·泰勒</div><div class="pd">John Taylor · 1946–</div><div class="pc">泰勒规则——把央行行为写成一条对通胀和产出缺口反应的简单公式。</div></figcaption></figure>
+    <figure class="portrait"><div class="mono-fb" style="display:flex">伍</div>
+      <figcaption><div class="pn">迈克尔·伍德福德</div><div class="pd">Michael Woodford · 1955–</div><div class="pc">《利息与价格》(2003)，新凯恩斯货币理论的集大成。</div></figcaption></figure>
+  </div>
+  <div class="prose">
+    <p class="lead">新凯恩斯综合把两条线汇流：现代动态宏观的<b>微观最优化</b> + 凯恩斯的<b>价格粘性</b>。结果是优雅的"三方程模型"：动态 IS 曲线（来自欧拉方程）、新凯恩斯菲利普斯曲线（来自粘性定价）、以及泰勒规则（央行如何设利率）。</p>
+    <p>核心教益是<b>泰勒原则</b>：当通胀上升 1%，央行必须把名义利率提高<b>超过</b> 1%，这样实际利率才真正上升、才压得住通胀。系数 φπ 必须大于 1，否则均衡不确定，经济会陷入自我实现的失稳。这正是 1970 年代被动政策酿成"大通胀"的一种解释。</p>
+  </div>
+  <div class="formula"><div class="big"><span style="color:#FFCE5C">π</span>=βE<span style="color:#FFCE5C">π</span>+κ<span style="color:#46D6C6">x</span> &nbsp;|&nbsp; <span style="color:#8FA8E8">i</span>=r*+<span style="color:#FF8A6B">φπ</span>π+φₓx</div><div class="cap">新凯恩斯三方程（含泰勒规则）</div></div>
+  <div class="h3">深入理解 · 价格粘性、泰勒原则与确定性</div>
+  <div class="prose">
+    <p>新凯恩斯综合的化学反应式是：<b>DSGE 的微观最优化 + 凯恩斯的价格粘性</b>。粘性从哪来？现实中企业不会每天改价——改价有<b>菜单成本</b>，且常用 <b>Calvo 定价</b>来建模：每期只有一部分企业能调价，其余维持旧价。价格越粘，能调价的越少，菲利普斯曲线越平（斜率 κ 越小），货币政策对真实产出的影响就越大、越持久。</p>
+    <p>三方程各司其职：① <b>动态 IS 曲线</b>（欧拉方程的总量版）——今天的产出缺口取决于预期未来缺口和真实利率；② <b>新凯恩斯菲利普斯曲线</b> <code>π=βEπ+κx</code>——通胀是<b>前瞻</b>的，取决于预期未来通胀加当期产出缺口；③ <b>泰勒规则</b>——央行据通胀和缺口设名义利率。</p>
+    <p>最深的教益是<b>泰勒原则</b>与"<b>确定性</b>"。因为通胀是前瞻的，模型可能有多个自我实现的均衡（人们预期高通胀→真的高通胀）。要钉死唯一稳定均衡，央行必须让<b>名义利率对通胀的反应系数 φπ &gt; 1</b>：通胀升 1%，名义利率提超过 1%，<b>真实</b>利率才真上升、才压得住通胀。φπ&lt;1 时均衡不确定，经济易陷入自我实现的失稳——这正是本节演示中拖动 φπ 跌破 1 时看到的现象，也是 1970 年代被动政策酿成"大通胀"的一种解释。</p>
+  </div>
+  <div class="formula-detail">动态 IS：　<span class="v">xₜ = Eₜxₜ₊₁ − (1/σ)(iₜ − Eₜπₜ₊₁ − r*)</span>　<span class="g">// 欧拉方程的总量版</span><br>NK 菲利普斯：　<span class="v">πₜ = βEₜπₜ₊₁ + κ·xₜ</span>　<span class="g">// κ 由价格粘性决定，越粘 κ 越小</span><br>泰勒规则：　<span class="v">iₜ = r* + φπ·πₜ + φₓ·xₜ</span>　<span class="c">确定性条件：κ(φπ−1)+(1−β)φₓ &gt; 0</span></div>
+  <div class="glossary-title">专有名词解释</div>
+  <div class="glossary">
+    <div class="term"><div class="th">价格粘性<span class="te">PRICE STICKINESS</span></div><div class="td">价格不随冲击瞬时调整的现象。它使货币政策在短期具有真实效果，是新凯恩斯与古典/RBC 的分水岭。</div></div>
+    <div class="term"><div class="th">菜单成本<span class="te">MENU COST</span></div><div class="td">企业改价的实际成本（重印菜单、通知客户等）。即使很小，也足以让价格在面对小冲击时保持不变。</div></div>
+    <div class="term"><div class="th">Calvo 定价<span class="te">CALVO PRICING</span></div><div class="td">建模假设：每期只有随机一部分企业能调价。由此可严格推出 NK 菲利普斯曲线的斜率 κ。</div></div>
+    <div class="term"><div class="th">泰勒原则<span class="te">TAYLOR PRINCIPLE</span></div><div class="td">名义利率对通胀的反应系数须 <code>φπ&gt;1</code>，使真实利率随通胀上升，才能稳定通胀、钉住唯一均衡。</div></div>
+    <div class="term"><div class="th">确定性<span class="te">DETERMINACY</span></div><div class="td">模型是否存在唯一稳定均衡。前瞻模型可能多解；满足泰勒原则可排除自我实现的"太阳黑子"波动。</div></div>
+    <div class="term"><div class="th">通胀目标制<span class="te">INFLATION TARGETING</span></div><div class="td">央行公开承诺一个通胀目标（如 2%）并据此调息。锚定预期、提升可信度，是大缓和时代的主流框架。</div></div>
+  </div>
+  <div class="nobel">
+    <div class="nh"><div class="medal">🏅</div><div><div class="nname">萨金特 与 西姆斯 Sargent &amp; Sims</div><div class="nyr">2011 年诺贝尔经济学奖</div></div></div>
+    <div class="ncite">"对宏观经济中因果关系的实证研究。"</div>
+    <div class="nbody">萨金特把<b>理性预期</b>用于分析政策体制的持久变化（如治理高通胀需要改变整个政策"规则"）；西姆斯发明<b>结构向量自回归(SVAR)</b>，让经济学家能从数据中识别"货币政策冲击"等因果效应——正是检验新凯恩斯模型的实证利器。</div>
+    <div class="npaper"><span class="npl">📄 获奖代表论文</span>西姆斯 "<i>Macroeconomics and Reality</i>"（Econometrica, 1980）——批评大型结构模型"难以置信的识别假设"，倡导<b>向量自回归（VAR）</b>，开创从数据中识别"政策冲击"因果效应的方法。</div>
+  </div>
+  <div class="videos-title"><div class="videos-title" style="color:var(--clay)">▶ 中文视频讲解（本节）</div>
+  <div class="videos">
+    <a class="video" href="https://www.bilibili.com/video/BV1k64y127zS/" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">西南财大《宏观经济学》· 总需求-总供给 / 货币政策章</div><div class="vs">哔哩哔哩 · 大学公开课（83 讲）</div><div class="vd">价格粘性、总供给与货币政策 ｜ 进阶看徐高《二十五讲》<b>第 14 讲《黏性价格下的货币经济与货币政策》</b>。</div></div></a>
+  </div>
+  ▶ 英文视频讲解（点击观看 · 含讲稿与练习题）</div>
+  <div class="videos">
+    <a class="video" href="https://mru.org/courses/principles-economics-macroeconomics/monetary-policy-federal-reserve-system" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">货币政策与美联储</div><div class="vs">MRU · Monetary Policy and the Fed</div><div class="vd">央行如何用利率给经济降温/升温，以及它的边界与局限。</div></div></a>
+    <a class="video" href="https://mru.org/courses/principles-economics-macroeconomics/business-fluctuations-short-run-aggregate-supply-curve" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">短期总供给：粘性如何让政策起效</div><div class="vs">MRU · Short-Run Aggregate Supply</div><div class="vd">价格/工资粘性为何让需求冲击在短期改变真实产出。</div></div></a>
+  </div>
+  <div class="h3">动手演示：发射冲击，并测试泰勒原则</div>
+  <div class="demo-wrap">
+    <div class="board">
+      <div class="abs"><span class="bp">π</span><span class="op">=</span>βE<span class="bp">π</span>+κ<span class="bm">x</span> <span class="op">|</span> <span class="bi">i</span><span class="op">=</span>r*+<span class="bw">φπ</span>π+φₓx</div>
+      <div class="live"><span class="bw">φπ</span><span class="op">=</span><span class="bw" id="nk-phi">1.50</span><span class="op">,</span> ρ<span class="op">=</span><span class="bn" id="nk-rho">0.50</span> <span class="op">→</span> <span id="nk-state"></span></div>
+    </div>
+    <div class="vt-title">变量解释（其余固定：σ=1, β=0.99, κ=0.13, φₓ=0.125）</div>
+    <table><thead><tr><th>符号</th><th>名称</th><th>含义</th><th>现值</th></tr></thead><tbody>
+      <tr><td><span class="vsym s-teal">x</span></td><td>产出缺口</td><td>实际与潜在产出之差</td><td class="vnow">动态</td></tr>
+      <tr><td><span class="vsym s-gold">π</span></td><td>通胀</td><td>由预期通胀与产出缺口决定</td><td class="vnow">动态</td></tr>
+      <tr><td><span class="vsym s-clay">φπ</span></td><td>通胀反应系数</td><td>泰勒规则核心；<b>须 &gt; 1</b></td><td class="vnow" id="nk-phit">1.50</td></tr>
+      <tr><td><span class="vsym s-indigo">ρ</span></td><td>冲击持续性</td><td>冲击衰减快慢</td><td class="vnow" id="nk-rhot">0.50</td></tr>
+    </tbody></table>
+    <canvas id="cv-nk" width="880" height="360"></canvas>
+    <div class="cap">精确脉冲响应（求解三方程模型）· 青=产出缺口 x，琥珀=通胀 π · 横轴：季度</div>
+    <div class="knobs">
+      <div class="knob"><div class="kh"><span class="kn">通胀反应 <span class="kx">φπ</span></span><span class="kval" id="nk-phiv" style="color:var(--clay)">1.50</span></div><input type="range" id="nk-phis" min="0.5" max="2.5" step="0.05" value="1.5" style="--kc: var(--clay); --f: 50%;"><div class="khint">拖到 1 以下 → 均衡不确定</div></div>
+      <div class="knob"><div class="kh"><span class="kn">冲击持续 <span class="kx">ρ</span></span><span class="kval" id="nk-rhov" style="color:var(--indigo)">0.50</span></div><input type="range" id="nk-rhos" min="0.1" max="0.9" step="0.05" value="0.5" style="--kc: var(--indigo); --f: 50%;"></div>
+    </div>
+    <div class="btnrow"><button class="btn solid" data-shock="demand">⚡ 需求冲击</button><button class="btn" data-shock="mp">🏦 货币紧缩</button><button class="btn" data-shock="supply">🛢 供给冲击</button></div>
+    <div class="cases-title">真实案例 · 点击载入</div>
+    <div class="case-btns" id="nk-cases">
+      <button class="casebtn" data-c="moderation"><span class="cby">大缓和 1985–2007</span>稳健政策</button>
+      <button class="casebtn" data-c="passive"><span class="cby">沃尔克前 1970s</span>被动失稳</button>
+      <button class="casebtn" data-c="supply22"><span class="cby">2022 通胀</span>供给冲击两难</button>
+    </div>
+    <div class="case-explain" id="nk-explain">点上方按钮载入真实场景与冲击。</div>
+  </div>
+  <div class="casestudy">
+    <div class="cstag">案例研究 · 真实数据</div>
+    <h4>大缓和：更好的货币政策，更平静的经济</h4>
+    <canvas id="cv-moderation" width="880" height="300"></canvas>
+    <div class="csbody"><p>从 1980 年代中期到 2007 年，美国 GDP 增长的波动幅度大幅下降——这段时期被称为"<b>大缓和</b>(Great Moderation)"。多数经济学家归功于央行遵循泰勒原则、可信地锚定通胀预期。这被视为新凯恩斯框架的实践胜利……直到 2008 年。</p></div>
+  </div>
+  
+  <div class="h3">深入拓展 · NKPC 的 Calvo 推导、最优政策与有效下界</div>
+  <div class="prose">
+    <p>新凯恩斯菲利普斯曲线的斜率 κ 不是凭空设定，而是从 <b>Calvo 交错定价</b>推出来的。设每期只有比例 (1−θ) 的企业能调价，可严格导出 <code>κ = (1−θ)(1−βθ)/θ · (某要素弹性项)</code>。直觉很美：<b>能调价的企业越少（θ 越大）、价格越粘，κ 越小，菲利普斯曲线越平</b>，于是同样的需求冲击对真实产出的影响越大、越持久。价格粘性的微观程度，直接决定了货币政策的宏观威力。</p>
+    <p>有了模型，就能问"<b>最优货币政策</b>"。把家庭福利损失做二阶近似，可得央行的损失函数大致是 <code>L = π² + λ·x²</code>——通胀与产出缺口平方的加权和。央行的任务就是在三方程约束下最小化它。一个深刻结论是：<b>盯住物价水平</b>（而非通胀率）往往优于盯住通胀，因为前者让央行"欠的账要还"，从而更好地锚定长期预期。</p>
+    <p>2008 后，理论撞上了<b>有效利率下界</b>(ZLB/ELB)：名义利率降不到零以下，常规弹药打光。央行转向<b>前瞻指引</b>（承诺"更长时间维持低利率"）与量化宽松。但新凯恩斯模型在这里暴露出"<b>前瞻指引之谜</b>"——模型预测遥远未来的承诺有强得不真实的当期效果，这一反常恰恰是 HANK（下一站）要修正的关键软肋之一。</p>
+  </div>
+  <div class="formula-detail">Calvo 斜率：　<span class="eq">κ = (1−θ)(1−βθ)/θ × (弹性项)</span>　<span class="g">// θ=每期不能调价的比例，越大越粘、κ越小</span><br>央行损失函数：　<span class="eq">L = π² + λ·x²</span>　<span class="g">// 通胀与产出缺口的加权平方，最优政策即最小化它</span></div>
+  <div class="myths-title">常见误区</div>
+  <div class="myths">
+    <div class="myth"><div class="mx">2% 的通胀目标是央行拍脑袋随便定的。</div><div class="mo"><span>它是多重权衡的结果：留出<b>缓冲</b>避免触及零利率下界、对冲向下名义工资刚性、抵消通胀的测量偏误，同时又低到不致扰乱决策。是工程上的折中，而非神圣数字。</span></div></div>
+    <div class="myth"><div class="mx">央行直接设定利率，所以对经济无所不能。</div><div class="mo"><span>央行控制的是<b>名义短端</b>利率；真正影响经济的<b>真实</b>利率与<b>长端</b>利率要靠预期与前瞻指引，且在<b>零下界</b>处常规手段受限——并非全能。</span></div></div>
+    <div class="myth"><div class="mx">泰勒规则是央行必须照搬执行的硬公式。</div><div class="mo"><span>它是<b>描述性</b>基准与沟通工具，帮助理解和评估政策；真实决策包含大量判断、前瞻与对金融稳定的考量，从不机械照算。</span></div></div>
+  </div>
+  <div class="worked-title">数值算例 · 泰勒规则（1993 原版）</div>
+  <div class="worked">
+    <div class="wt">TAYLOR RULE · WORKED EXAMPLE</div>
+    <div class="step">原版：<span class="eq">i = r* + π + 0.5(π − π*) + 0.5·缺口</span>，取 <span class="eq">r*=2%，π*=2%</span></div>
+    <div class="step">设当前通胀 <span class="eq">π=4%</span>、产出缺口 <span class="eq">=−1%</span> ⟹ <span class="eq">i = 2 + 4 + 0.5×(4−2) + 0.5×(−1) = <b>6.5%</b></span></div>
+    <div class="step">注意通胀项总系数 = <span class="eq">1 + 0.5 = 1.5 &gt; 1</span> ⟹ 满足<b>泰勒原则</b>，真实利率随通胀上升，均衡确定、可稳定通胀。</div>
+  </div>
+  <div class="refs-title">经典文献</div>
+  <div class="refs"><ul>
+    <li><b>Guillermo Calvo</b>, "Staggered Prices in a Utility-Maximizing Framework" <span class="yr">1983</span> — 交错定价，NKPC 之源。</li>
+    <li><b>John Taylor</b>, "Discretion versus Policy Rules in Practice" <span class="yr">1993</span> — 泰勒规则。</li>
+    <li><b>Clarida, Galí &amp; Gertler</b>, "The Science of Monetary Policy" <i>JEL</i> <span class="yr">1999</span> — 新凯恩斯框架综述。</li>
+    <li><b>Michael Woodford</b>, <i>Interest and Prices</i> <span class="yr">2003</span> · <b>Jordi Galí</b>, <i>Monetary Policy, Inflation, and the Business Cycle</i> <span class="yr">2008</span> — 权威教材。</li>
+  </ul></div>
+  
+  <div class="h3">专业深化 · 推导、中国实践与自测</div>
+  <div class="deriv">
+    <div class="dvt">完整推导 · 从欧拉方程到"动态 IS 曲线"</div>
+    <div class="dstep"><div class="dnum">1</div><div class="dtext">个体欧拉方程对数线性化：<span class="eq">cₜ = Eₜcₜ₊₁ − (1/σ)(iₜ − Eₜπₜ₊₁ − ρ)</span></div></div>
+    <div class="dstep"><div class="dnum">2</div><div class="dtext">封闭经济、无投资简化下商品出清：<span class="eq">cₜ = yₜ</span></div></div>
+    <div class="dstep"><div class="dnum">3</div><div class="dtext">定义<b>产出缺口</b> <span class="eq">xₜ = yₜ − yₜⁿ</span>（yⁿ=自然产出，r*=自然利率）</div></div>
+    <div class="dstep"><div class="dnum">4</div><div class="dtext">代入整理，得<b>动态 IS 曲线</b>：<span class="eq">xₜ = Eₜxₜ₊₁ − (1/σ)(iₜ − Eₜπₜ₊₁ − r*)</span></div></div>
+    <div class="dstep"><div class="dnum">5</div><div class="dtext">与 NK 菲利普斯曲线 <span class="eq">πₜ = βEₜπₜ₊₁ + κxₜ</span> 及泰勒规则 <span class="eq">iₜ = r* + φπ·πₜ + φₓ·xₜ</span> 联立。</div></div>
+    <div class="dstep"><div class="dnum">6</div><div class="dtext"><b>确定性（唯一稳定解）条件</b>：<span class="eq">κ(φπ − 1) + (1−β)φₓ &gt; 0</span><span class="note">⟹ 必须 φπ&gt;1，即泰勒原则。否则均衡不确定、易陷自我实现的失稳。</span></div></div>
+  </div>
+  <div class="china">
+    <div class="cnt">中国与区域经济视角</div>
+    <h5>从数量调控走向价格调控：LPR 改革</h5>
+    <p>中国货币政策正从以 M2/信贷为主的<b>数量型</b>，转向以利率为主的<b>价格型</b>——标志是 2019 年的 <b>LPR（贷款市场报价利率）改革</b>，本质是朝"泰勒规则式"框架靠拢。学界已有不少对中国"泰勒规则"的估计研究。</p>
+    <p><b>区域视角</b>：货币政策在中国的<b>区域传导并不均匀</b>——金融发达程度不同、国企与民企的信贷可得性差异，使同一政策利率在不同地区、不同所有制企业间的传导力度大相径庭。这是把新凯恩斯传导机制应用于中国时必须考虑的"摩擦"。</p>
+  </div>
+  <div class="quiz">
+    <div class="qzt">思考与自测（点击展开答案）</div>
+    <details><summary>泰勒原则要求 φπ 满足什么？为什么？</summary><div class="ans"><span class="eq">φπ &gt; 1</span>。通胀升 1% 时名义利率提<b>超过</b> 1%，<b>真实</b>利率才上升、才压得住通胀并钉住唯一均衡。</div></details>
+    <details><summary>价格越粘（能调价企业越少），货币政策真实效果更强还是更弱？</summary><div class="ans"><b>更强、更持久</b>。粘性使名义冲击无法被价格立即吸收，更多地转化为真实产出变动（κ 更小）。</div></details>
+    <details><summary>2% 通胀目标为什么不是 0%？</summary><div class="ans">留出<b>缓冲</b>避免触及零利率下界、对冲向下名义工资刚性与通胀的测量偏误，同时低到不扰乱决策。</div></details>
+  </div>
+  <div class="bridge">
+    <div class="bt">未解之谜 → 下一站</div>
+    <h4>2008：代表性家庭模型集体失明</h4>
+    <p>大缓和的自信在金融危机中崩塌。主流新凯恩斯模型假设全社会是<b>一个"平均"家庭</b>，没有金融摩擦、没有贫富分化，因而既没预见危机，也解释不了为何复苏如此乏力、为何"谁拿到钱"如此重要。宏观必须正视<b>异质性</b>——HANK 登场。</p>
+    <span class="next" data-go="hank">前往 · HANK 前沿 →</span>
+  </div>
+</section>
+
+<!-- ===== HANK ===== -->
+<section class="era" data-id="hank">
+  <div class="era-banner">
+    <div class="etag">前沿 · HETEROGENEOUS-AGENT MACRO</div>
+    <h2 class="serif">HANK：货币政策本质是再分配</h2>
+    <div class="yrs">2018 — · 卡普兰 / 莫尔 / 维奥兰特</div>
+    <div class="drive">驱动问题：<b>降息到底靠什么起作用？对穷人和富人一样吗？</b></div>
+  </div>
+  <div class="figures">
+    <figure class="portrait"><div class="mono-fb" style="display:flex">莫</div>
+      <figcaption><div class="pn">本杰明·莫尔</div><div class="pd">Benjamin Moll · 1983–</div><div class="pc">连续时间异质性宏观的领军者，HANK 框架核心贡献者。</div></figcaption></figure>
+    <figure class="portrait"><div class="mono-fb" style="display:flex">卡</div>
+      <figcaption><div class="pn">格雷格·卡普兰</div><div class="pd">Greg Kaplan · 1978–</div><div class="pc">与莫尔、维奥兰特共同提出 HANK（异质性家庭新凯恩斯）模型。</div></figcaption></figure>
+  </div>
+  <div class="prose">
+    <p class="lead">HANK（异质性家庭新凯恩斯）把一个被忽视的事实放回中心：<b>家庭千差万别</b>。约三分之一是"月光族"——包括有房产却没有流动资产的"财富型月光族"，他们的边际消费倾向接近 1，每多一块收入就立刻花掉。</p>
+    <p>这彻底改写了货币政策的传导。在代表性模型(RANK)里，降息只通过微弱的<b>直接渠道</b>（利率改变跨期替代）起作用。但在 HANK 里，降息→就业与收入上升→月光族立即把钱花回经济→需求再升……这个<b>间接收入渠道</b>占了约 80% 的总效应。结论惊人：<b>货币政策的效力，关键取决于"钱落到谁手里"——它本质上是一种再分配政策。</b></p>
+  </div>
+  <div class="formula"><div class="big"><span style="color:#E8EDF7">dC</span> = <span style="color:#8FA8E8">直接(跨期替代)</span> + <span style="color:#FFCE5C">间接(收入渠道)</span></div><div class="cap">HANK 货币政策渠道分解</div></div>
+  <div class="h3">深入理解 · 为何"谁拿到钱"会改变总量</div>
+  <div class="prose">
+    <p>传统代表性主体模型(RANK)假设全社会是<b>一个"平均"家庭</b>，于是货币政策只剩一条<b>直接渠道</b>：降息改变这个家庭的跨期替代（欧拉方程里的 r）。但实证一再发现，这条直接渠道<b>太弱</b>，解释不了货币政策的实际威力。</p>
+    <p>HANK 的突破是把家庭的<b>异质性</b>放回中心。关键事实：约三分之一家庭是"<b>月光族</b>(hand-to-mouth)"，其<b>边际消费倾向 MPC 接近 1</b>——每多一块收入立刻花掉。更微妙的是"<b>财富型月光族</b>"：他们有房产等非流动资产，却几乎没有可动用的流动财富，行为上和穷人一样对收入高度敏感。把消费的变化做全微分，就分成两块：<code>dC = (∂C/∂r)dr</code>（直接、跨期替代）+ <code>(∂C/∂Y)dY</code>（间接、收入渠道）。</p>
+    <p>正是<b>间接渠道</b>主宰一切：降息→投资与就业回暖→收入上升→高 MPC 的月光族立即把钱花回经济→需求再升→收入再涨……这个<b>放大回路</b>在 HANK 中贡献了约 <b>80% 的货币政策总效应</b>。由此得出颠覆性结论：政策的力度与谁受益高度相关，<b>货币政策本质上是一种再分配政策</b>，分配格局（不平等）直接影响总需求的传导。这也解释了为何 2008 后"无差别"的代表性模型既没预见危机、也低估了财政转移支付（如给低收入者发钱）的乘数。</p>
+  </div>
+  <div class="formula-detail">总消费反应 = 直接 + 间接：　<span class="v">dC = (∂C/∂r)·dr</span>　<span class="g">[跨期替代·小]</span>　<span class="v">+ (∂C/∂Y)·dY</span>　<span class="g">[收入渠道·大]</span><br>间接渠道权重随月光族占比 <span class="c">λ</span> 上升而放大，HANK 中约占 <span class="c">80%</span>；RANK 中 λ=0、间接渠道消失。</div>
+  <div class="glossary-title">专有名词解释</div>
+  <div class="glossary">
+    <div class="term"><div class="th">异质性主体<span class="te">HETEROGENEOUS AGENTS</span></div><div class="td">承认家庭在财富、收入风险、MPC 上千差万别，并据此加总，而非假设一个代表性家庭。</div></div>
+    <div class="term"><div class="th">手停口停 / 月光族<span class="te">HAND-TO-MOUTH</span></div><div class="td">几乎把每期收入全部消费、无流动储蓄缓冲的家庭，MPC≈1。是间接渠道放大效应的来源。</div></div>
+    <div class="term"><div class="th">财富型月光族<span class="te">WEALTHY HTM</span></div><div class="td">持有大量非流动资产（房产）却缺流动财富的家庭。资产负债表"富"，现金流上却像穷人一样对收入敏感。</div></div>
+    <div class="term"><div class="th">流动性约束<span class="te">LIQUIDITY CONSTRAINT</span></div><div class="td">家庭无法自由借贷以平滑消费，导致消费紧跟当期收入。是高 MPC 的微观成因。</div></div>
+    <div class="term"><div class="th">间接（收入）渠道<span class="te">INDIRECT CHANNEL</span></div><div class="td">货币政策经由"就业-收入-再消费"的回路放大需求。HANK 中占货币政策效果约 80%。</div></div>
+    <div class="term"><div class="th">再分配渠道<span class="te">REDISTRIBUTION</span></div><div class="td">利率/通胀变动在债权人与债务人、富人与穷人之间转移购买力，进而改变总需求。货币政策因此带有再分配本质。</div></div>
+  </div>
+  <div class="nobel">
+    <div class="nh"><div class="medal">🏅</div><div><div class="nname">伯南克、戴蒙德、迪布维格 Bernanke · Diamond · Dybvig</div><div class="nyr">2022 年诺贝尔经济学奖</div></div></div>
+    <div class="ncite">"对银行与金融危机的研究。"</div>
+    <div class="nbody">他们揭示<b>银行挤兑与金融中介崩溃如何放大衰退</b>——正是 2008 年暴露、而代表性新凯恩斯模型缺失的环节。这与 HANK 共同推动宏观把<b>金融摩擦与异质性</b>纳入核心。<b>HANK 本身仍是活跃前沿</b>，其奠基者卡普兰、莫尔、维奥兰特是公认的未来诺奖热门。</div>
+    <div class="npaper"><span class="npl">📄 获奖代表论文</span>伯南克 "<i>Nonmonetary Effects of the Financial Crisis...</i>"（AER, 1983）——论证<b>银行倒闭通过摧毁信贷中介本身</b>放大并延长了大萧条。戴蒙德-迪布维格 "<i>Bank Runs, Deposit Insurance, and Liquidity</i>"（JPE, 1983）给出银行挤兑的经典模型与存款保险的理论依据。</div>
+  </div>
+  <div class="videos-title"><div class="videos-title" style="color:var(--clay)">▶ 中文视频讲解（本节）</div>
+  <div class="videos">
+    <a class="video" href="https://www.bilibili.com/video/BV1gx4y1F7jT/" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">徐高《二十五讲》· 中国的消费不足</div><div class="vs">哔哩哔哩 · 北大国发院 完整课程</div><div class="vd">异质性、高储蓄与消费不足的中文深度讲解 ｜ <b>第 9 讲《中国的消费不足》</b>，最贴合你的研究。</div></div></a>
+  </div>
+  ▶ 英文视频讲解（前沿主题 · 推荐资源）</div>
+  <div class="videos">
+    <a class="video" href="https://benjaminmoll.com/" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">Benjamin Moll 个人主页：HANK 讲义与代码</div><div class="vs">benjaminmoll.com · HANK 框架核心作者</div><div class="vd">连续时间异质性宏观的权威资源，含公开课件、论文与数值方法代码。</div></div></a>
+    <a class="video" href="https://www.khanacademy.org/economics-finance-domain/macroeconomics" target="_blank" rel="noopener"><div class="play">▶</div><div class="vmeta"><div class="vt">先补宏观基础（MPC、消费函数）</div><div class="vs">Khan Academy · Macroeconomics</div><div class="vd">理解 HANK 前，先把边际消费倾向与消费函数的基础打牢。</div></div></a>
+  </div>
+  <div class="h3">论文深度导读 · 一篇改变宏观的经典论文</div>
+  <div class="paperdeep">
+    <div class="pdh">
+      <div class="pdtag">📄 NOBEL LANDMARK PAPER · 伯南克 2022 诺奖代表作</div>
+      <h4>"Nonmonetary Effects of the Financial Crisis<br>in the Propagation of the Great Depression"（金融危机的非货币效应）</h4>
+      <div class="pdmeta">Ben S. Bernanke · <i>American Economic Review</i>, 73(3): 257–276 · 1983</div>
+    </div>
+    <div class="pdbody">
+      <div class="pdsec"><div class="pdt"><span class="pdn">1</span>它要回答的问题</div>
+        <p>大萧条为何<b>如此之深、如此之久</b>？弗里德曼-施瓦茨把它归于<b>货币供给的剧烈收缩</b>。伯南克追问：仅靠货币因素，<b>足以解释</b>这场灾难的深度与持续吗？他的回答是——不够，还缺了<b>金融系统崩溃本身</b>这条渠道。</p>
+      </div>
+      <div class="pdsec"><div class="pdt"><span class="pdn">2</span>核心论点：金融危机的"非货币"效应</div>
+        <p>银行接连倒闭，不只是减少了货币供给；它还<b>摧毁了信贷中介本身</b>。银行最值钱的，是它积累的关于谁是好借款人的<b>信息与借贷关系</b>（"软信息"）。银行批量倒闭，这些<b>关系资本灰飞烟灭</b>，导致<b>信贷中介成本</b>飙升——即使货币供给稳定，好企业也借不到钱。</p>
+      </div>
+      <div class="pdsec"><div class="pdt"><span class="pdn">3</span>传导机制：金融加速器的前身</div>
+        <p>机制链条：银行倒闭 → 甄别借款人的能力与关系被毁 → 信贷萎缩、融资成本上升 → 投资与产出崩塌 → 进一步加剧破产与坏账 → 反过来再压垮更多银行。这个<b>金融—实体的恶性回路</b>，正是后来"<b>金融加速器</b>"理论的雏形。</p>
+      </div>
+      <div class="pdsec"><div class="pdt"><span class="pdn">4</span>数据与方法</div>
+        <p>伯南克用美国 <b>1919–1941 年的月度数据</b>，构造了反映银行倒闭与企业破产的<b>信贷中介成本</b>代理变量，将其与货币因素一同放入对工业产出的回归。结果显示：这些金融崩溃变量对产出有<b>显著的、独立于货币供给</b>的解释力。</p>
+      </div>
+      <div class="pdsec"><div class="pdt"><span class="pdn">5</span>核心结果</div>
+        <div class="keyfind"><b>金融系统的崩溃本身，是大萧条被传导与延长的关键渠道</b>，而不仅仅是货币收缩的被动结果。把"金融摩擦"正式带入了对宏观波动的解释。</div>
+      </div>
+      <div class="pdsec"><div class="pdt"><span class="pdn">6</span>深远影响</div>
+        <p>这篇论文把<b>金融摩擦</b>带入主流宏观；二十多年后，伯南克作为<b>美联储主席</b>正是据此设计了 2008 年的危机应对（果断救助信贷中介）。他与戴蒙德、迪布维格共获 <b>2022 诺奖</b>，也成为 HANK 等"把金融与异质性纳入核心"的现代宏观的先声。</p>
+      </div>
+      <div class="china" style="margin-top:15px">
+        <div class="cnt">与区域金融的关联</div>
+        <p>伯南克的机制提醒：<b>信贷中介的健康</b>对实体经济至关重要。在区域层面，地方金融发展水平、银行与企业的关系网络、以及地方融资平台（LGFV）的风险，都会通过"信贷渠道"放大或缓冲区域经济波动——这是把金融摩擦思想用于区域研究的自然延伸。</p>
+      </div>
+    </div>
+  </div>
+  <div class="h3">动手演示：放大回路</div>
+  <div class="demo-wrap">
+    <div class="board">
+      <div class="abs"><span class="bn">dC</span> <span class="op">=</span> <span class="bi">直接</span> <span class="op">+</span> <span class="bp">间接</span></div>
+      <div class="live"><span class="bi" id="hk-d">100%</span><span class="op">+</span><span class="bp" id="hk-i">0%</span><span class="op">→</span><span class="op">总效应</span> ×<span class="by" id="hk-mult">1.00</span></div>
+    </div>
+    <div class="vt-title">变量解释</div>
+    <table><thead><tr><th>符号</th><th>名称</th><th>含义</th><th>现值</th></tr></thead><tbody>
+      <tr><td><span class="vsym s-gold">λ</span></td><td>月光族占比</td><td>边际消费倾向≈1 的家庭比例</td><td class="vnow" id="hk-lt">0.00</td></tr>
+      <tr><td><span class="vsym s-indigo">直接渠道</span></td><td>跨期替代</td><td>利率直接改变储蓄-消费（RANK 唯一渠道）</td><td class="vnow" id="hk-dt">100%</td></tr>
+      <tr><td><span class="vsym s-clay">间接渠道</span></td><td>收入渠道</td><td>月光族收入↑→立即消费→需求↑（HANK 主导）</td><td class="vnow" id="hk-it">0%</td></tr>
+      <tr><td><span class="vsym s-teal">总效应</span></td><td>放大倍数</td><td>相对纯直接渠道的放大</td><td class="vnow" id="hk-mt">×1.00</td></tr>
+    </tbody></table>
+    <canvas id="cv-hk" width="880" height="340"></canvas>
+    <div class="cap">降息脉冲分流：储蓄者(沉淀) vs 月光族(立即回流形成放大) · 下方=渠道分解与总效应</div>
+    <div class="knobs">
+      <div class="knob"><div class="kh"><span class="kn">月光族占比 <span class="kx">λ</span></span><span class="kval" id="hk-lv" style="color:var(--gold)">0.00</span></div><input type="range" id="hk-ls" min="0" max="0.4" step="0.02" value="0" style="--kc: var(--gold); --f: 0%;"><div class="khint">现实经济约 1/3</div></div>
+    </div>
+    <div class="cases-title">真实案例 · 点击载入</div>
+    <div class="case-btns" id="hk-cases">
+      <button class="casebtn" data-c="rank"><span class="cby">RANK 代表性模型</span>λ=0</button>
+      <button class="casebtn" data-c="hank"><span class="cby">HANK 现实</span>λ=1/3</button>
+      <button class="casebtn" data-c="covid"><span class="cby">2020 新冠发钱</span>高MPC实证</button>
+    </div>
+    <div class="case-explain" id="hk-explain">点上方按钮载入真实场景。</div>
+  </div>
+  <div class="casestudy">
+    <div class="cstag">案例研究 · 真实数据</div>
+    <h4>边际消费倾向随财富骤降（为何"谁拿到钱"很重要）</h4>
+    <canvas id="cv-mpc" width="880" height="300"></canvas>
+    <div class="csbody"><p>实证研究（如 2020 新冠纾困支票）显示：低流动性家庭收到钱后<b>几周内就花掉大部分</b>（MPC 高达 0.5–0.7），而富裕家庭多数存起来（MPC 接近 0.1）。同一笔财政或货币刺激，落在不同家庭手里，对总需求的拉动天差地别。这就是 HANK 的核心——<b>分配，决定总量。</b></p></div>
+  </div>
+  
+  <div class="h3">深入拓展 · Bewley-Aiyagari 基础、MPC 实证与政策协调</div>
+  <div class="prose">
+    <p>HANK 站在一类"不完全市场"模型的肩膀上——<b>Bewley–Huggett–Aiyagari</b> 框架。核心设定：家庭面临<b>无法保险的个体收入风险</b>，又受<b>借贷约束</b>(a′ ≥ −φ) 限制，于是出于<b>预防性动机</b>而储蓄。把千千万万个这样的家庭加总，模型会内生地长出一个<b>财富分布</b>（有人富、有人月光），而不再是一个代表性家庭。总消费、总 MPC，都成了对这个分布的积分。</p>
+    <p>这有坚实的<b>实证</b>支撑。永久收入假说(PIH)预测：面对一次性、暂时的收入变化，理性家庭的 MPC 应接近 0（把钱摊到一生）。但卡普兰-维奥兰特等用微观数据反复发现，季度 MPC 高达 <b>0.15–0.25</b>，对流动性约束家庭更高——远高于 0。这正是因为大量"财富型月光族"被流动性约束卡住，行为上紧跟当期收入。<b>实证 MPC 远高于 0，是 HANK 全部威力的经验地基。</b></p>
+    <p>政策含义随之改写：① 货币政策约 80% 的效果走<b>间接收入渠道</b>，而非利率的直接作用；② 前瞻指引的威力在 HANK 中<b>大幅减弱</b>（修正了新凯恩斯的"前瞻指引之谜"）；③ <b>财政与货币必须协调</b>——给高 MPC 群体的转移支付乘数很大，是衰退中极有力的工具；④ <b>分配影响总量</b>：不平等不再只是公平议题，它通过改变总 MPC，直接决定了总需求与政策传导的强弱。</p>
+  </div>
+  <div class="formula-detail">家庭预算（含借贷约束）：　<span class="eq">cₜ + aₜ₊₁ = (1+r)aₜ + yₜ，　aₜ₊₁ ≥ −φ</span>　<span class="g">// φ=借贷上限</span><br>总 MPC = <span class="eq">∫ MPC(a) dμ(a)</span>　<span class="g">// 对内生财富分布 μ 积分；月光族权重越大，总MPC越高</span></div>
+  <div class="myths-title">常见误区</div>
+  <div class="myths">
+    <div class="myth"><div class="mx">永久收入假说说 MPC≈0，所以给家庭发钱没用。</div><div class="mo"><span>实证 MPC <b>远高于 0</b>（季度 0.15–0.25，流动性约束家庭更高）。对月光族发钱，会被<b>迅速、大比例</b>地花出去，是衰退中乘数很高的刺激手段（2020 已验证）。</span></div></div>
+    <div class="myth"><div class="mx">货币政策对所有人的影响是中性、无差别的。</div><div class="mo"><span>它通过利率、资产价格与就业<b>再分配</b>购买力：债务人 vs 债权人、有资产者 vs 月光族，赢家输家分明。<b>货币政策本质上是再分配政策。</b></span></div></div>
+    <div class="myth"><div class="mx">不平等只是公平问题，与宏观总量无关。</div><div class="mo"><span>分配直接影响<b>总 MPC</b>：财富越集中于低 MPC 的富人，同样的收入冲击拉动的总需求越弱。不平等因而是一个<b>总量</b>变量，会改变政策传导。</span></div></div>
+  </div>
+  <div class="worked-title">数值算例 · 异质 MPC 与转移支付</div>
+  <div class="worked">
+    <div class="wt">HETEROGENEOUS MPC · WORKED EXAMPLE</div>
+    <div class="step">设 <span class="eq">λ=1/3</span> 为月光族，其 <span class="eq">MPC=0.8</span>；其余 <span class="eq">2/3</span> 为储蓄者，<span class="eq">MPC=0.05</span></div>
+    <div class="step">总 MPC = <span class="eq">1/3×0.8 + 2/3×0.05 = 0.267 + 0.033 = <b>0.30</b></span></div>
+    <div class="step">向全体每人发 <span class="eq">1000 元</span> ⟹ 首轮新增消费 ≈ <span class="eq">300 元/人</span>；若<b>定向</b>发给月光族 ⟹ 首轮消费 ≈ <span class="eq"><b>800 元/人</b></span>，刺激效率高得多。<span class="g">// "发给谁"比"发多少"更关键</span></div>
+  </div>
+  <div class="refs-title">经典文献</div>
+  <div class="refs"><ul>
+    <li><b>S. Rao Aiyagari</b>, "Uninsured Idiosyncratic Risk and Aggregate Saving" <i>QJE</i> <span class="yr">1994</span> — 异质性储蓄模型基石。</li>
+    <li><b>Kaplan &amp; Violante</b>, "A Model of the Consumption Response to Fiscal Stimulus Payments" <i>Econometrica</i> <span class="yr">2014</span> — 财富型月光族与高 MPC。</li>
+    <li><b>Kaplan, Moll &amp; Violante</b>, "Monetary Policy According to HANK" <i>AER</i> <span class="yr">2018</span> — HANK 框架本体。</li>
+    <li><b>Adrien Auclert</b>, "Monetary Policy and the Redistribution Channel" <i>AER</i> <span class="yr">2019</span> — 再分配渠道的形式化。</li>
+  </ul></div>
+  
+  <div class="h3">专业深化 · 推导、中国实践与自测</div>
+  <div class="deriv">
+    <div class="dvt">完整推导 · 间接渠道为何被 1/(1−MPC) 放大</div>
+    <div class="dstep"><div class="dnum">1</div><div class="dtext">总消费对货币冲击的反应，分解为两块：<span class="eq">dC = (∂C/∂r)·dr + (∂C/∂Y)·dY</span><span class="note">前=直接(跨期替代)，后=间接(收入渠道)</span></div></div>
+    <div class="dstep"><div class="dnum">2</div><div class="dtext">一般均衡商品出清（简化 Y=C）：<span class="eq">dY = dC</span></div></div>
+    <div class="dstep"><div class="dnum">3</div><div class="dtext">代入：<span class="eq">dY = (∂C/∂r)dr + (∂C/∂Y)dY</span></div></div>
+    <div class="dstep"><div class="dnum">4</div><div class="dtext">记总边际消费倾向 <span class="eq">MPC ≡ ∂C/∂Y</span>，移项：<span class="eq">dY·(1 − MPC) = (∂C/∂r)·dr</span></div></div>
+    <div class="dstep"><div class="dnum">5</div><div class="dtext">解出：<span class="eq">dY = (∂C/∂r)·dr / (1 − MPC)</span><span class="note">直接效应被 1/(1−MPC) 放大——这就是凯恩斯乘数在 HANK 中的"复活"。</span></div></div>
+    <div class="dstep"><div class="dnum">6</div><div class="dtext"><b>RANK</b>：MPC≈0 ⟹ 放大≈1（只剩直接渠道）；<b>HANK</b>：MPC≈0.3 ⟹ 放大≈<span class="eq">1/(1−0.3)≈1.43</span>，且月光族使<b>间接渠道占总效应约 80%</b>。</div></div>
+  </div>
+  <div class="china">
+    <div class="cnt">中国与区域经济视角</div>
+    <h5>消费不足、定向刺激与区域不平等</h5>
+    <p>中国居民消费占 GDP 仅约 <b>38%</b>（国际偏低），高储蓄、弱消费是宏观底色。HANK 的逻辑给出清晰药方：存在大量<b>流动性约束/月光族</b>家庭（农村、农民工、低收入群体）时，<b>定向转移与消费券</b>（疫情期间多地发放）的 MPC 很高、刺激高效。当前"扩大内需、促消费"的政策讨论，本质就是一个 HANK 式论证。</p>
+    <p><b>区域视角（与你的研究相关）</b>：区域与城乡不平等意味着 MPC 在地区间差异巨大——把刺激<b>定向投放到低收入地区/家庭</b>，总需求拉动更大（兼具再分配与稳增长双重收益）。户籍制度与人口迁移制造了"财富型月光族"与受约束群体；而收入由边缘地区向核心都市圈的<b>外流（siphoning）</b>，会压低边缘地区的消费与本地乘数——这把"分配"与"区域增长转化"直接联系了起来。</p>
+  </div>
+  <div class="quiz">
+    <div class="qzt">思考与自测（点击展开答案）</div>
+    <details><summary>永久收入假说预测一次性发钱 MPC≈0，为何现实中发钱有效？</summary><div class="ans">实证 MPC <b>远高于 0</b>（季度约 0.15—0.25，流动性约束家庭更高）。月光族会迅速花掉大部分，故刺激有效——2020 年的纾困已验证。</div></details>
+    <details><summary>为什么说"货币政策本质是再分配"？</summary><div class="ans">它通过利率、资产价格、就业，在债权人/债务人、富人/月光族之间<b>转移购买力</b>，赢家输家分明，而非对所有人中性。</div></details>
+    <details><summary>为何定向给低收入群体/落后地区发钱，总需求拉动更大？</summary><div class="ans">这些群体/地区的<b>总 MPC 更高</b>，同一笔钱被花出去的比例更大，乘数更高；且兼具再分配效果，是衰退中高效的工具。</div></details>
+  </div>
+  <div class="bridge">
+    <div class="bt">脉络的延续</div>
+    <h4>故事还在继续</h4>
+    <p>从斯密的"看不见的手"到 HANK 的"再分配渠道，<b>每一次思想革命都是被上一个框架解释不了的现实逼出来的</b>。今天的前沿仍在扩张：气候与增长、不平等、金融网络、预期的行为偏差……宏观经济学，永远是一门与危机赛跑的学问。</p>
+  </div>
+</section>
+</div>
+<footer>宏观经济学的演化 · 参照 Mankiw《Macroeconomics》· 真实人物照片来自 Wikimedia Commons（公有领域/CC0）· 数据图为真实历史数据示意</footer>
+<script>
+(function(){
+"use strict";
+
+const REDUCE=window.matchMedia("(prefers-reduced-motion:reduce)").matches;
+const $=id=>document.getElementById(id);
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+const lerp=(a,b,t)=>a+(b-a)*t;
+const fmt=(x,d)=>x.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const C={teal:"#0B7A6C",clay:"#A8492C",gold:"#9A7016",indigo:"#3C5FA0",ink:"#18233A",ink3:"#6A7793",
+         line:"#C7D0E0",grid:"#E9EEF6",plot:"#FBFCFE"};
+function paint(el){el.style.setProperty("--f",((el.value-el.min)/(el.max-el.min)*100)+"%");}
+function bind(el,fn){paint(el);el.addEventListener("input",()=>{paint(el);fn();});}
+// 画布坐标系
+function frame(ctx,W,H,m,xr,yr,xl,yl){
+  ctx.clearRect(0,0,W,H);ctx.fillStyle=C.plot;ctx.fillRect(0,0,W,H);
+  ctx.strokeStyle=C.grid;ctx.lineWidth=1;
+  for(let i=1;i<5;i++){const y=m.t+i/5*(H-m.t-m.b);ctx.beginPath();ctx.moveTo(m.l,y);ctx.lineTo(W-m.r,y);ctx.stroke();}
+  ctx.strokeStyle=C.line;ctx.lineWidth=1.5;ctx.beginPath();
+  ctx.moveTo(m.l,m.t-4);ctx.lineTo(m.l,H-m.b);ctx.lineTo(W-m.r,H-m.b);ctx.stroke();
+  ctx.fillStyle=C.ink3;ctx.font="18px 'SF Mono',monospace";ctx.textAlign="left";ctx.fillText(yl,m.l+4,m.t+2);
+  ctx.textAlign="right";ctx.fillText(xl,W-m.r,H-m.b+34);
+  const X=v=>m.l+(v-xr[0])/(xr[1]-xr[0])*(W-m.l-m.r);
+  const Y=v=>(H-m.b)-(v-yr[0])/(yr[1]-yr[0])*(H-m.t-m.b);
+  return {X,Y};
+}
+function line(ctx,pts,col,w){ctx.strokeStyle=col;ctx.lineWidth=w||3;ctx.lineJoin="round";ctx.lineCap="round";
+  ctx.beginPath();pts.forEach((p,i)=>i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1]));ctx.stroke();}
+function dot(ctx,x,y,r,col){ctx.fillStyle=col;ctx.beginPath();ctx.arc(x,y,r,0,7);ctx.fill();
+  ctx.strokeStyle="#fff";ctx.lineWidth=2.5;ctx.stroke();}
+
+const MODULES={};
+
+/* ===== 01 费雪 ===== */
+(function(){
+  const Ms=$("fi-Ms"),Vs=$("fi-Vs"),Ys=$("fi-Ys");
+  const cv=$("cv-fi"),x=cv.getContext("2d"),W=cv.width,H=cv.height;
+  const M0=100,V0=2,Y0=2;                       // 基准 → P0=100
+  function Pindex(){return 100*((+Ms.value)*(+Vs.value)/(+Ys.value))/(M0*V0/Y0);}
+  function redraw(){
+    const M=+Ms.value,V=+Vs.value,Y=+Ys.value,P=Pindex(),infl=P-100;
+    $("fi-Mv").textContent=M; $("fi-Vv").textContent=fmt(V,1); $("fi-Yv").textContent=fmt(Y,1);
+    $("fi-M").textContent=M; $("fi-V").textContent=fmt(V,1); $("fi-Y").textContent=fmt(Y,1);
+    $("fi-P").textContent=P>1e6?P.toExponential(1):fmt(P,1);
+    $("fi-infl").textContent=(infl>=0?"+":"")+(Math.abs(infl)>1e5?infl.toExponential(1):fmt(infl,1))+"%";
+    $("fi-Mt").textContent=M;$("fi-Vt").textContent=fmt(V,1);$("fi-Yt").textContent=fmt(Y,1);
+    $("fi-Pt").textContent=P>1e6?P.toExponential(1):fmt(P,0);
+    // 画：物价温度计 + 三个推力箭头
+    x.clearRect(0,0,W,H);x.fillStyle=C.plot;x.fillRect(0,0,W,H);
+    const cx=W*0.30, top=40, bot=H-40, barW=58;
+    // 温度计
+    x.fillStyle="#EEF2F8";x.fillRect(cx-barW/2,top,barW,bot-top);
+    x.strokeStyle=C.line;x.strokeRect(cx-barW/2,top,barW,bot-top);
+    const frac=clamp(P/300,0,1);
+    const grd=x.createLinearGradient(0,bot,0,top);grd.addColorStop(0,"#E0B24B");grd.addColorStop(1,"#C0392B");
+    x.fillStyle=P>300?"#C0392B":grd;x.fillRect(cx-barW/2,bot-frac*(bot-top),barW,frac*(bot-top));
+    // 基准线
+    const f0=clamp(100/300,0,1);x.strokeStyle="#888";x.setLineDash([5,4]);
+    x.beginPath();x.moveTo(cx-barW/2-10,bot-f0*(bot-top));x.lineTo(cx+barW/2+10,bot-f0*(bot-top));x.stroke();x.setLineDash([]);
+    x.fillStyle=C.ink3;x.font="11px 'SF Mono',monospace";x.textAlign="left";x.fillText("基准 100",cx+barW/2+14,bot-f0*(bot-top)+4);
+    x.fillStyle=C.gold;x.font="700 15px 'SF Mono',monospace";x.textAlign="center";x.fillText("物价 P",cx,top-12);
+    x.font="700 20px 'SF Mono',monospace";x.fillStyle=P>300?"#C0392B":"#B8860B";
+    x.fillText(P>1e6?P.toExponential(1):fmt(P,0),cx,bot+26);
+    if(P>300){x.fillStyle="#C0392B";x.font="700 12px 'SF Mono',monospace";x.fillText("▲ 破表",cx,top+18);}
+    // 三个推力箭头
+    const ax=W*0.66;
+    function push(y,label,col,dir,strength){
+      x.fillStyle=col;x.font="600 13px 'SF Mono',monospace";x.textAlign="left";x.fillText(label,ax-110,y+4);
+      x.strokeStyle=col;x.fillStyle=col;x.lineWidth=3;
+      const len=clamp(strength,10,80);
+      x.beginPath();x.moveTo(ax,y);x.lineTo(ax+dir*len,y);x.stroke();
+      x.beginPath();x.moveTo(ax+dir*(len+10),y);x.lineTo(ax+dir*len,y-7);x.lineTo(ax+dir*len,y+7);x.closePath();x.fill();
+      x.fillStyle=C.ink3;x.font="11px 'SF Mono',monospace";x.fillText(dir>0?"推高物价":"压低物价",ax+dir*len+(dir>0?16:-86),y+4);
+    }
+    push(H*0.30,"M 货币",C.teal,1,(M/M0)*40);
+    push(H*0.50,"V 流速",C.indigo,1,(V/V0)*40);
+    push(H*0.70,"Y 产出",C.clay,-1,(Y/Y0)*40);
+  }
+  bind(Ms,redraw);bind(Vs,redraw);bind(Ys,redraw);
+  const CASES={
+    normal:{M:100,V:2,Y:2,t:"<b>平稳经济：</b>货币、流速、产出协调，物价稳定在基准。这是央行追求的状态。"},
+    qe:{M:185,V:1.2,Y:2.1,t:"<b>2008–2020 QE：</b>央行把货币 M 放大 <span class='hl'>85%</span>，但金融危机后人们恐慌囤钱，流速 V 从 2 跌到 1.2。结果物价几乎没涨——<span class='hl'>这就是大放水却没通胀的真正原因：V 崩了，对冲掉了 M 的增长。</span>"},
+    hyper:{M:400,V:8,Y:1.0,t:"<b>恶性通胀（魏玛1923/津巴布韦2008）：</b>政府疯狂印钞 M 拉满，人们拿到钱立刻花掉、流速 V 飙升，同时产出 Y 崩溃。三重作用下物价指数爆炸（现实中津巴布韦通胀达数十亿%）。<span class='hl'>恶性通胀=印钞+流速+产出崩溃的合力。</span>"},
+    growth:{M:120,V:2,Y:4,t:"<b>高增长期：</b>货币温和增长 20%，但真实产出 Y 翻倍。更多商品吸收了货币，物价反而<span class='hl'>低于基准</span>——经济增长能消化货币扩张而不通胀。"}
+  };
+  document.querySelectorAll("#fi-cases .casebtn").forEach(b=>b.addEventListener("click",()=>{
+    document.querySelectorAll("#fi-cases .casebtn").forEach(o=>o.classList.remove("on"));b.classList.add("on");
+    const c=CASES[b.dataset.c];Ms.value=c.M;Vs.value=c.V;Ys.value=c.Y;[Ms,Vs,Ys].forEach(paint);redraw();
+    $("fi-explain").innerHTML=c.t;
+  }));
+  MODULES.fisher=redraw;
+})();
+
+/* ===== 02 乘数 ===== */
+(function(){
+  const cs=$("mu-cs"),cv=$("cv-mu"),x=cv.getContext("2d"),W=cv.width,H=cv.height,m={l:60,r:30,t:24,b:46};
+  function redraw(){
+    const c=+cs.value,mult=1/(1-c),total=100*mult;
+    $("mu-cv").textContent=fmt(c,2);$("mu-c").textContent=fmt(c,2);$("mu-ct").textContent=fmt(c,2);
+    $("mu-m").textContent="×"+fmt(mult,2);$("mu-mt").textContent="×"+fmt(mult,2);
+    $("mu-Y").textContent=fmt(total,1);$("mu-Yt").textContent=fmt(total,0);
+    const N=12, rounds=[],cum=[]; let v=100,s=0;
+    for(let i=0;i<N;i++){rounds.push(v);s+=v;cum.push(s);v*=c;}
+    const g=frame(x,W,H,m,[-0.5,N-0.5],[0,total*1.05],"轮次 →","金额(亿)");
+    // 极限虚线
+    x.strokeStyle=C.gold;x.setLineDash([6,5]);x.lineWidth=2;
+    x.beginPath();x.moveTo(m.l,g.Y(total));x.lineTo(W-m.r,g.Y(total));x.stroke();x.setLineDash([]);
+    x.fillStyle=C.gold;x.font="700 12px 'SF Mono',monospace";x.textAlign="right";
+    x.fillText("乘数极限 "+fmt(total,0),W-m.r,g.Y(total)-7);
+    // 柱
+    const bw=(W-m.l-m.r)/N*0.55;
+    rounds.forEach((rv,i)=>{const bx=g.X(i),by=g.Y(rv),b0=g.Y(0);
+      x.fillStyle=i===0?C.teal:"rgba(11,122,108,.55)";x.fillRect(bx-bw/2,by,bw,b0-by);
+      if(rv>total*0.04){x.fillStyle=C.ink3;x.font="10px 'SF Mono',monospace";x.textAlign="center";x.fillText(fmt(rv,0),bx,by-5);}
+    });
+    // 累计折线
+    line(x,cum.map((cu,i)=>[g.X(i),g.Y(cu)]),C.clay,3);
+    cum.forEach((cu,i)=>dot(x,g.X(i),g.Y(cu),3.5,C.clay));
+    x.fillStyle=C.clay;x.font="600 12px 'SF Mono',monospace";x.textAlign="left";x.fillText("累计 GDP",g.X(N-4),g.Y(cum[N-1])-10);
+  }
+  bind(cs,redraw);
+  const CASES={
+    war:{c:0.75,t:"<b>二战军费（1940s）：</b>边际消费倾向约 0.75，乘数 ×4。天量军费支出经层层消费放大，把美国彻底拖出大萧条，失业从 17% 降到 1.2%。<span class='hl'>历史上最大的财政乘数实验。</span>"},
+    arra:{c:0.6,t:"<b>2009 美国复苏法案（ARRA）：</b>约 8000 亿美元刺激。教科书乘数（c≈0.6）给 ×2.5，但<span class='hl'>真实估计约 1.5</span>——因为部分钱用于进口、部分被储蓄、还有挤出效应。衰退期乘数仍显著为正。"},
+    taxrich:{c:0.45,t:"<b>富人减税：</b>高收入者边际消费倾向低（多存少花），有效 c 仅约 0.45，乘数只有 ×1.8。<span class='hl'>同样的财政成本，给富人减税的需求拉动远小于给低收入者或直接支出。</span>"},
+    trap:{c:0.7,t:"<b>流动性陷阱·零利率（2009）：</b>利率已触零，政府支出不会推高利率、<span class='hl'>没有挤出效应</span>，乘数更接近纯理论上限 ×3.3。这正是凯恩斯主义在零利率环境最有力的场景。"}
+  };
+  document.querySelectorAll("#mu-cases .casebtn").forEach(b=>b.addEventListener("click",()=>{
+    document.querySelectorAll("#mu-cases .casebtn").forEach(o=>o.classList.remove("on"));b.classList.add("on");
+    const c=CASES[b.dataset.c];cs.value=c.c;paint(cs);redraw();$("mu-explain").innerHTML=c.t;
+  }));
+  MODULES.mult=redraw;
+})();
+
+/* ===== 03 索洛 ===== */
+(function(){
+  const ss=$("so-ss"),ns=$("so-ns"),ds=$("so-ds"),ks=$("so-ks2");
+  const cv=$("cv-so"),x=cv.getContext("2d"),W=cv.width,H=cv.height,m={l:56,r:30,t:24,b:46};
+  const alpha=0.33;
+  function kstar(){return Math.pow((+ss.value)/((+ns.value)+(+ds.value)),1/(1-alpha));}
+  function redraw(){
+    const s=+ss.value,n=+ns.value,d=+ds.value,k=+ks.value;
+    const ks_=kstar(),ys=Math.pow(ks_,alpha);
+    $("so-sv").textContent=fmt(s,2);$("so-nv").textContent=fmt(n,3);$("so-dv").textContent=fmt(d,3);$("so-kv").textContent=fmt(k,1);
+    $("so-st").textContent=fmt(s,2);$("so-nt").textContent=fmt(n,3);$("so-dt").textContent=fmt(d,3);$("so-at").textContent="0.33";
+    $("so-ks").textContent=fmt(ks_,2);$("so-ys").textContent=fmt(ys,2);
+    const kmax=Math.max(ks_*1.9,k*1.15,4);
+    const inflow=kk=>s*Math.pow(kk,alpha), outflow=kk=>(n+d)*kk;
+    const ymax=Math.max(inflow(kmax),outflow(kmax))*1.1;
+    const g=frame(x,W,H,m,[0,kmax],[0,ymax],"人均资本 k →","投资");
+    // 阴影：涨水区
+    x.fillStyle="rgba(11,122,108,.07)";x.beginPath();x.moveTo(g.X(0),g.Y(0));
+    for(let kk=0;kk<=Math.min(ks_,kmax);kk+=kmax/300)x.lineTo(g.X(kk),g.Y(inflow(kk)));
+    for(let kk=Math.min(ks_,kmax);kk>=0;kk-=kmax/300)x.lineTo(g.X(kk),g.Y(outflow(kk)));x.closePath();x.fill();
+    // 曲线
+    const inPts=[],outPts=[];for(let kk=0;kk<=kmax;kk+=kmax/300){inPts.push([g.X(kk),g.Y(inflow(kk))]);outPts.push([g.X(kk),g.Y(outflow(kk))]);}
+    line(x,outPts,C.clay,3.5);line(x,inPts,C.teal,3.5);
+    x.fillStyle=C.teal;x.font="600 13px 'SF Mono',monospace";x.textAlign="left";x.fillText("s·f(k) 储蓄",g.X(kmax*0.7),g.Y(inflow(kmax*0.7))-12);
+    x.fillStyle=C.clay;x.fillText("(n+δ)k 折旧+摊薄",g.X(kmax*0.52),g.Y(outflow(kmax*0.52))+18);
+    // 稳态
+    if(ks_<kmax){x.strokeStyle="#888";x.setLineDash([5,4]);x.lineWidth=1.5;
+      x.beginPath();x.moveTo(g.X(ks_),g.Y(0));x.lineTo(g.X(ks_),g.Y(inflow(ks_)));x.stroke();x.setLineDash([]);
+      dot(x,g.X(ks_),g.Y(inflow(ks_)),6,C.gold);
+      x.fillStyle=C.ink;x.font="700 14px Georgia,serif";x.textAlign="center";x.fillText("k*="+fmt(ks_,1),g.X(ks_),g.Y(0)+18);}
+    // 当前点 + 箭头
+    const kd=inflow(k)-outflow(k);
+    dot(x,g.X(k),g.Y(outflow(k)),6,C.indigo);
+    if(Math.abs(kd)>1e-3){const dir=kd>0?1:-1,ay=g.Y(0)-14,len=clamp(Math.abs(kd)/ymax*500,12,90);
+      x.strokeStyle=dir>0?C.teal:C.clay;x.fillStyle=x.strokeStyle;x.lineWidth=3;
+      x.beginPath();x.moveTo(g.X(k),ay);x.lineTo(g.X(k)+dir*len,ay);x.stroke();
+      x.beginPath();x.moveTo(g.X(k)+dir*(len+9),ay);x.lineTo(g.X(k)+dir*len,ay-6);x.lineTo(g.X(k)+dir*len,ay+6);x.closePath();x.fill();}
+  }
+  bind(ss,redraw);bind(ns,redraw);bind(ds,redraw);bind(ks,redraw);
+  const CASES={
+    china:{s:0.45,n:0.005,d:0.06,k:8,t:"<b>中国：</b>储蓄率高达 45%，推高稳态 k*，支撑了几十年高速增长。但索洛逻辑提醒：<span class='hl'>当 k 逼近 k*，单靠投资的增长会放缓</span>——这正是增长动能转换的理论依据。"},
+    us:{s:0.20,n:0.008,d:0.05,k:9,t:"<b>美国：</b>储蓄率约 20%，已接近自身稳态，人均资本增长缓慢。成熟经济的人均增长<span class='hl'>主要靠技术进步（TFP）</span>，而非资本堆积。"},
+    postwar:{s:0.30,n:0.01,d:0.05,k:1.5,t:"<b>战后日本/德国：</b>战争摧毁了大量资本，k 远低于稳态 k*。看箭头——离稳态越远，<span class='hl'>追赶速度越快</span>，这就是战后经济奇迹的数学原理，也是落后地区“追赶效应”的来源。"}
+  };
+  document.querySelectorAll("#so-cases .casebtn").forEach(b=>b.addEventListener("click",()=>{
+    document.querySelectorAll("#so-cases .casebtn").forEach(o=>o.classList.remove("on"));b.classList.add("on");
+    const c=CASES[b.dataset.c];ss.value=c.s;ns.value=c.n;ds.value=c.d;ks.value=c.k;[ss,ns,ds,ks].forEach(paint);redraw();$("so-explain").innerHTML=c.t;
+  }));
+  MODULES.solow=redraw;
+})();
+
+/* ===== 04 菲利普斯 ===== */
+(function(){
+  const cv=$("cv-ph"),x=cv.getContext("2d"),W=cv.width,H=cv.height,m={l:56,r:30,t:24,b:46};
+  const un=5,beta=1.0;
+  let pe=2, pt={u:5,p:2}, anim=null;
+  function SR(u,e){return e-beta*(u-un);}
+  function redraw(){
+    $("ph-u").textContent=fmt(pt.u,1)+"%";$("ph-pi").textContent=fmt(pt.p,1)+"%";$("ph-pe").textContent=fmt(pe,1)+"%";
+    $("ph-ut").textContent=fmt(pt.u,1)+"%";$("ph-pit").textContent=fmt(pt.p,1)+"%";$("ph-pet").textContent=fmt(pe,1)+"%";
+    const g=frame(x,W,H,m,[1,9],[-2,14],"失业率 u(%) →","π(%)");
+    // 长期垂直
+    x.strokeStyle="#888";x.setLineDash([6,5]);x.lineWidth=2;
+    x.beginPath();x.moveTo(g.X(un),g.Y(-2));x.lineTo(g.X(un),g.Y(14));x.stroke();x.setLineDash([]);
+    x.fillStyle=C.ink3;x.font="600 12px 'SF Mono',monospace";x.textAlign="center";x.fillText("长期(垂直) uₙ",g.X(un),g.Y(14)+2);
+    // 短期曲线
+    const pts=[];for(let u=1.5;u<=8.5;u+=0.1)pts.push([g.X(u),g.Y(SR(u,pe))]);line(x,pts,C.teal,3);
+    x.fillStyle=C.teal;x.font="600 12px 'SF Mono',monospace";x.textAlign="left";x.fillText("短期曲线 πᵉ="+fmt(pe,1)+"%",g.X(7),g.Y(SR(7,pe))-10);
+    // 当前点
+    dot(x,g.X(pt.u),g.Y(pt.p),6,C.clay);
+  }
+  function go(){
+    if(anim)return;
+    const tU=un-2.2, tP=SR(tU,pe), oldPe=pe;
+    const steps=REDUCE?1:30;let i=0;
+    function p1(){i++;const t=i/steps;pt.u=lerp(un,tU,t);pt.p=SR(pt.u,pe);redraw();
+      $("ph-explain").innerHTML="<b>短期：</b>政府制造通胀，工人一时被骗，失业降到 <span class='hl'>"+fmt(pt.u,1)+"%</span>，通胀升到 <span class='hl'>"+fmt(pt.p,1)+"%</span>，看似成功……";
+      if(i<steps)anim=requestAnimationFrame(p1);else{i=0;setTimeout(p2,REDUCE?0:400);}}
+    function p2(){let j=0;const s2=REDUCE?1:30;
+      (function f(){j++;const t=j/s2;pe=lerp(oldPe,tP,t);pt.u=lerp(tU,un,t);pt.p=SR(pt.u,pe);redraw();
+        $("ph-explain").innerHTML="<b>长期：</b>工人把通胀写进预期(πᵉ↑)，曲线整体上移，失业<span class='hl'>弹回自然率 "+un+"%</span>，只剩更高的通胀 <span class='hl'>"+fmt(pt.p,1)+"%</span>。免费午餐没了。";
+        if(j<s2)anim=requestAnimationFrame(f);else anim=null;})();}
+    anim=requestAnimationFrame(p1);
+  }
+  $("ph-go").onclick=go;
+  $("ph-reset").onclick=()=>{if(anim){cancelAnimationFrame(anim);anim=null;}pe=2;pt={u:5,p:2};redraw();$("ph-explain").innerHTML="已重置。";};
+  const CASES={
+    sixties:{pe:2,u:3,t:"<b>1960s 稳定权衡的幻觉：</b>当时通胀预期低而稳定，政府用扩张政策把失业压到 3%、通胀略升。<span class='hl'>看似存在可靠的“通胀换就业”菜单</span>——但这只在人们没料到持续通胀时成立。点“走一轮”看它如何破灭。"},
+    stagflation:{pe:9,u:5,t:"<b>1970s 滞胀：</b>政府反复刺激，工人把高通胀彻底写进预期，πᵉ 升到 9%。结果失业回到自然率、通胀却高居不下——<span class='hl'>高通胀+高失业并存</span>，老菲利普斯曲线彻底破产。"},
+    volcker:{pe:3,u:8,t:"<b>沃尔克反通胀（1979–82）：</b>美联储可信地紧缩，主动让失业升到 8%（衰退），打破通胀预期。代价高昂但成功——通胀预期 πᵉ 大幅回落，<span class='hl'>用一场衰退换回了长期物价稳定</span>。曲线随预期下移。"}
+  };
+  document.querySelectorAll("#ph-cases .casebtn").forEach(b=>b.addEventListener("click",()=>{
+    document.querySelectorAll("#ph-cases .casebtn").forEach(o=>o.classList.remove("on"));b.classList.add("on");
+    if(anim){cancelAnimationFrame(anim);anim=null;}
+    const c=CASES[b.dataset.c];pe=c.pe;pt={u:c.u,p:SR(c.u,pe)};redraw();$("ph-explain").innerHTML=c.t;
+  }));
+  MODULES.phillips=redraw;
+})();
+
+/* ===== 05 欧拉 ===== */
+(function(){
+  const rs=$("eu-rs"),ps=$("eu-ps"),ss=$("eu-ss");
+  const cv=$("cv-eu"),x=cv.getContext("2d"),W=cv.width,H=cv.height,m={l:56,r:30,t:24,b:46};
+  function g(){return ((+rs.value)-(+ps.value))/(+ss.value);}
+  function redraw(){
+    const r=+rs.value,p=+ps.value,s=+ss.value,gg=g();
+    $("eu-rv").textContent=fmt(r,3);$("eu-pv").textContent=fmt(p,3);$("eu-sv").textContent=fmt(s,1);
+    $("eu-r").textContent=fmt(r,3);$("eu-p").textContent=fmt(p,3);$("eu-s").textContent=fmt(s,1);
+    $("eu-rt").textContent=fmt(r,3);$("eu-pt").textContent=fmt(p,3);$("eu-st").textContent=fmt(s,1);
+    const gtxt=(gg>=0?"+":"")+fmt(gg*100,2)+"%";$("eu-g").textContent=gtxt;$("eu-gt").textContent=gtxt;
+    const T=40,cT=Math.exp(gg*T),top=Math.max(cT,1)*1.12,bot=Math.min(cT,1)*0.9;
+    const grid=frame(x,W,H,m,[0,T],[bot,top],"一生时间 t →","消费 c");
+    // 基准线
+    x.strokeStyle="#bbb";x.setLineDash([5,4]);x.beginPath();x.moveTo(grid.X(0),grid.Y(1));x.lineTo(grid.X(T),grid.Y(1));x.stroke();x.setLineDash([]);
+    const col=gg>0.0005?C.teal:(gg<-0.0005?C.clay:C.gold);
+    const pts=[];for(let t=0;t<=T;t+=0.4)pts.push([grid.X(t),grid.Y(Math.exp(gg*t))]);line(x,pts,col,3.5);
+    dot(x,grid.X(T),grid.Y(cT),5.5,col);
+    x.fillStyle=col;x.font="700 13px 'SF Mono',monospace";x.textAlign="left";
+    x.fillText(gg>0.0005?"消费上升 ↗":(gg<-0.0005?"消费下降 ↘":"消费抹平 →"),grid.X(2),grid.Y(top)+18);
+  }
+  bind(rs,redraw);bind(ps,redraw);bind(ss,redraw);
+  const CASES={
+    high:{r:0.09,p:0.03,s:2,t:"<b>1980s 高利率：</b>沃尔克紧缩后实际利率高达 9%，远超不耐心。值得现在少花、多储蓄，<span class='hl'>消费随年龄明显上升</span>。高利率鼓励储蓄、推迟消费。"},
+    lowr:{r:0.025,p:0.025,s:2,t:"<b>长期停滞/低利率：</b>2010s 以来发达国家利率极低，r≈ρ，跨期没有动力，<span class='hl'>消费基本抹平</span>。这也是为什么低利率刺激消费的力度有限。"},
+    impatient:{r:0.04,p:0.09,s:1.5,t:"<b>发展中经济/借未来：</b>不耐心 ρ 很高（急于当下消费），超过回报 r，<span class='hl'>消费随时间下降</span>——倾向于借贷或耗尽储蓄。高时间偏好是低储蓄、低增长的微观根源之一。"}
+  };
+  document.querySelectorAll("#eu-cases .casebtn").forEach(b=>b.addEventListener("click",()=>{
+    document.querySelectorAll("#eu-cases .casebtn").forEach(o=>o.classList.remove("on"));b.classList.add("on");
+    const c=CASES[b.dataset.c];rs.value=c.r;ps.value=c.p;ss.value=c.s;[rs,ps,ss].forEach(paint);redraw();$("eu-explain").innerHTML=c.t;
+  }));
+  MODULES.euler=redraw;
+})();
+
+/* ===== 06 新凯恩斯（精确求解）===== */
+(function(){
+  const phis=$("nk-phis"),rhos=$("nk-rhos");
+  const cv=$("cv-nk"),x=cv.getContext("2d"),W=cv.width,H=cv.height,m={l:56,r:30,t:24,b:46};
+  const sigma=1,beta=0.99,kappa=0.13,phix=0.125;
+  let shock="demand";
+  function solve(){
+    const phipi=+phis.value,rho=+rhos.value;
+    const denom=sigma*(1-rho)+phix+kappa*(phipi-rho)/(1-beta*rho);
+    let psix,psipi;
+    if(shock==="demand"){psix=1/denom;psipi=kappa*psix/(1-beta*rho);}
+    else if(shock==="mp"){psix=-1/denom;psipi=kappa*psix/(1-beta*rho);}
+    else{psix=-(phipi-rho)/(1-beta*rho)/denom;psipi=(kappa*psix+1)/(1-beta*rho);}
+    const det=kappa*(phipi-1)+(1-beta)*phix>0;
+    return {psix,psipi,rho,det};
+  }
+  function redraw(){
+    const phipi=+phis.value,rho=+rhos.value;
+    $("nk-phiv").textContent=fmt(phipi,2);$("nk-phi").textContent=fmt(phipi,2);$("nk-phit").textContent=fmt(phipi,2);
+    $("nk-rhov").textContent=fmt(rho,2);$("nk-rho").textContent=fmt(rho,2);$("nk-rhot").textContent=fmt(rho,2);
+    const det=kappa*(phipi-1)+(1-beta)*phix>0;
+    $("nk-state").innerHTML=det?'<span class="badge b-ok">✓ 唯一稳定均衡</span>':'<span class="badge b-warn">⚠ 均衡不确定·易失稳</span>';
+    const sol=solve(),N=20;
+    const xs=[],ps=[];for(let t=0;t<=N;t++){const f=Math.pow(sol.rho,t);xs.push(sol.psix*f);ps.push(sol.psipi*f);}
+    const allv=xs.concat(ps).concat([0]);let lim=Math.max(...allv.map(Math.abs))*1.25;lim=Math.max(lim,0.5);
+    const g=frame(x,W,H,m,[0,N],[-lim,lim],"季度 t →","对单位冲击的反应(%)");
+    // 零线
+    x.strokeStyle=C.line;x.lineWidth=1.5;x.beginPath();x.moveTo(m.l,g.Y(0));x.lineTo(W-m.r,g.Y(0));x.stroke();
+    line(x,xs.map((v,i)=>[g.X(i),g.Y(v)]),C.teal,3);
+    line(x,ps.map((v,i)=>[g.X(i),g.Y(v)]),"#C99B2E",3);
+    xs.forEach((v,i)=>{if(i%2===0)dot(x,g.X(i),g.Y(v),3,C.teal);});
+    ps.forEach((v,i)=>{if(i%2===0)dot(x,g.X(i),g.Y(v),3,"#C99B2E");});
+    // 图例 + 峰值
+    x.font="600 12px 'SF Mono',monospace";x.textAlign="left";
+    x.fillStyle=C.teal;x.fillText("● 产出缺口 x  峰值 "+(sol.psix>=0?"+":"")+fmt(sol.psix,2)+"%",m.l+6,m.t+14);
+    x.fillStyle="#C99B2E";x.fillText("● 通胀 π  峰值 "+(sol.psipi>=0?"+":"")+fmt(sol.psipi,2)+"%",m.l+6,m.t+30);
+    if(!det){x.strokeStyle=C.clay;x.lineWidth=2;x.strokeRect(m.l+1,m.t+1,W-m.l-m.r-2,H-m.t-m.b-2);}
+  }
+  bind(phis,redraw);bind(rhos,redraw);
+  document.querySelectorAll('[data-shock]').forEach(b=>b.addEventListener("click",()=>{
+    document.querySelectorAll('[data-shock]').forEach(o=>o.classList.remove("solid"));b.classList.add("solid");
+    shock=b.dataset.shock;redraw();
+    const m={demand:"<b>需求冲击：</b>产出与通胀<span class='hl'>同向上升</span>，再随央行反应衰减。这类冲击好对付——加息可同时压住两者。",
+             mp:"<b>货币紧缩（意外加息）：</b>产出与通胀<span class='hl'>同向下降</span>。这就是央行用利率给经济降温的精确反应。",
+             supply:"<b>供给冲击（成本推动）：</b>通胀<span class='hl'>上升</span>、产出<span class='hl'>下降</span>，方向相反！央行<span class='hl'>顾此失彼</span>——压通胀必加深衰退。这正是 2022 年的真实困境。"}[b.dataset.shock];
+    $("nk-explain").innerHTML=m;
+  }));
+  const CASES={
+    moderation:{phi:1.5,rho:0.5,shock:"demand",t:"<b>大缓和（1985–2007）：</b>央行坚定遵循泰勒原则（φπ≈1.5），冲击被快速、平稳地吸收。<span class='hl'>更好的货币政策让产出与通胀波动大幅下降</span>，被视为新凯恩斯框架的胜利。"},
+    passive:{phi:0.8,rho:0.6,shock:"demand",t:"<b>沃尔克前的被动政策（1970s）：</b>当时实际 φπ&lt;1，违反泰勒原则。<span class='hl'>均衡不确定，经济易陷入自我实现的通胀失稳</span>——这是“大通胀”年代的一种主流解释。看红框警告。"},
+    supply22:{phi:1.5,rho:0.7,shock:"supply",t:"<b>2022 全球通胀：</b>供给链中断＋能源冲击。供给冲击下通胀升、产出降，<span class='hl'>央行陷入两难</span>：加息压通胀会加剧衰退。多家央行因误判“暂时性”而行动迟缓，随后被迫激进加息。"}
+  };
+  document.querySelectorAll("#nk-cases .casebtn").forEach(b=>b.addEventListener("click",()=>{
+    document.querySelectorAll("#nk-cases .casebtn").forEach(o=>o.classList.remove("on"));b.classList.add("on");
+    const c=CASES[b.dataset.c];phis.value=c.phi;rhos.value=c.rho;shock=c.shock;[phis,rhos].forEach(paint);
+    document.querySelectorAll('[data-shock]').forEach(o=>o.classList.toggle("solid",o.dataset.shock===c.shock));
+    redraw();$("nk-explain").innerHTML=c.t;
+  }));
+  MODULES.nk=redraw;
+})();
+
+/* ===== 07 HANK ===== */
+(function(){
+  const ls=$("hk-ls");
+  const cv=$("cv-hk"),x=cv.getContext("2d"),W=cv.width,H=cv.height;
+  function met(){const lam=+ls.value,direct=1,indirect=lam*0.9*9,total=direct+indirect;
+    return {lam,direct,indirect,total,dS:direct/total*100,iS:indirect/total*100,mult:total/direct};}
+  function redraw(){
+    const m=met();
+    $("hk-lv").textContent=fmt(m.lam,2);$("hk-lt").textContent=fmt(m.lam,2);
+    $("hk-d").textContent=fmt(m.dS,0)+"%";$("hk-i").textContent=fmt(m.iS,0)+"%";
+    $("hk-dt").textContent=fmt(m.dS,0)+"%";$("hk-it").textContent=fmt(m.iS,0)+"%";
+    $("hk-mult").textContent=fmt(m.mult,2);$("hk-mt").textContent="×"+fmt(m.mult,2);
+    x.clearRect(0,0,W,H);x.fillStyle=C.plot;x.fillRect(0,0,W,H);
+    // 流程图
+    const eco={x:W*0.22,y:H*0.38},htm={x:W*0.55,y:H*0.22},sav={x:W*0.55,y:H*0.54};
+    function nd(p,r,col,t,s){x.fillStyle="#fff";x.strokeStyle=col;x.lineWidth=2.5;
+      x.beginPath();x.arc(p.x,p.y,r,0,7);x.fill();x.stroke();
+      x.fillStyle=col;x.font="700 12px 'SF Mono',monospace";x.textAlign="center";x.fillText(t,p.x,p.y-1);
+      x.fillStyle=C.ink3;x.font="9px 'SF Mono',monospace";x.fillText(s,p.x,p.y+12);}
+    function arr(a,b,col,w,dash){x.strokeStyle=col;x.lineWidth=w;if(dash)x.setLineDash(dash);
+      const ang=Math.atan2(b.y-a.y,b.x-a.x),sx=a.x+Math.cos(ang)*34,sy=a.y+Math.sin(ang)*34,ex=b.x-Math.cos(ang)*32,ey=b.y-Math.sin(ang)*32;
+      x.beginPath();x.moveTo(sx,sy);x.lineTo(ex,ey);x.stroke();x.setLineDash([]);
+      x.fillStyle=col;x.beginPath();x.moveTo(ex+Math.cos(ang)*9,ey+Math.sin(ang)*9);
+      x.lineTo(ex-Math.cos(ang-0.4)*9,ey-Math.sin(ang-0.4)*9);x.lineTo(ex-Math.cos(ang+0.4)*9,ey-Math.sin(ang+0.4)*9);x.closePath();x.fill();}
+    arr(eco,htm,"rgba(154,112,22,.6)",2);
+    arr(eco,sav,"rgba(106,119,148,.5)",2);
+    if(m.lam>0.001) arr(htm,eco,C.teal,1.5+m.lam*8,[6,5]);  // 回流，强度∝λ
+    nd(eco,32,C.indigo,"经济","总需求");
+    nd(htm,26,C.gold,"月光族","MPC≈1");
+    nd(sav,26,C.ink3,"储蓄者","MPC≈0");
+    // 回流标注
+    if(m.lam>0.001){x.fillStyle=C.teal;x.font="600 11px 'SF Mono',monospace";x.textAlign="center";
+      x.fillText("立即回流（放大）",(htm.x+eco.x)/2,(htm.y+eco.y)/2-8);}
+    // 渠道分解条
+    const bx=40,bw=W-80,by=H-58,maxT=1+0.4*0.9*9;
+    const dW=m.direct/maxT*bw,iW=m.indirect/maxT*bw;
+    x.fillStyle="#EEF2F8";x.fillRect(bx,by,bw,20);
+    x.fillStyle=C.indigo;x.fillRect(bx,by,dW,20);
+    x.fillStyle="#C99B2E";x.fillRect(bx+dW,by,iW,20);
+    x.fillStyle=C.indigo;x.font="700 12px 'SF Mono',monospace";x.textAlign="left";x.fillText("直接 "+fmt(m.dS,0)+"%",bx,by-7);
+    x.fillStyle="#C99B2E";x.fillText("间接 "+fmt(m.iS,0)+"%",bx+bw*0.42,by-7);
+    x.fillStyle=C.teal;x.textAlign="right";x.fillText("总效应 ×"+fmt(m.mult,2),bx+bw,by-7);
+  }
+  bind(ls,redraw);
+  const CASES={
+    rank:{lam:0,t:"<b>RANK 代表性模型（λ=0）：</b>假设全社会是一个“平均”消费者，没有月光族。降息<span class='hl'>只剩微弱的直接渠道</span>（利率改变跨期替代）。这是 2008 前的标准假设——也是它解释不了危机的原因。"},
+    hank:{lam:0.34,t:"<b>HANK 现实（λ≈1/3）：</b>约三分之一家庭是月光族（含有房无流动资产的“财富型月光族”）。降息→收入升→他们立即花光→需求再升，<span class='hl'>间接回流渠道占约 80%</span>。货币政策本质是再分配。"},
+    covid:{lam:0.38,t:"<b>2020 新冠发钱：</b>实证显示流动性紧张家庭在收到支票后<span class='hl'>几周内就花掉大部分</span>（高 MPC），而富裕家庭多数存起来。同一笔钱落在不同家庭，对需求的拉动天差地别——这是 MPC 异质性最直接的现实证据。"}
+  };
+  document.querySelectorAll("#hk-cases .casebtn").forEach(b=>b.addEventListener("click",()=>{
+    document.querySelectorAll("#hk-cases .casebtn").forEach(o=>o.classList.remove("on"));b.classList.add("on");
+    const c=CASES[b.dataset.c];ls.value=c.lam;paint(ls);redraw();$("hk-explain").innerHTML=c.t;
+  }));
+  MODULES.hank=redraw;
+})();
+
+
+
+/* ============ 真实数据案例研究图 ============ */
+function lineChart(cid, series, opts){
+  const cv=document.getElementById(cid); if(!cv) return; const x=cv.getContext("2d"),W=cv.width,H=cv.height;
+  const m={l:opts.l||50,r:18,t:18,b:38};
+  const allx=[].concat(...series.map(s=>s.pts.map(p=>p[0])));
+  const ally=[].concat(...series.map(s=>s.pts.map(p=>p[1])));
+  const xr=opts.xr||[Math.min(...allx),Math.max(...allx)];
+  const yr=opts.yr||[Math.min(...ally,0),Math.max(...ally)*1.08];
+  const g=frame(x,W,H,m,xr,yr,opts.xl||"",opts.yl||"");
+  // x刻度
+  x.fillStyle=C.ink3;x.font="10px 'SF Mono',monospace";x.textAlign="center";
+  (opts.xticks||[]).forEach(t=>{x.fillText(String(t),g.X(t),H-m.b+16);
+    x.strokeStyle="rgba(0,0,0,.06)";x.beginPath();x.moveTo(g.X(t),m.t);x.lineTo(g.X(t),H-m.b);x.stroke();});
+  // y刻度
+  x.textAlign="right";(opts.yticks||[]).forEach(t=>{x.fillStyle=C.ink3;x.fillText(String(t),m.l-6,g.Y(t)+3);});
+  if(opts.pre) opts.pre(x,g,m,W,H);
+  series.forEach(s=>{ line(x,s.pts.map(p=>[g.X(p[0]),g.Y(p[1])]),s.col,s.w||3);
+    if(s.dots) s.pts.forEach(p=>dot(x,g.X(p[0]),g.Y(p[1]),3,s.col)); });
+  // 图例
+  let ly=m.t+12;x.textAlign="left";x.font="600 12px 'SF Mono',monospace";
+  series.filter(s=>s.label).forEach(s=>{x.fillStyle=s.col;x.fillText("● "+s.label,m.l+6,ly);ly+=16;});
+  if(opts.post) opts.post(x,g,m,W,H);
+}
+
+function drawVelocity(){
+  lineChart("cv-velocity",[{label:"美国 M2 流通速度 V",col:C.indigo,dots:true,pts:[
+    [1990,1.72],[1992,1.65],[1994,1.74],[1996,1.86],[1998,1.95],[2000,1.98],[2002,1.90],[2004,1.86],
+    [2006,1.92],[2008,1.78],[2010,1.71],[2012,1.57],[2014,1.51],[2016,1.44],[2018,1.43],[2020,1.13],[2022,1.19]]}],
+    {xr:[1990,2022],yr:[1.0,2.1],xl:"年份",yl:"流速 V",xticks:[1990,2000,2008,2014,2020],yticks:[1.0,1.4,1.8,2.0],
+     post:(x,g)=>{x.fillStyle=C.clay;x.font="600 11px 'SF Mono',monospace";x.textAlign="center";
+       x.fillText("2008 危机",g.X(2008),g.Y(1.78)-12);x.fillText("2020 疫情",g.X(2020),g.Y(1.13)+24);
+       dot(x,g.X(2020),g.Y(1.13),5,C.clay);}});
+}
+function drawWWII(){
+  lineChart("cv-wwii",[{label:"美国失业率",col:C.clay,dots:true,pts:[
+    [1929,3.2],[1930,8.7],[1931,15.9],[1932,23.6],[1933,24.9],[1934,21.7],[1935,20.1],[1936,16.9],
+    [1937,14.3],[1938,19.0],[1939,17.2],[1940,14.6],[1941,9.9],[1942,4.7],[1943,1.9],[1944,1.2],[1945,1.9]]}],
+    {xr:[1929,1945],yr:[0,28],xl:"年份",yl:"失业率%",xticks:[1929,1933,1939,1941,1944],yticks:[0,10,20,25],
+     pre:(x,g,m,W,H)=>{x.fillStyle="rgba(166,62,34,.06)";x.fillRect(g.X(1929),m.t,g.X(1939)-g.X(1929),H-m.b-m.t);
+       x.fillStyle="rgba(11,110,98,.07)";x.fillRect(g.X(1941),m.t,g.X(1945)-g.X(1941),H-m.b-m.t);},
+     post:(x,g)=>{x.fillStyle=C.ink3;x.font="600 11px 'SF Mono',monospace";x.textAlign="center";
+       x.fillText("大萧条 24.9%",g.X(1933),g.Y(24.9)-10);x.fillText("二战军费→1.2%",g.X(1943.5),g.Y(1.2)-12);}});
+}
+function drawConverge(){
+  lineChart("cv-converge",[
+    {label:"日本",col:C.clay,dots:true,pts:[[1950,20],[1960,33],[1970,60],[1980,71],[1990,81],[2000,74],[2010,71]]},
+    {label:"韩国",col:C.teal,dots:true,pts:[[1960,11],[1970,14],[1980,22],[1990,40],[2000,50],[2010,65],[2020,70]]},
+    {label:"中国",col:C.gold,dots:true,pts:[[1980,4],[1990,5],[2000,8],[2010,18],[2020,27]]}],
+    {xr:[1950,2020],yr:[0,90],xl:"年份",yl:"人均GDP占美国%",xticks:[1950,1970,1990,2010],yticks:[0,30,60,80]});
+}
+function drawPhillipsScatter(){
+  const cv=document.getElementById("cv-phillips-scatter");if(!cv)return;const x=cv.getContext("2d"),W=cv.width,H=cv.height;
+  const m={l:50,r:18,t:18,b:40};
+  const g=frame(x,W,H,m,[2,11],[0,15],"失业率 u (%)","通胀 π (%)");
+  x.fillStyle=C.ink3;x.font="10px 'SF Mono',monospace";x.textAlign="center";
+  [2,4,6,8,10].forEach(t=>x.fillText(String(t),g.X(t),H-m.b+16));
+  x.textAlign="right";[0,5,10,15].forEach(t=>x.fillText(String(t),m.l-6,g.Y(t)+3));
+  const groups={
+    "1960s（蓝·清晰权衡）":{col:"#2E63B8",pts:[[6.7,1.0],[5.5,1.0],[5.7,1.3],[5.2,1.3],[4.5,1.6],[3.8,2.9],[3.8,3.1],[3.6,4.2],[3.5,5.5]]},
+    "1970s（红·点云飞散）":{col:"#C0392B",pts:[[4.9,5.7],[5.9,4.4],[5.6,3.2],[4.9,6.2],[5.6,11.0],[8.5,9.1],[7.7,5.8],[7.1,6.5],[6.1,7.6],[5.8,11.3]]},
+    "1980s（金·沃尔克压回）":{col:"#C99B2E",pts:[[7.1,13.5],[7.6,10.3],[9.7,6.2],[9.6,3.2],[7.5,4.3],[7.2,3.5],[7.0,1.9]]},
+    "1990s+（灰·重回低位）":{col:"#8A8276",pts:[[6.8,5.4],[7.5,4.2],[6.1,3.0],[5.6,2.6],[5.4,2.8],[4.9,2.9],[4.5,2.3],[4.0,2.2]]}
+  };
+  // 1960s趋势线（示意那条"漂亮曲线"）
+  x.strokeStyle="rgba(46,99,184,.4)";x.lineWidth=2;x.setLineDash([5,4]);
+  x.beginPath();x.moveTo(g.X(3.3),g.Y(6.2));x.lineTo(g.X(7),g.Y(0.6));x.stroke();x.setLineDash([]);
+  Object.values(groups).forEach(gr=>gr.pts.forEach(p=>dot(x,g.X(p[0]),g.Y(p[1]),4.5,gr.col)));
+  let ly=m.t+12;x.textAlign="left";x.font="600 11.5px 'SF Mono',monospace";
+  Object.entries(groups).forEach(([k,gr])=>{x.fillStyle=gr.col;x.fillText("● "+k,m.l+6,ly);ly+=16;});
+}
+function drawVolcker(){
+  lineChart("cv-volcker",[
+    {label:"联邦基金利率",col:C.indigo,dots:true,pts:[[1977,6.1],[1978,7.9],[1979,11.2],[1980,13.4],[1981,16.4],[1982,12.3],[1983,9.1],[1984,10.2],[1985,8.1],[1986,6.8],[1987,6.7]]},
+    {label:"通胀率 CPI",col:C.clay,dots:true,pts:[[1977,6.5],[1978,7.6],[1979,11.3],[1980,13.5],[1981,10.3],[1982,6.2],[1983,3.2],[1984,4.3],[1985,3.6],[1986,1.9],[1987,3.7]]}],
+    {xr:[1977,1987],yr:[0,18],xl:"年份",yl:"%",xticks:[1977,1980,1983,1986],yticks:[0,5,10,15],
+     post:(x,g)=>{x.fillStyle=C.indigo;x.font="600 11px 'SF Mono',monospace";x.textAlign="center";
+       x.fillText("利率≈16%",g.X(1981),g.Y(16.4)-10);x.fillStyle=C.clay;x.fillText("通胀→3.2%",g.X(1983),g.Y(3.2)+22);}});
+}
+function drawModeration(){
+  const cv=document.getElementById("cv-moderation");if(!cv)return;const x=cv.getContext("2d"),W=cv.width,H=cv.height;
+  const m={l:46,r:18,t:18,b:38};
+  const gdp=[[1960,2.6],[1962,6.1],[1964,5.8],[1966,6.6],[1968,4.9],[1970,0.2],[1972,5.3],[1974,-0.5],[1975,-0.2],[1976,5.4],[1978,5.5],[1980,-0.3],[1982,-1.8],[1984,7.2],[1986,3.5],[1988,4.2],[1990,1.9],[1991,-0.1],[1992,3.5],[1994,4.0],[1996,3.8],[1998,4.5],[2000,4.1],[2001,1.0],[2003,2.9],[2005,3.5],[2007,2.0]];
+  const g=frame(x,W,H,m,[1960,2007],[-3,8],"年份","GDP增长%");
+  x.fillStyle=C.ink3;x.font="10px 'SF Mono',monospace";x.textAlign="center";
+  [1960,1972,1984,1996,2007].forEach(t=>x.fillText(String(t),g.X(t),H-m.b+16));
+  x.textAlign="right";[-2,0,4,8].forEach(t=>x.fillText(String(t),m.l-6,g.Y(t)+3));
+  // 阴影：高波动 vs 大缓和
+  x.fillStyle="rgba(166,62,34,.06)";x.fillRect(g.X(1960),m.t,g.X(1984)-g.X(1960),H-m.b-m.t);
+  x.fillStyle="rgba(11,110,98,.07)";x.fillRect(g.X(1984),m.t,g.X(2007)-g.X(1984),H-m.b-m.t);
+  x.strokeStyle="rgba(0,0,0,.12)";x.lineWidth=1;x.beginPath();x.moveTo(g.X(0),g.Y(0));x.lineTo(g.X(2007),g.Y(0));x.stroke();
+  // 1984分界
+  x.strokeStyle=C.ink3;x.setLineDash([4,4]);x.beginPath();x.moveTo(g.X(1984),m.t);x.lineTo(g.X(1984),H-m.b);x.stroke();x.setLineDash([]);
+  line(x,gdp.map(p=>[g.X(p[0]),g.Y(p[1])]),C.indigo,2.5);
+  x.fillStyle=C.clay;x.font="700 11px 'SF Mono',monospace";x.textAlign="center";x.fillText("高波动",g.X(1972),m.t+12);
+  x.fillStyle=C.teal;x.fillText("大缓和",g.X(1996),m.t+12);
+}
+function drawMPC(){
+  const cv=document.getElementById("cv-mpc");if(!cv)return;const x=cv.getContext("2d"),W=cv.width,H=cv.height;
+  const m={l:50,r:18,t:24,b:50};
+  const data=[["最低财富",0.65],["较低",0.45],["中等",0.30],["较高",0.18],["最高",0.10]];
+  const g=frame(x,W,H,m,[-0.5,4.5],[0,0.75],"家庭财富分位 →","边际消费倾向 MPC");
+  x.textAlign="right";x.fillStyle=C.ink3;x.font="10px 'SF Mono',monospace";[0,0.25,0.5,0.7].forEach(t=>x.fillText(t.toFixed(2),m.l-6,g.Y(t)+3));
+  const bw=(W-m.l-m.r)/data.length*0.58;
+  data.forEach((d,i)=>{const bx=g.X(i),by=g.Y(d[1]),b0=g.Y(0);
+    const col=i<2?C.clay:(i<3?C.gold:C.teal);
+    x.fillStyle=col;x.fillRect(bx-bw/2,by,bw,b0-by);
+    x.fillStyle=C.ink;x.font="700 12px 'SF Mono',monospace";x.textAlign="center";x.fillText(d[1].toFixed(2),bx,by-6);
+    x.fillStyle=C.ink2||"#4A4138";x.font="11px sans-serif";x.fillText(d[0],bx,H-m.b+16);});
+  x.fillStyle=C.clay;x.font="600 11px 'SF Mono',monospace";x.textAlign="left";
+  x.fillText("月光族：拿到钱立刻花光",g.X(0)-bw/2,g.Y(0.65)-22);
+}
+function drawSolow1957(){
+  lineChart("cv-solow1957",[
+    {label:"每工时产出 Q/L",col:C.indigo,dots:true,pts:[[1909,100],[1914,106],[1919,113],[1924,128],[1929,143],[1934,150],[1939,163],[1944,185],[1949,201]]},
+    {label:"技术水平 A(t)（索洛余量累积）",col:C.teal,dots:true,pts:[[1909,100],[1914,104],[1919,109],[1924,122],[1929,135],[1934,142],[1939,155],[1944,172],[1949,184]]},
+    {label:"每工时资本 K/L",col:C.clay,dots:true,pts:[[1909,100],[1914,107],[1919,115],[1924,122],[1929,128],[1934,126],[1939,124],[1944,127],[1949,130]]}
+  ],{xr:[1909,1949],yr:[95,212],xl:"年份",yl:"指数 (1909=100)",xticks:[1909,1919,1929,1939,1949],yticks:[100,140,180,200],
+    post:(x,g)=>{x.fillStyle=C.clay;x.font="600 11px 'SF Mono',monospace";x.textAlign="center";
+      x.fillText("资本停滞，产出仍随技术上升",g.X(1939),g.Y(124)+20);}});
+}
+function drawAllCharts(){
+  [drawVelocity,drawWWII,drawConverge,drawPhillipsScatter,drawVolcker,drawModeration,drawMPC,drawSolow1957].forEach(f=>{try{f();}catch(e){console.error(e);}});
+}
+
+/* ============ 时代导航 ============ */
+(function(){
+  const TABS=[["classical","古典学派"],["keynes","凯恩斯革命"],["solow","索洛增长"],["monetarism","货币主义·理性预期"],["dsge","现代动态宏观"],["nk","新凯恩斯综合"],["hank","HANK 前沿"]];
+  const ENUM={classical:"01",keynes:"02",solow:"03",monetarism:"04",dsge:"05",nk:"06",hank:"07"};
+  const demoOf={classical:"fisher",keynes:"mult",solow:"solow",monetarism:"phillips",dsge:"euler",nk:"nk",hank:"hank"};
+  const nav=document.getElementById("eranav");
+  const eras={};document.querySelectorAll(".era").forEach(s=>eras[s.dataset.id]=s);
+  TABS.forEach(([id,name])=>{const b=document.createElement("button");b.className="etab";b.tabIndex=0;
+    b.innerHTML='<span class="en">'+ENUM[id]+'</span>'+name;b.onclick=()=>go(id);nav.appendChild(b);});
+  const tabs=[...nav.children];
+  function go(id){
+    tabs.forEach((t,i)=>t.classList.toggle("on",TABS[i][0]===id));
+    Object.values(eras).forEach(s=>s.classList.remove("show"));
+    if(!eras[id])return; eras[id].classList.add("show");
+    if(MODULES[demoOf[id]])MODULES[demoOf[id]]();
+    window.scrollTo({top:0,behavior:REDUCE?"auto":"smooth"});
+    const i=TABS.findIndex(t=>t[0]===id);if(tabs[i])tabs[i].scrollIntoView({inline:"center",block:"nearest",behavior:REDUCE?"auto":"smooth"});
+  }
+  document.querySelectorAll('[data-go]').forEach(el=>{el.addEventListener('click',()=>go(el.dataset.go));});
+  drawAllCharts();
+  go("classical");
+})();
+
+})();
+</script>
+
+
+</body></html>
